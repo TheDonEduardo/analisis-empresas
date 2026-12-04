@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "mempalace": {
+      "commit": "b55134ee619b8b6bc8330183f88cc99112745a89",
+      "computedHash": "a162f749cd121fc4d8b2beff0b9ba6ee6d4ffab9a058e8b782ba429def7aca7f",
+      "skillPath": "skills/mempalace/SKILL.md",
+      "source": "MemPalace/mempalace",
+      "sourceType": "github"
+    },
+    "mempalace-recall": {
+      "commit": "b55134ee619b8b6bc8330183f88cc99112745a89",
+      "computedHash": "3390ed3be027b56b5214544eb39fa103ee7ec52e0c75289b51b07485286b8ae4",
+      "skillPath": "skills/mempalace-recall/SKILL.md",
+      "source": "MemPalace/mempalace",
+      "sourceType": "github"
+    },
+    "mempalace-task": {
+      "commit": "b55134ee619b8b6bc8330183f88cc99112745a89",
+      "computedHash": "d72e1651b04bc76ac049fc8068b9610aa891be53bb7b9d9fcfb540387bd9dd34",
+      "skillPath": "skills/mempalace-task/SKILL.md",
+      "source": "MemPalace/mempalace",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
