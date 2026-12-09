@@ -1,0 +1,124 @@
+{
+ "ticker": "NOVO-B.CO",
+ "nombre": "Novo Nordisk A/S",
+ "precio": 285.15,
+ "moneda": "DKK",
+ "fecha_precio": "09-12-2026 15:59",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Beneficio y EBIT de 12 meses a 30-09-2026 sin extraordinarios: al dato de Yahoo (113.177 M DKK de beneficio; 141.426 M DKK de EBIT) se le quita la reversión de la provisión 340B del 1T 2026 (26.800 M DKK antes de impuestos, sin caja; ≈21.200 M después de un impuesto del 21 %) y se le suman los deterioros del 3T 2026 (8.700 M DKK; ≈6.900 M después de impuestos). Fuentes: informes del 1T y 3T 2026 (SEC 6-K). Flujo libre: punto medio de la previsión de la empresa para 2026 (60.000-70.000 M DKK, 04-11-2026); el dato de 12 meses de Yahoo con su capex es de 44.969 M DKK. Crecimiento del 4 %: la empresa prevé entre -2 % y +2 % para 2026 (a tipo de cambio constante), con competencia y bajadas de precio en GLP-1."
+ ],
+ "capitalizacion": 1267058134086.0,
+ "per": 12.8,
+ "bpa": 22.28,
+ "p_vc": 6.53,
+ "vc_por_accion": 43.67,
+ "roe_pct": 60.7,
+ "roe_historico_pct": [
+  66.5,
+  78.5,
+  70.4,
+  52.8
+ ],
+ "roic_pct": 30.6,
+ "anos": [],
+ "crec_beneficio_anual_pct": 22.6,
+ "cambio_acciones_pct": -1.3,
+ "crec_bpa_anual_pct": 23.2,
+ "peg": 0.55,
+ "deuda_neta": 103996000000.0,
+ "deuda_sobre_patrimonio": 0.67,
+ "liquidez_corriente": 0.8,
+ "ncav_por_accion": -39.7,
+ "rentab_fcf_pct": 5.1,
+ "ev_ebit": 11.1,
+ "fcf_sobre_beneficio_pct": [
+  115.5,
+  83.7,
+  69.0,
+  28.3
+ ],
+ "rentab_dividendo_pct": 4.1,
+ "pay_out_pct": 50.5,
+ "recompras_pct": 0.1,
+ "numero_graham": 147.96,
+ "margen_graham_pct": -92.7,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 4.0,
+   "optimista": 8.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 8.6,
+ "valor_por_accion": {
+  "prudente": 167.0,
+  "base": 215.09,
+  "optimista": 274.64
+ },
+ "margen_seguridad_pct": -32.6,
+ "precio_con_margen_30": 150.56,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -11.2,
+  "rentabilidad_3a_pct": -57.4,
+  "rentabilidad_3a_anual_pct": -24.7,
+  "rentabilidad_5a_pct": -24.1,
+  "rentabilidad_5a_anual_pct": -5.4,
+  "volatilidad_anual_pct": 45.8,
+  "peor_caida_5a_pct": -77.3,
+  "peor_caida_5a_desde_hasta": "23-06-2024 → 22-03-2026"
+ },
+ "rango_52_semanas": [
+  224.25,
+  409.95
+ ],
+ "desde_maximo_52s_pct": -30.4,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 20006000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 26891000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 48557000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 20989000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 16740000000.0
+  }
+ ]
+}
