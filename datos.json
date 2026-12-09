@@ -1,0 +1,202 @@
+{
+  "fecha": "09-12-2026",
+  "titulo": "NVIDIA ante los 13 inversores",
+  "empresas": [
+    {
+      "ticker": "NVDA",
+      "nombre": "NVIDIA Corporation",
+      "bolsa": "Nasdaq",
+      "sector": "Semiconductores",
+      "que_hace": "Diseña los chips (GPU) y los sistemas completos con los que se entrena y se usa la inteligencia artificial en los centros de datos, que dan el 93 % de sus ventas.",
+      "precio": 131.96,
+      "moneda": "USD",
+      "fecha_precio": "09-12-2026",
+      "veredicto": "EL CONSEJO SE DIVIDE",
+      "conviccion": "BAJA",
+      "frase": "8 de 13 esperan: negocio excepcional (ROIC del 72,6 %) a PER 14,2, pero la investigación a Huang y el control interno frenan al consejo.",
+      "marcador": {"a_favor": 2, "a_la_espera": 8, "en_contra": 3, "nota": 45},
+      "votos": [
+        {"inversor": "Benjamin Graham", "estilo": "Margen de seguridad", "voto": "EN CONTRA", "confianza": 85,
+         "frase": "Balance sobresaliente, pero 131,96 $ es 3,6 veces el número de Graham de 36,82 $: eso no es margen de seguridad.",
+         "razones": [
+           "Número de Graham (lo máximo que pagaría) de 36,82 $: el precio está un 258 % por encima (metricas-NVDA.json). Ni duplicando el patrimonio, desfasado a 31-01-2026, pasaría de unos 52 $.",
+           "PER (años de beneficio que pagas) de 14,2: cumple el tope de 15. Pero el P/VC (precio frente a fondos propios) es de 20,39 frente a 1,5; el producto da ~290 frente a 22,5.",
+           "El balance sí cumple: liquidez de 3,91 (pide 2), deuda/patrimonio de 0,07 y beneficios 4 de 4 años. Falla el precio, no la solidez."
+         ],
+         "cambiaria": "Un precio cercano a 37 $, o un patrimonio actualizado mucho mayor con el P/VC a un múltiplo razonable.",
+         "precio_que_pagaria": 36.82},
+        {"inversor": "Warren Buffett", "estilo": "Negocio maravilloso a precio razonable", "voto": "A LA ESPERA", "confianza": 50,
+         "frase": "Negocio extraordinario, con un ROE del 101,5 % y casi sin deuda; con la dirección investigada, a 131,96 $ esperaría.",
+         "razones": [
+           "ROE (beneficio sobre fondos propios) de 19,8 / 69,2 / 91,9 / 76,3 % en 4 años y de 101,5 % en 12 meses; ROIC del 72,6 %; margen bruto del 74,8 % en el 3T. Foso: CUDA, el software que ata a los desarrolladores.",
+           "Caja neta de 40.000-50.000 M $ y flujo libre (caja que sobra tras invertir) de 148.723 M $ en 12 meses, el 80-91 % del beneficio. Pero la dirección está bajo investigación.",
+           "El precio descuenta un crecimiento del flujo libre del 17,9 % anual 5 años. Dos clientes directos sumaron el 36 % de las ventas del ejercicio 2026 (Nasdaq/Motley Fool)."
+         ],
+         "cambiaria": "Que baje hacia 85-90 $ y que la investigación termine sin hallazgos graves. Votaría en contra si se confirmara un incumplimiento de exportación o se corrigieran cuentas.",
+         "precio_que_pagaria": 85},
+        {"inversor": "Charlie Munger", "estilo": "Darle la vuelta al problema", "voto": "A LA ESPERA", "confianza": 55,
+         "frase": "Primero, lo que la hundiría: clientes que fabrican sus propios chips y un jefe investigado. A PER 14,2 el precio no es absurdo, pero espera.",
+         "razones": [
+           "(1) Pocos clientes, que además diseñan sus propios chips: dos clientes directos sumaron el 36 % de las ventas del ejercicio 2026 (Nasdaq/Motley Fool).",
+           "(2) Gobierno: investigación a Huang desde el 08-11-2026 y debilidades materiales de control declaradas el 04-12, con el 10-Q retrasado (CFO Dive, Nasdaq, AP).",
+           "(3) China y el ciclo: previsión del 4T sin China; cobros a 64 días (antes 60) e inventario de 39.700 M $ (antes 31.600 M $). A favor: ROIC del 72,6 % y se recuperó de una caída del 62,8 %."
+         ],
+         "cambiaria": "A favor, con un 10-Q limpio y la investigación cerrada sin problemas de integridad. En contra, si hay que corregir cuentas o se prueba un incumplimiento de exportación.",
+         "precio_que_pagaria": null},
+        {"inversor": "Michael Burry", "estilo": "Caja barata y mercado que odia la acción", "voto": "EN CONTRA", "confianza": 60,
+         "frase": "Un 4,6 % de rentabilidad del flujo libre no es una ganga: ni la caída del 46 % la deja barata.",
+         "razones": [
+           "Rentabilidad del flujo libre del 4,6 % (148.723 M $ entre 3,21 billones $) frente al 10 % que pide.",
+           "EV/EBIT (precio de la empresa entre su beneficio operativo) de 22,3, o de ~13 con el EBIT de 12 meses: por encima del 8 de una ganga.",
+           "Hay susto, no odio: 63 analistas la recomiendan con un objetivo medio de 239 $ (stockanalysis.com, 02-12-2026). Este año los directivos solo han vendido."
+         ],
+         "cambiaria": "Que la rentabilidad del flujo libre supere el 8-10 % (unos 62-77 $ por acción) o que los directivos compren con su propio dinero.",
+         "precio_que_pagaria": null},
+        {"inversor": "Mohnish Pabrai", "estilo": "El peor caso primero", "voto": "A LA ESPERA", "confianza": 65,
+         "frase": "Sobrevive de sobra, con 53.500 M $ de caja frente a 11.040 M $ de deuda, pero a 131,96 $ no hay el descuento que pide.",
+         "razones": [
+           "Peor caso: sobrevive. Caja de 53.500 M $, deuda de 11.040 M $ y liquidez de 3,91. El golpe sería en el precio (ya cayó un 62,8 % en 2021-2022).",
+           "Valor base del DCF (valor con flujos futuros descontados) de 63,65 $; aun con el flujo libre actual sin crecer, saldrían unos 61 $.",
+           "Riesgos que no puede medir: la investigación sigue abierta, el 93 % de las ventas es de centros de datos y el inventario ha subido un 26 % en un trimestre."
+         ],
+         "cambiaria": "Un precio de unos 44,55 $ (un 30 % por debajo del valor base) y la investigación cerrada.",
+         "precio_que_pagaria": 44.55},
+        {"inversor": "Francisco García Paramés", "estilo": "Valor prudente y horizonte de 10 años", "voto": "EN CONTRA", "confianza": 55,
+         "frase": "Vale 51,52 $ con prudencia y cotiza a 131,96 $: pagaría 2,6 veces su valor por la moda de la inteligencia artificial.",
+         "razones": [
+           "Valor prudente de 51,52 $ frente a un precio de 131,96 $; el número de Graham (36,82 $) apunta en la misma dirección.",
+           "Es el símbolo de una moda: ha subido un 34,3 % al año en 5 años, con una volatilidad del 47,9 % y un PER sobre beneficios que pueden ser de pico.",
+           "A 10 años depende de que sus grandes clientes sigan gastando. La previsión de margen bruto para el 4T baja al 71-72 % y deja fuera China."
+         ],
+         "cambiaria": "Un precio cercano a 51 $, o que el gasto en inteligencia artificial demuestre ser estable durante varios años.",
+         "precio_que_pagaria": 51.52},
+        {"inversor": "Peter Lynch", "estilo": "Crecimiento a precio razonable (PEG)", "voto": "A FAVOR", "confianza": 58,
+         "frase": "Crecimiento rápido, PER de 14,2 y PEG de 0,57: la historia cuadra, aunque con beneficios de pico no se fía a ciegas.",
+         "razones": [
+           "Categoría: crecimiento rápido con rasgo cíclico. Ventas del 3T de 115.800 M $, un 103 % más que un año antes.",
+           "PEG (PER entre crecimiento) de 0,57 con el crecimiento recortado al 25 %: por debajo de 1, atractivo para su método.",
+           "Avisos: inventario +26 % en un trimestre, cobros a 64 días y una previsión del 4T de solo +12 % sobre el trimestre anterior."
+         ],
+         "cambiaria": "Pasaría a la espera si el inventario crece más que las ventas o no se cumple la previsión del 4T, y en contra si acaba en sanciones o en cuentas corregidas.",
+         "precio_que_pagaria": null},
+        {"inversor": "Philip Fisher", "estilo": "Los 15 puntos de calidad", "voto": "A LA ESPERA", "confianza": 55,
+         "frase": "Cumple 9 de 15 puntos: producto, I+D de 18.497 M $ y margen del 74,8 %. Pero la integridad de la dirección está en duda.",
+         "razones": [
+           "Cumple con claridad mercado, I+D (+43 %), márgenes, producto nuevo (Rubin), plantilla (Huang, mejor consejero delegado de Glassdoor 2026, con datos anteriores a la investigación) y no diluye a los accionistas.",
+           "No cumple o es dudoso en lo que más pesa: integridad de la dirección, control contable y franqueza con los inversores (10-Q retrasado, debilidades materiales).",
+           "Pagaría caro por una empresa excepcional, pero no sin saber si la dirección es de fiar."
+         ],
+         "cambiaria": "A favor, si la investigación se cierra sin hallazgos graves y el 10-Q sale con los controles corregidos.",
+         "precio_que_pagaria": null},
+        {"inversor": "Cathie Wood", "estilo": "Innovación disruptiva", "voto": "A FAVOR", "confianza": 72,
+         "frase": "Ventas un 103 % arriba y un mercado de 3-4 billones $ hasta 2030, según la empresa: cambia cómo se computa. El riesgo, los chips a medida.",
+         "razones": [
+           "Cambia el sector: de chips sueltos a sistemas completos de centro de datos, con escala y márgenes (74,8 %) que crecen a la vez.",
+           "Mercado: la empresa calcula 3-4 billones $ de gasto en infraestructura de IA hasta 2030 (es su propia previsión, no una independiente).",
+           "I+D de 18.497 M $ (+43 %). En contra: TrendForce prevé que los chips a medida crezcan un 44,6 % en 2026, frente al 16,1 % de las GPU."
+         ],
+         "cambiaria": "Pasaría a la espera si las ventas crecen menos de un 25 % interanual o si los chips a medida le quitan cuota de forma visible.",
+         "precio_que_pagaria": null},
+        {"inversor": "Stanley Druckenmiller", "estilo": "Tendencia y ciclo", "voto": "A LA ESPERA", "confianza": 50,
+         "frase": "El beneficio sube (+9,4 % en el trimestre), pero las ventas pasan a crecer un 12 % y el precio sigue cayendo. Sin un giro, espera.",
+         "razones": [
+           "Las ventas crecen un 20 % trimestral en el 3T, pero la previsión del 4T es de +12 %, con el margen bruto bajando del 74,8 % al 71-72 %.",
+           "Inventario +26 % en un trimestre: más señal de frenazo que de aceleración.",
+           "Bernstein cree que el mercado ya descuenta que el gasto en IA toque techo en 2027 (TIKR, 02-12-2026). La acción está un 45,8 % por debajo de su máximo."
+         ],
+         "cambiaria": "Que el 4T supere los 130.000 M $ con un margen por encima del 72 % y que los grandes clientes suban su gasto de 2027.",
+         "precio_que_pagaria": null},
+        {"inversor": "Bill Ackman", "estilo": "Negocio dominante y palanca", "voto": "A LA ESPERA", "confianza": 50,
+         "frase": "Dominante, con 148.723 M $ de flujo libre y 227.300 M $ de recompras autorizadas, pero con la investigación abierta todavía no entraría.",
+         "razones": [
+           "Dominante y con mucha caja (ROIC del 72,6 %), aunque no es sencilla ni predecible: el 93 % de las ventas sale de centros de datos.",
+           "Palanca: quedan 227.300 M $ de recompras autorizadas (~7 % de la capitalización) hasta el año fiscal 2028.",
+           "El 10-Q va con retraso y hay debilidades materiales de control (CFO Dive, Nasdaq): hay descuento, pero no se sabe cómo acabará."
+         ],
+         "cambiaria": "Un 10-Q sin cambios en las cuentas y la investigación cerrada con los controles reforzados.",
+         "precio_que_pagaria": null},
+        {"inversor": "Nassim Taleb", "estilo": "Fragilidad y colas", "voto": "A LA ESPERA", "confianza": 55,
+         "frase": "El balance aguanta, con unos 50.000 M $ de caja neta, pero depende de pocos clientes, de Taiwán y de un hombre investigado.",
+         "razones": [
+           "Robusta en lo financiero: deuda/patrimonio de 0,07 y liquidez de 3,91.",
+           "Frágil fuera del balance: inventario de 39.700 M $, cobros de 81.000 M $ a 64 días y compromisos de compra crecientes (390.000 M $ según un solo medio, sin confirmar).",
+           "Gobierno y regulación: investigación abierta, debilidades de control y China fuera de la previsión. Volatilidad del 47,9 % y una caída del 62,8 % en 2021-2022."
+         ],
+         "cambiaria": "Votaría a favor con la investigación cerrada sin sanciones y un 10-Q limpio, y en contra si hay que corregir cuentas o llegan sanciones de exportación.",
+         "precio_que_pagaria": null},
+        {"inversor": "Aswath Damodaran", "estilo": "Valor con supuestos a la vista", "voto": "A LA ESPERA", "confianza": 55,
+         "frase": "131,96 $ exige que la caja libre crezca un 14-15 % al año durante cinco años; es creíble, pero con un 8 % salen 102 $.",
+         "razones": [
+           "La historia: vende el «pico y la pala» de la inteligencia artificial y depende de que sus clientes sigan invirtiendo.",
+           "El DCF del archivo (51,52 / 63,65 / 78,63 $) es muy prudente, porque parte de ~83.000 M $ de flujo libre.",
+           "Su DCF, que parte de los 148.723 M $ y pide un 10 % de rentabilidad: 74 $ con un 0 % de crecimiento, 87 $ con un 4 %, 102 $ con un 8 % y 135 $ con un 15 %."
+         ],
+         "cambiaria": "Pasaría a favor con un precio cerca de 100 $, o si el 4T y 2027 confirman un crecimiento cercano al 15 % sin perder margen.",
+         "precio_que_pagaria": 102}
+      ],
+      "metricas_clave": [
+        {"que": "PER", "valor": "14,2", "explicacion": "años de beneficio que pagas", "pide": "15 como mucho", "quien": "Graham", "cumple": true},
+        {"que": "Número de Graham", "valor": "36,82 $", "explicacion": "lo máximo que pagaría Graham", "pide": "precio por debajo", "quien": "Graham", "cumple": false},
+        {"que": "P/VC", "valor": "20,39", "explicacion": "precio frente a fondos propios", "pide": "1,5 como mucho", "quien": "Graham", "cumple": false},
+        {"que": "ROE", "valor": "101,5 %", "explicacion": "beneficio sobre fondos propios", "pide": "más del 15 % todos los años", "quien": "Buffett", "cumple": true},
+        {"que": "ROIC", "valor": "72,6 %", "explicacion": "rentabilidad del capital invertido", "pide": "más del 15 %", "quien": "Munger", "cumple": true},
+        {"que": "PEG", "valor": "0,57", "explicacion": "PER entre el crecimiento", "pide": "menos de 1", "quien": "Lynch", "cumple": true},
+        {"que": "Rentabilidad del flujo libre", "valor": "4,6 %", "explicacion": "caja libre entre capitalización", "pide": "10 % o más", "quien": "Burry", "cumple": false},
+        {"que": "EV/EBIT", "valor": "22,3 (~13 con 12 meses)", "explicacion": "precio de la empresa entre beneficio operativo", "pide": "8 como mucho", "quien": "Burry", "cumple": false},
+        {"que": "Deuda/patrimonio", "valor": "0,07", "explicacion": "deuda frente a fondos propios", "pide": "menos de 0,5", "quien": "Buffett", "cumple": true},
+        {"que": "Liquidez corriente", "valor": "3,91", "explicacion": "activo corriente entre pasivo corriente", "pide": "2 o más", "quien": "Graham", "cumple": true},
+        {"que": "Margen frente al DCF base", "valor": "-107 %", "explicacion": "descuento sobre el valor calculado", "pide": "30 % o más", "quien": "Pabrai", "cumple": false},
+        {"que": "Crecimiento de las ventas (3T)", "valor": "+103 %", "explicacion": "frente al mismo trimestre de 2025", "pide": "más del 25 %", "quien": "Wood", "cumple": true}
+      ],
+      "valor": {"prudente": 51.52, "base": 63.65, "optimista": 78.63, "margen_pct": -107.3,
+                "supuestos": "Parte de la media del flujo libre de 3 años y 12 meses (~83.000 M $, frente a 148.723 M $ actuales); crece un 0/4/8 % durante 5 años y luego un 2 %; rentabilidad pedida del 10 %. Es muy prudente: partiendo del flujo actual, Damodaran obtiene 74-102 $.",
+                "crecimiento_que_descuenta_pct": 17.9},
+      "gestor": {
+        "razonado": "El consejo no se divide por el negocio, que casi todos ven excepcional (ROIC del 72,6 %, caja neta y ventas un 103 % arriba), sino por dos dudas. La primera es el precio: los métodos de valor (Graham, Paramés, Burry) piden entre 37 y 77 $. La segunda es el gobierno: la investigación a Huang y las debilidades de control declaradas el 04-12-2026 hacen que 8 de 13 esperen en vez de entrar. Solo los métodos de crecimiento (Lynch y Wood) entrarían a 131,96 $, apoyados en un PER de 14,2 que puede ser de pico.",
+        "a_favor": [
+          "Rentabilidad excepcional: ROIC del 72,6 % y margen bruto del 74,8 % en el 3T.",
+          "Balance a prueba de golpes: 53.500 M $ de caja frente a 11.040 M $ de deuda.",
+          "Crecimiento aún fuerte: ventas de 115.800 M $ en el 3T (+103 %) y previsión de 130.000 M $ para el 4T.",
+          "Recompras: 227.300 M $ autorizados, ~7 % de la capitalización."
+        ],
+        "en_contra": [
+          "Investigación abierta al consejero delegado desde el 08-11-2026 y debilidades materiales de control (10-Q retrasado el 04-12-2026).",
+          "Rentabilidad del flujo libre de solo el 4,6 % y precio 3,6 veces el número de Graham.",
+          "Señales de frenazo: inventario +26 % en un trimestre, cobros a 64 días y margen previsto del 71-72 %.",
+          "Concentración: el 93 % de las ventas sale de centros de datos y unos pocos clientes grandes que diseñan sus propios chips."
+        ],
+        "riesgos": [
+          "Que la investigación acabe en una corrección de cuentas o en sanciones por los controles de exportación (CFO Dive y Nasdaq, 04-12-2026).",
+          "Que el gasto en IA de los grandes clientes toque techo en 2027 (Bernstein, vía TIKR, 02-12-2026).",
+          "Competencia de los chips a medida de Google, Amazon y Broadcom (TrendForce, vía Tom's Hardware).",
+          "China, fuera de la previsión, y dependencia de la fabricación en Taiwán.",
+          "Volatilidad del 47,9 % al año: ya cayó un 62,8 % en 2021-2022."
+        ],
+        "que_cambiaria": [
+          "Un 10-Q presentado sin cambios en las cuentas y la investigación cerrada sin hallazgos graves: Buffett, Munger, Fisher, Taleb y Ackman podrían pasar a favor.",
+          "Unos resultados del 4T por encima de 130.000 M $ con un margen bruto superior al 72 %.",
+          "Un precio de 85-100 $: Buffett y Damodaran verían margen.",
+          "En sentido contrario: corregir cuentas, sanciones de exportación o un recorte de la previsión."
+        ],
+        "precio_orientativo": "Con la investigación cerrada, por debajo de unos 85-100 $ la mayoría del consejo vería margen; los métodos más estrictos piden 37-52 $ (dato del análisis, no un consejo).",
+        "hitos": [
+          {"fecha": "09-12-2026", "que": "Fin del plazo ampliado para presentar el 10-Q del 3T"},
+          {"fecha": "02-2027", "que": "Resultados del 4T y del año fiscal 2027 (fecha sin confirmar)"}
+        ]
+      },
+      "cotizacion": {"rentabilidad_1a_pct": -24.6, "rentabilidad_5a_anual_pct": 34.3, "volatilidad_anual_pct": 47.9, "peor_caida_5a_pct": -62.8, "max_52": 243.37, "min_52": 124.5}
+    }
+  ],
+  "fuentes": [
+    {"nombre": "Yahoo Finance: cotización y cuentas (descargado el 09-12-2026)", "enlace": "https://finance.yahoo.com/quote/NVDA/"},
+    {"nombre": "NVIDIA, nota de prensa del 3T del año fiscal 2027 (SEC, 17-11-2026)", "enlace": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm"},
+    {"nombre": "NVIDIA, comentario del CFO del 3T del año fiscal 2027 (SEC)", "enlace": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27cfocommentary.htm"},
+    {"nombre": "CFO Dive: NVIDIA declara debilidades materiales y retrasa el 10-Q", "enlace": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/"},
+    {"nombre": "Nasdaq: el 10-Q de NVIDIA llega tarde", "enlace": "https://www.nasdaq.com/articles/nvidias-q-10-report-late-heres-what-you-need-know"},
+    {"nombre": "AP (NY1): NVIDIA incumple el plazo de la SEC (04-12-2026)", "enlace": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/04/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs"},
+    {"nombre": "StockAnalysis: previsiones de los analistas (02-12-2026)", "enlace": "https://stockanalysis.com/stocks/nvda/forecast?date=2026-12-02"},
+    {"nombre": "TIKR: el mercado descuenta un techo del gasto en IA en 2027 (02-12-2026)", "enlace": "https://www.tikr.com/blog/nvidias-cfo-sees-no-sign-of-an-ai-capex-peak-the-buy-side-is-pricing-one-probably-in-2027"},
+    {"nombre": "Tom's Hardware: chips de IA a medida (mayo de 2026)", "enlace": "https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia"},
+    {"nombre": "Nasdaq/Motley Fool: concentración de clientes", "enlace": "https://www.nasdaq.com/articles/nvidia-stock-has-1-problem-heres-why-im-buying-anyway"}
+  ]
+}
