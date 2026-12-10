@@ -1,0 +1,124 @@
+{
+ "ticker": "IBKR",
+ "nombre": "Interactive Brokers Group, Inc.",
+ "precio": 79.73,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 10.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: IBKR Inc. (acciones de clase A, 445 M) solo posee una parte (≈una cuarta parte) de IBG LLC; el resto es de los fundadores (Thomas Peterffy) vía IBG Holdings. Todo se mide por acción de clase A: beneficio atribuible de 12 meses a 30-09-2026, 1.177 M $ (Yahoo; BPA diluido del 3T 2026 0,69 $, nota de prensa del 15-10-2026). El flujo libre de Yahoo (12.184 M $) es consolidado y mezcla el dinero de clientes: no vale; se usa el beneficio atribuible. Crecimiento del 15 %: cuentas +35 % y BPA +17 % interanual en el 3T 2026, pero los ingresos por intereses bajarían con tipos más bajos."
+ ],
+ "capitalizacion": 35512867469.0,
+ "per": 30.2,
+ "bpa": 2.642,
+ "p_vc": 6.62,
+ "vc_por_accion": 12.04,
+ "roe_pct": 20.4,
+ "roe_historico_pct": [
+  13.3,
+  16.7,
+  17.6,
+  18.3
+ ],
+ "roic_pct": 152.5,
+ "anos": [],
+ "crec_beneficio_anual_pct": 37.3,
+ "cambio_acciones_pct": 8.2,
+ "crec_bpa_anual_pct": 33.7,
+ "peg": 1.21,
+ "deuda_neta": -4944000000.0,
+ "deuda_sobre_patrimonio": 0.0,
+ "liquidez_corriente": 1.13,
+ "ncav_por_accion": -10.5,
+ "rentab_fcf_pct": 3.3,
+ "ev_ebit": 3.4,
+ "fcf_sobre_beneficio_pct": [
+  1026.1,
+  749.2,
+  1149.0,
+  1600.0
+ ],
+ "rentab_dividendo_pct": 0.5,
+ "pay_out_pct": 13.6,
+ "recompras_pct": 0.2,
+ "numero_graham": 26.76,
+ "margen_graham_pct": -197.9,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 10.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 15.2,
+ "valor_por_accion": {
+  "prudente": 66.05,
+  "base": 79.14,
+  "optimista": 95.09
+ },
+ "margen_seguridad_pct": -0.7,
+ "precio_con_margen_30": 55.4,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 24.3,
+  "rentabilidad_3a_pct": 283.5,
+  "rentabilidad_3a_anual_pct": 56.5,
+  "rentabilidad_5a_pct": 318.4,
+  "rentabilidad_5a_anual_pct": 33.1,
+  "volatilidad_anual_pct": 36.0,
+  "peor_caida_5a_pct": -37.6,
+  "peor_caida_5a_desde_hasta": "10-02-2025 → 31-03-2025"
+ },
+ "rango_52_semanas": [
+  62.1,
+  98.75
+ ],
+ "desde_maximo_52s_pct": -19.3,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 263000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 284000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 267000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 312000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 314000000.0
+  }
+ ]
+}
