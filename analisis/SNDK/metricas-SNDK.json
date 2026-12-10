@@ -1,0 +1,114 @@
+{
+ "ticker": "SNDK",
+ "nombre": "Sandisk Corporation",
+ "precio": 93.42,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2026-06-30",
+ "banco": false,
+ "descuento_pct": 10.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Acciones tras el split 8 por 1 (efectivo el 20-11-2026): 146 M × 8 ≈ 1.168 M (Yahoo no lo ha ajustado; dato sin la dilución de opciones: el BPA diluido del 1T fiscal 2027 implica ≈154 M × 8 ≈ 1.232 M). Beneficio, flujo libre y EBIT de 12 meses a 02-10-2026 (Yahoo; nota de prensa del 1T fiscal 2027, 29-10-2026). Son cifras del pico del ciclo de la memoria NAND: crecimiento base del 0 % porque Bernstein y TrendForce ven precios bajando en 2027 (07-12-2026)."
+ ],
+ "capitalizacion": 109114560000.0,
+ "per": 5.6,
+ "bpa": 16.628,
+ "p_vc": 6.93,
+ "vc_por_accion": 13.47,
+ "roe_pct": 91.6,
+ "roe_historico_pct": [
+  -19.3,
+  -7.3,
+  -10.4
+ ],
+ "roic_pct": 117.8,
+ "anos": [],
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 0.0,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": -4585000000.0,
+ "deuda_sobre_patrimonio": 0.01,
+ "liquidez_corriente": 2.29,
+ "ncav_por_accion": 5.14,
+ "rentab_fcf_pct": 15.9,
+ "ev_ebit": 5.0,
+ "fcf_sobre_beneficio_pct": [
+  43.5,
+  70.7,
+  7.3,
+  100.5
+ ],
+ "recompras_pct": 4.1,
+ "numero_graham": 71.0,
+ "margen_graham_pct": -31.6,
+ "anos_con_beneficio": "1 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.0,
+   "optimista": 4.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 10.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": -11.6,
+ "valor_por_accion": {
+  "prudente": 173.75,
+  "base": 173.75,
+  "optimista": 215.44
+ },
+ "margen_seguridad_pct": 46.2,
+ "precio_con_margen_30": 121.62,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 262.5,
+  "volatilidad_anual_pct": 110.5,
+  "peor_caida_5a_pct": -71.0,
+  "peor_caida_5a_desde_hasta": "15-06-2026 → 16-11-2026"
+ },
+ "rango_52_semanas": [
+  24.938,
+  294.299
+ ],
+ "desde_maximo_52s_pct": -68.3,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 112000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 803000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 3615000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 6903000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 8101000000.0
+  }
+ ]
+}
