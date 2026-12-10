@@ -1,0 +1,392 @@
+{
+ "fecha": "10-12-2026",
+ "titulo": "On Holding ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "ONON",
+   "nombre": "On Holding AG",
+   "bolsa": "NYSE",
+   "sector": "Consumo: calzado y ropa de deporte",
+   "que_hace": "Marca suiza de zapatillas y ropa de deporte premium (correr, tenis, día a día), vendida a tiendas y directamente al cliente; los fundadores la controlan.",
+   "precio": 31.18,
+   "moneda": "USD",
+   "fecha_precio": "09-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "MEDIA",
+   "frase": "Marca que crece un 17 % con caja neta, pero a 31 $ apenas hay margen y el frenazo de América pide esperar.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 10,
+    "en_contra": 2,
+    "nota": 43
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 88,
+     "frase": "Paga 31,18 $ por algo que, con sus números, vale unos 13,45 $: no hay margen de seguridad.",
+     "razones": [
+      "PER 22,3 × P/VC 5,43 ≈ 121; su tope es 22,5.",
+      "Número de Graham de 11,55 CHF (≈13,45 $), un 57 % por debajo del precio.",
+      "A favor: liquidez corriente de 2,71, caja neta y beneficios 4 de 4 años; pero no paga dividendo."
+     ],
+     "cambiaria": "Un precio cerca de 13-14 $ (su número de Graham).",
+     "precio_que_pagaria": 13.45
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Foso y dueño",
+     "voto": "A LA ESPERA",
+     "confianza": 58,
+     "frase": "Marca querida con márgenes altos y caja neta, pero el foso de una zapatilla de moda está por demostrar a 20 años vista.",
+     "razones": [
+      "ROE del 13,5 % y ROIC del 13,8 %: buenos, no excepcionales.",
+      "Margen bruto del 72,6 % en el 3T 2026 (67,5 % previsto para el año) y caja neta de ≈557 M CHF.",
+      "Dos rebajas de previsión en 2026 y relevo del consejero delegado: menos previsible de lo que le gusta."
+     ],
+     "cambiaria": "Un precio cerca de 28 $ con el crecimiento confirmado, o varios años más de márgenes estables.",
+     "precio_que_pagaria": 28.29
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Calidad a precio justo y evitar tonterías",
+     "voto": "A LA ESPERA",
+     "confianza": 52,
+     "frase": "Buen negocio con fundadores al mando, pero la moda es enemiga del interés compuesto.",
+     "razones": [
+      "Fundadores con control (acciones de clase B) y compra de 60.000 acciones de Coppetti a 36,64 $ en mayo de 2026.",
+      "Inversión al revés: ¿qué la mata? Que la marca pase de moda, como otras zapatillas de éxito.",
+      "Precio razonable, no regalado: el PER sin aranceles es de 22,3."
+     ],
+     "cambiaria": "Pruebas de que la marca aguanta fuera del boom de correr (ropa, tenis, Asia) durante varios años.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Contrario y flujo de caja",
+     "voto": "EN CONTRA",
+     "confianza": 70,
+     "frase": "Rentabilidad del flujo libre del 4,1 %: para un contrario, la caída del 36 % aún no deja una ganga.",
+     "razones": [
+      "Flujo libre de 12 meses ≈360 M CHF sin las devoluciones de aranceles: rentabilidad del 4,1 %.",
+      "EV/EBIT recalculado de 16-18 con el beneficio operativo de 12 meses (el 36,6 del script usa el EBIT de 2025).",
+      "Sin recompras y con dilución del 4,6 % desde 2022 por pagos en acciones."
+     ],
+     "cambiaria": "Una rentabilidad del flujo libre por encima del 8-10 %, es decir, un precio muy inferior.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 70,
+     "frase": "La caja neta limita la pérdida, pero a 31 $ el lado bueno no compensa lo bastante.",
+     "razones": [
+      "Caja neta de ≈557 M CHF y sin deuda que preocupe.",
+      "Copia a buenos inversores: el fundador Coppetti compró a 36,64 $ en mayo de 2026.",
+      "El caso «cara gano mucho» exige un precio de ≈20 $."
+     ],
+     "cambiaria": "Un precio cerca de 20 $.",
+     "precio_que_pagaria": 19.79
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor con paciencia",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Empresa de calidad castigada, pero el precio aún no da el descuento que pide sobre su valor.",
+     "razones": [
+      "Negocio sencillo de entender y con marca, al estilo de las empresas de consumo que le gustan.",
+      "La caída del 47 % desde el máximo de 52 semanas acerca el precio, sin llegar al descuento buscado.",
+      "Paciencia: hace falta ver si el frenazo de América es pasajero."
+     ],
+     "cambiaria": "Un precio cerca de 22-23 $.",
+     "precio_que_pagaria": 22.59
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "Marca de la calle que sigue creciendo un 17 % con caja neta; con un PER de 22 y un PEG cercano a 1, aún tiene recorrido.",
+     "razones": [
+      "Categoría: crecimiento rápido que se frena; ventas del 3T 2026 +17,2 % (+17,8 % a tipo constante) y previsión de 2026 de +20-23 %.",
+      "PEG propio de 1,1-1,5 (con crecimientos del 15-20 %); 0,89 con el 25 % del script.",
+      "Caja neta de ≈557 M CHF, deuda/patrimonio 0,32 y la acción un 47,6 % por debajo de su máximo de 52 semanas."
+     ],
+     "cambiaria": "A LA ESPERA si el crecimiento total baja del 15 % (PEG por encima de 1,5); EN CONTRA si se pagara más de 35 $ sin mejora del beneficio.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Los 15 puntos y el rumor",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Cumple 8 de 15 puntos con claridad; producto y recorrido excelentes, pero el relevo del consejero delegado y la durabilidad dudosa piden esperar.",
+     "razones": [
+      "Recorrido (Asia +48,2 %, ropa +38,7 % en el 3T), venta directa en alza y márgenes altos.",
+      "Dudas: salida del consejero delegado Hoffmann (anunciada el 25-03-2026, efectiva el 01-05-2026) y previsión rebajada en 2026.",
+      "Quejas de durabilidad en reseñas de clientes, sin prueba independiente; faltan datos de I+D y de empleados."
+     ],
+     "cambiaria": "A FAVOR con una dirección consolidada y datos de I+D y de empleados positivos; EN CONTRA si la durabilidad se confirma como problema general.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A LA ESPERA",
+     "confianza": 45,
+     "frase": "Crece más de un 15 % y gana margen, pero CloudTec es una ventaja de diseño y marca, no una tecnología que cambie el calzado.",
+     "razones": [
+      "CloudTec y LightSpray son diferenciales, pero sin pruebas de que cambien el coste del sector.",
+      "Mercado de calzado premium que crece un 7,5-8,8 % al año (Mordor, Technavio): sólido, no exponencial.",
+      "Crecimiento del 17-23 %, por debajo de su umbral ideal del 25 %."
+     ],
+     "cambiaria": "A FAVOR con ventas por encima del 25 % anual y LightSpray reduciendo costes de forma demostrada; EN CONTRA por debajo del 10 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Liquidez y momento",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "La tendencia es bajista y el crecimiento debe acelerar en el 4T para cumplir la previsión: aún no hay señal.",
+     "razones": [
+      "Acción -36,1 % en un año y cerca del mínimo de 52 semanas (26,37 $).",
+      "Ventas del 3T +17,8 % a tipo constante frente a una previsión anual de +20-23 %: el 4T tiene que acelerar.",
+      "Mayorista de América frenándose (+13,0 % en el 3T)."
+     ],
+     "cambiaria": "Un 4T por encima del +20 % a tipo constante y una previsión de 2027 creíble.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Se explica en una frase y la caja es real, pero no es dominante y falta la palanca que la desbloquee.",
+     "razones": [
+      "Flujo libre de ≈360 M CHF y caja neta de 556,7 M CHF.",
+      "Previsión de 2026 rebajada en marzo y en agosto: no es del todo predecible.",
+      "Fundadores de vuelta como co-CEO; sin recompras pese a la caja."
+     ],
+     "cambiaria": "Una recompra con la caja neta, un plan de venta directa y ropa con metas de margen, o un precio cerca de 24 $.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Antifrágil y colas",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "La caja neta le permite aguantar un golpe, pero vive de la moda y de los aranceles de EE. UU.",
+     "razones": [
+      "Caja neta y liquidez corriente de 2,71: resistente a un mal año.",
+      "Volatilidad del 46 % anual y peor caída del 58,4 % en cinco años.",
+      "Dependencia de la moda y de los aranceles (fabricación en Asia)."
+     ],
+     "cambiaria": "Un precio cerca de 24 $, que limite la pérdida en el peor escenario.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Calzado premium que crece un 20 % pero se frena; el precio pide un 12,9 % anual de flujo libre: creíble, pero sin margen.",
+     "razones": [
+      "Valor de 28,3 / 34,6 / 42,2 $ (prudente / base / optimista); margen del 9,8 % sobre el valor base.",
+      "El precio descuenta un crecimiento del flujo libre del 12,9 % al año durante 5 años.",
+      "Falta restar la remuneración en acciones: cada 50 M CHF al año restaría ≈14 % al valor."
+     ],
+     "cambiaria": "A FAVOR por debajo de unos 24 $ o si el 4T confirma ventas +20 % y un flujo libre por encima de 400 M CHF; EN CONTRA si el crecimiento cae por debajo del 10 %.",
+     "precio_que_pagaria": 24.0
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (sin devoluciones de aranceles)",
+     "valor": "22,3",
+     "explicacion": "años de beneficio que pagas",
+     "pide": "15 como mucho",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "P/VC",
+     "valor": "5,43",
+     "explicacion": "precio frente al valor contable",
+     "pide": "1,5 como mucho",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROE",
+     "valor": "13,5 %",
+     "explicacion": "beneficio sobre el dinero de los accionistas",
+     "pide": "15 % o más",
+     "quien": "Buffett",
+     "cumple": false
+    },
+    {
+     "que": "ROIC",
+     "valor": "13,8 %",
+     "explicacion": "rentabilidad del capital invertido",
+     "pide": "más del 12 %",
+     "quien": "Munger",
+     "cumple": true
+    },
+    {
+     "que": "PEG",
+     "valor": "0,89 (1,1-1,5 con un crecimiento realista)",
+     "explicacion": "PER frente al crecimiento",
+     "pide": "1 o menos",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Deuda / patrimonio",
+     "valor": "0,32 (caja neta de 557 M CHF)",
+     "explicacion": "cuánto debe frente a lo que tiene",
+     "pide": "menos de 0,5",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "Liquidez corriente",
+     "valor": "2,71",
+     "explicacion": "activo corriente frente a deudas a corto",
+     "pide": "2 o más",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "4,1 %",
+     "explicacion": "flujo libre frente a lo que pagas",
+     "pide": "8 % o más",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "EV/EBIT",
+     "valor": "≈16-18 (36,6 con el EBIT de 2025)",
+     "explicacion": "precio de toda la empresa frente a su beneficio operativo",
+     "pide": "10 o menos",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento de ventas",
+     "valor": "+17,2 % (3T 2026)",
+     "explicacion": "cuánto crecen las ventas",
+     "pide": "15 % o más",
+     "quien": "Lynch",
+     "cumple": true
+    },
+    {
+     "que": "Margen bruto",
+     "valor": "72,6 % en el 3T (67,5 % previsto en 2026)",
+     "explicacion": "lo que queda de cada venta tras fabricar",
+     "pide": "alto y estable",
+     "quien": "Fisher",
+     "cumple": true
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "12,9 % al año",
+     "explicacion": "flujo libre que justifica el precio",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": true
+    }
+   ],
+   "valor": {
+    "prudente": 28.3,
+    "base": 34.6,
+    "optimista": 42.2,
+    "margen_pct": 9.8,
+    "supuestos": "Valor con flujos descontados en CHF pasado a $ (0,8589 CHF por $, 09-12-2026). Flujo libre de partida de ≈360 M CHF (12 meses a 30-09-2026, sin 52,6 M CHF de devoluciones puntuales de aranceles), que crece un 11 %, un 15 % o un 19 % durante 5 años y luego un 2 %; descuento del 10 %. No resta la remuneración en acciones (sin dato en los archivos): cada 50 M CHF al año restaría ≈14 % al valor.",
+    "crecimiento_que_descuenta_pct": 12.9
+   },
+   "gestor": {
+    "razonado": "El consejo ve una buena marca: crece un 17 %, tiene un margen bruto de ≈70 %, caja neta de 557 M CHF y fundadores al mando. Pero tras caer un 36 % en un año el precio de 31,18 $ sigue cerca del valor base (34,6 $) y no deja margen: descuenta un 12,9 % anual de flujo libre, con el mayorista de América frenándose, dos rebajas de previsión y un relevo del consejero delegado. Solo Lynch entraría ya; Graham y Burry la ven cara, y diez esperan un precio de 20-28 $ o la confirmación del 4T.",
+    "a_favor": [
+     "Ventas del 3T 2026 +17,2 % (+17,8 % a tipo constante), Asia-Pacífico +48,2 % y ropa +38,7 %.",
+     "Caja neta de ≈557 M CHF y liquidez corriente de 2,71.",
+     "El fundador Coppetti compró 60.000 acciones a 36,64 $ en mayo de 2026."
+    ],
+    "en_contra": [
+     "Rentabilidad del flujo libre de solo el 4,1 % y margen de seguridad del 9,8 % sobre el valor base.",
+     "Previsión de 2026 rebajada en marzo y en agosto; mayorista de América +13,0 % en el 3T.",
+     "El EBITDA ajustado del 3T (27,6 %) baja al 21,9 % sin las devoluciones puntuales de aranceles."
+    ],
+    "riesgos": [
+     "Que la marca pase de moda, como otras zapatillas de éxito.",
+     "Aranceles de EE. UU. sobre la fabricación en Asia.",
+     "Relevo en la dirección: Hoffmann se fue el 01-05-2026 y los fundadores son co-CEO.",
+     "Volatilidad del 46 % anual y peor caída del 58,4 % en cinco años; dilución por pagos en acciones."
+    ],
+    "que_cambiaria": [
+     "Un precio por debajo de unos 25 $: la mayoría vería margen de seguridad.",
+     "Que el 4T de 2026 crezca por encima del 20 % a tipo constante y la previsión de 2027 sea creíble.",
+     "Una recompra con la caja neta o un flujo libre por encima de 400 M CHF."
+    ],
+    "precio_orientativo": "Por debajo de unos 25 $ la mayoría del consejo la vería con margen de seguridad (dato del análisis, no un consejo).",
+    "hitos": [
+     {
+      "fecha": "03-2027",
+      "que": "Resultados del 4T y del año 2026 y previsión de 2027 (fecha por confirmar)"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -36.1,
+    "rentabilidad_5a_anual_pct": -4.0,
+    "volatilidad_anual_pct": 46.1,
+    "peor_caida_5a_pct": -58.4,
+    "max_52": 51.08,
+    "min_52": 26.37
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: ONON y cambio CHF=X (09-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/ONON/"
+  },
+  {
+   "nombre": "On: resultados del 3T 2026 (10-11-2026)",
+   "enlace": "https://s21.q4cdn.com/241001792/files/content_files/2026-11-10_On-Reports-Results-for-the-Third-Quarter.pdf"
+  },
+  {
+   "nombre": "On: resultados del 4T y del año 2025",
+   "enlace": "https://investors.on-running.com/news/news-details/2026/On-Announces-Fourth-Quarter-and-Full-Year-Results-and-the-Filing-of-its-Annual-Report-on-Form-20-F-for-2025/default.aspx"
+  },
+  {
+   "nombre": "HL: On nombra co-CEO a Allemann y Coppetti",
+   "enlace": "https://www.hl.co.uk/shares/stock-market-news/company--news/on-holding-names-founders-allemann-and-coppetti-co-ceos"
+  },
+  {
+   "nombre": "Yahoo Finance: segundo cambio de CEO en un año",
+   "enlace": "https://finance.yahoo.com/markets/stocks/articles/second-ceo-change-could-indicate-184016399.html"
+  },
+  {
+   "nombre": "Yahoo Finance: el crecimiento vendrá de Asia y EMEA",
+   "enlace": "https://finance.yahoo.com/news/growth-likely-come-asia-emea-174233856.html"
+  },
+  {
+   "nombre": "Nasdaq: rendimiento de Asia-Pacífico",
+   "enlace": "https://www.nasdaq.com/articles/holdings-robust-apac-performance-strengthens-its-global-footprint"
+  },
+  {
+   "nombre": "FashionUnited: ventas de 2025 +30 %",
+   "enlace": "https://fashionunited.com/news/business/on-increases-annual-revenue-by-30-percent-and-forecasts-further-growth/2026030370916"
+  },
+  {
+   "nombre": "Mordor Intelligence: mercado de calzado deportivo",
+   "enlace": "https://www.mordorintelligence.com/industry-reports/athletic-footwear-market"
+  }
+ ]
+}
