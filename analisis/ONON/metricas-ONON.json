@@ -1,0 +1,122 @@
+{
+ "ticker": "ONON",
+ "nombre": "On Holding AG",
+ "precio": 26.78,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 10.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "La acción cotiza en USD y los informes están en CHF: convierte antes de comparar precio y beneficios.",
+  "Moneda distinta entre cotización e informes: las ratios de precio no valen hasta convertir.",
+  "Ajustes comprobados: Precio pasado a CHF para que cuadre con las cuentas: 31,18 $ × 0,8589 CHF por $ (Yahoo CHF=X, 09-12-2026) = 26,78 CHF. Beneficio de 12 meses a 30-09-2026: 440 M CHF (Yahoo) menos ≈42 M CHF por las devoluciones de aranceles de EE. UU. cobradas en el 3T 2026 (52,6 M CHF antes de impuestos, puntuales; nota de prensa del 3T, 10-11-2026) → 398 M CHF. Flujo libre de 12 meses: 413 M CHF menos 52,6 M de esas devoluciones → ≈360 M CHF. Crecimiento del 15 %: la previsión de 2026 es de ventas +20-23 % a tipo constante (3.470-3.560 M CHF), pero el crecimiento en América se frena (resultados del 2T y del 3T 2026).",
+  "El beneficio por acción ha crecido un 50 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %."
+ ],
+ "capitalizacion": 8864113612.0,
+ "per": 22.3,
+ "bpa": 1.202,
+ "p_vc": 5.43,
+ "vc_por_accion": 4.93,
+ "roe_pct": 13.5,
+ "roe_historico_pct": [
+  6.0,
+  7.4,
+  17.4,
+  12.5
+ ],
+ "roic_pct": 13.8,
+ "anos": [],
+ "crec_beneficio_anual_pct": 52.3,
+ "cambio_acciones_pct": 4.6,
+ "crec_bpa_anual_pct": 50.0,
+ "peg": 0.89,
+ "deuda_neta": -556700000.0,
+ "deuda_sobre_patrimonio": 0.32,
+ "liquidez_corriente": 2.71,
+ "ncav_por_accion": 2.29,
+ "rentab_fcf_pct": 4.1,
+ "ev_ebit": 36.6,
+ "fcf_sobre_beneficio_pct": [
+  -537.3,
+  232.3,
+  183.9,
+  137.9
+ ],
+ "numero_graham": 11.55,
+ "margen_graham_pct": -131.9,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 10.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 12.9,
+ "valor_por_accion": {
+  "prudente": 24.3,
+  "base": 29.69,
+  "optimista": 36.25
+ },
+ "margen_seguridad_pct": 9.8,
+ "precio_con_margen_30": 20.78,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -36.1,
+  "rentabilidad_3a_pct": 8.9,
+  "rentabilidad_3a_anual_pct": 2.9,
+  "rentabilidad_5a_pct": -18.5,
+  "rentabilidad_5a_anual_pct": -4.0,
+  "volatilidad_anual_pct": 46.1,
+  "peor_caida_5a_pct": -58.4,
+  "peor_caida_5a_desde_hasta": "20-12-2021 → 26-09-2022"
+ },
+ "rango_52_semanas": [
+  26.365,
+  51.08
+ ],
+ "desde_maximo_52s_pct": -47.6,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 118900000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 69100000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 103300000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 105000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 162800000.0
+  }
+ ]
+}
