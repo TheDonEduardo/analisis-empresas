@@ -1,0 +1,158 @@
+{
+ "ticker": "LYV",
+ "nombre": "Live Nation Entertainment, Inc.",
+ "precio": 193.55,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:01",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 45565820873.0,
+ "per": null,
+ "bpa": -0.104,
+ "p_vc": 168.14,
+ "vc_por_accion": 1.15,
+ "roe_pct": -24.7,
+ "roe_historico_pct": [
+  -32.6,
+  -591.6,
+  368.3,
+  -20.2
+ ],
+ "roic_pct": 10.7,
+ "margen_bruto_pct": [
+  26.0,
+  23.9,
+  24.9,
+  25.5
+ ],
+ "margen_operativo_pct": [
+  4.1,
+  4.7,
+  3.5,
+  4.9
+ ],
+ "margen_neto_pct": [
+  0.7,
+  1.4,
+  2.8,
+  -0.2
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 14.7,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 1.8,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": 3310186000.0,
+ "deuda_sobre_patrimonio": 38.39,
+ "deuda_neta_ebitda": 1.82,
+ "liquidez_corriente": 1.0,
+ "ncav_por_accion": -42.98,
+ "rentab_fcf_pct": 1.8,
+ "ev_ebit": 36.3,
+ "ev_ebitda": 26.9,
+ "capex_sobre_ventas_pct": 4.3,
+ "fcf_sobre_beneficio_pct": [
+  1238.2,
+  286.9,
+  164.5,
+  -556.2
+ ],
+ "recompras_pct": 0.1,
+ "anos_con_beneficio": "3 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 10.7,
+   "base": 14.7,
+   "optimista": 18.7
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 35.2,
+  "rentabilidad_3a_pct": 127.2,
+  "rentabilidad_3a_anual_pct": 31.5,
+  "rentabilidad_5a_pct": 73.0,
+  "rentabilidad_5a_anual_pct": 11.6,
+  "volatilidad_anual_pct": 23.8,
+  "peor_caida_5a_pct": -47.7,
+  "peor_caida_5a_desde_hasta": "21-02-2022 → 20-03-2023"
+ },
+ "rango_52_semanas": [
+  135.05,
+  196.62
+ ],
+ "desde_maximo_52s_pct": -1.6,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 8499143000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 6313505000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 3793029000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 7666858000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 10105035000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 171608000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": -247156000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": -430383000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 247902000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 405236000.0
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "ticker": "LII",
+ "nombre": "Lennox International Inc.",
+ "precio": 369.34,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [],
+ "capitalizacion": 12851573107.0,
+ "per": 17.1,
+ "bpa": 21.548,
+ "p_vc": 11.05,
+ "vc_por_accion": 33.43,
+ "roe_pct": 75.8,
+ "roe_historico_pct": [
+  -244.8,
+  207.2,
+  84.3,
+  69.3
+ ],
+ "roic_pct": 34.0,
+ "anos": [],
+ "crec_beneficio_anual_pct": 17.5,
+ "cambio_acciones_pct": -1.9,
+ "crec_bpa_anual_pct": 18.2,
+ "peg": 0.94,
+ "deuda_neta": 1736000000.0,
+ "deuda_sobre_patrimonio": 1.52,
+ "deuda_neta_ebitda": 1.46,
+ "liquidez_corriente": 1.6,
+ "ncav_por_accion": -29.17,
+ "rentab_fcf_pct": 6.5,
+ "ev_ebit": 14.0,
+ "ev_ebitda": 12.3,
+ "fcf_sobre_beneficio_pct": [
+  40.5,
+  82.2,
+  96.4,
+  79.3
+ ],
+ "rentab_dividendo_pct": 1.4,
+ "pay_out_pct": 21.5,
+ "recompras_pct": 3.9,
+ "numero_graham": 127.3,
+ "margen_graham_pct": -190.1,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 4.0,
+   "optimista": 8.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 7.5,
+ "valor_por_accion": {
+  "prudente": 225.3,
+  "base": 294.81,
+  "optimista": 380.88
+ },
+ "margen_seguridad_pct": -25.3,
+ "precio_con_margen_30": 206.37,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -27.0,
+  "rentabilidad_3a_pct": -12.2,
+  "rentabilidad_3a_anual_pct": -4.2,
+  "rentabilidad_5a_pct": 11.3,
+  "rentabilidad_5a_anual_pct": 2.2,
+  "volatilidad_anual_pct": 41.2,
+  "peor_caida_5a_pct": -49.9,
+  "peor_caida_5a_desde_hasta": "25-11-2024 → 16-11-2026"
+ },
+ "rango_52_semanas": [
+  322.0,
+  587.27
+ ],
+ "desde_maximo_52s_pct": -37.1,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1426800000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1195000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1135100000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1545300000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1572500000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 259900000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 162100000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 117200000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 269000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 221200000.0
+  }
+ ]
+}

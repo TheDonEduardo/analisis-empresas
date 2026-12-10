@@ -1,0 +1,471 @@
+{
+ "ticker": "RJF",
+ "nombre": "Raymond James Financial, Inc.",
+ "bolsa": "NYSE",
+ "moneda_cotizacion": "USD",
+ "moneda_informes": "USD",
+ "precio": 158.54,
+ "fecha_precio": "09-12-2026 21:00",
+ "max_52_semanas": 182.73,
+ "min_52_semanas": 138.82,
+ "acciones": 198139594.0,
+ "capitalizacion": 31413051233,
+ "dividendo_12m_por_accion": 2.16,
+ "dividendos": [
+  {
+   "fecha": "29-12-2023",
+   "importe": 0.45
+  },
+  {
+   "fecha": "28-03-2024",
+   "importe": 0.45
+  },
+  {
+   "fecha": "01-07-2024",
+   "importe": 0.45
+  },
+  {
+   "fecha": "01-10-2024",
+   "importe": 0.45
+  },
+  {
+   "fecha": "02-01-2025",
+   "importe": 0.5
+  },
+  {
+   "fecha": "01-04-2025",
+   "importe": 0.5
+  },
+  {
+   "fecha": "01-07-2025",
+   "importe": 0.5
+  },
+  {
+   "fecha": "01-10-2025",
+   "importe": 0.5
+  },
+  {
+   "fecha": "02-01-2026",
+   "importe": 0.54
+  },
+  {
+   "fecha": "01-04-2026",
+   "importe": 0.54
+  },
+  {
+   "fecha": "01-07-2026",
+   "importe": 0.54
+  },
+  {
+   "fecha": "01-10-2026",
+   "importe": 0.54
+  }
+ ],
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -3.2,
+  "rentabilidad_3a_pct": 48.1,
+  "rentabilidad_3a_anual_pct": 14.0,
+  "rentabilidad_5a_pct": 62.4,
+  "rentabilidad_5a_anual_pct": 10.2,
+  "volatilidad_anual_pct": 23.3,
+  "peor_caida_5a_pct": -31.6,
+  "peor_caida_5a_desde_hasta": "07-11-2022 → 08-05-2023"
+ },
+ "anual": {
+  "OperatingCashFlow": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 72000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": -3514000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 2155000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 2434000000.0
+   }
+  ],
+  "TotalDebt": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 3329000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": 3139000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 3089000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 4220000000.0
+   }
+  ],
+  "NetIncomeCommonStockholders": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 1502000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": 1728000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 2059000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 2127000000.0
+   }
+  ],
+  "CapitalExpenditure": [
+   {
+    "fecha": "2022-09-30",
+    "valor": -91000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": -173000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": -205000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": -188000000.0
+   }
+  ],
+  "TaxRateForCalcs": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 0.254
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": 0.237
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 0.218
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 0.213
+   }
+  ],
+  "StockholdersEquity": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 9458000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": 10214000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 11673000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 12503000000.0
+   }
+  ],
+  "FreeCashFlow": [
+   {
+    "fecha": "2022-09-30",
+    "valor": -19000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": -3687000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 1950000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 2246000000.0
+   }
+  ],
+  "InterestExpense": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 305000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": 1373000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 2102000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 1847000000.0
+   }
+  ],
+  "ReconciledDepreciation": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 145000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": 165000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 179000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 195000000.0
+   }
+  ],
+  "TotalAssets": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 80951000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": 78360000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 82992000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 88230000000.0
+   }
+  ],
+  "OrdinarySharesNumber": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 215122523.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": 208769095.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 203291449.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 198139594.0
+   }
+  ],
+  "TotalLiabilitiesNetMinorityInterest": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 71519000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": 68173000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 71325000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 75726000000.0
+   }
+  ],
+  "RepurchaseOfCapitalStock": [
+   {
+    "fecha": "2022-09-30",
+    "valor": -216000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": -902000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": -984000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": -1267000000.0
+   }
+  ],
+  "InvestedCapital": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 12667000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": 13274000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 14683000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 16644000000.0
+   }
+  ],
+  "CashDividendsPaid": [
+   {
+    "fecha": "2022-09-30",
+    "valor": -277000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": -355000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": -383000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": -416000000.0
+   }
+  ],
+  "TangibleBookValue": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 7407000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": 8228000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 9708000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 10577000000.0
+   }
+  ],
+  "TotalRevenue": [
+   {
+    "fecha": "2022-09-30",
+    "valor": 10851000000.0
+   },
+   {
+    "fecha": "2023-09-30",
+    "valor": 11468000000.0
+   },
+   {
+    "fecha": "2024-09-30",
+    "valor": 12639000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 13842000000.0
+   }
+  ]
+ },
+ "ttm": {
+  "NetIncomeCommonStockholders": [
+   {
+    "fecha": "2025-06-30",
+    "valor": 2125000000.0
+   },
+   {
+    "fecha": "2026-09-30",
+    "valor": 2365000000.0
+   }
+  ],
+  "FreeCashFlow": [
+   {
+    "fecha": "2025-06-30",
+    "valor": 1954000000.0
+   }
+  ],
+  "OperatingCashFlow": [
+   {
+    "fecha": "2025-06-30",
+    "valor": 2148000000.0
+   }
+  ],
+  "TotalRevenue": [
+   {
+    "fecha": "2025-06-30",
+    "valor": 13587000000.0
+   },
+   {
+    "fecha": "2026-09-30",
+    "valor": 15532000000.0
+   }
+  ]
+ },
+ "trimestres": {
+  "NetIncomeCommonStockholders": [
+   {
+    "fecha": "2025-06-30",
+    "valor": 435000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 602000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 562000000.0
+   },
+   {
+    "fecha": "2026-03-31",
+    "valor": 542000000.0
+   },
+   {
+    "fecha": "2026-06-30",
+    "valor": 595000000.0
+   }
+  ],
+  "TotalRevenue": [
+   {
+    "fecha": "2025-06-30",
+    "valor": 3342000000.0
+   },
+   {
+    "fecha": "2025-09-30",
+    "valor": 3667000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 3672000000.0
+   },
+   {
+    "fecha": "2026-03-31",
+    "valor": 3796000000.0
+   },
+   {
+    "fecha": "2026-06-30",
+    "valor": 3865000000.0
+   }
+  ]
+ },
+ "fuente": {
+  "nombre": "Yahoo Finance (cotización y series de los informes; fuente pública, no oficial)",
+  "enlace": "https://finance.yahoo.com/quote/RJF/",
+  "descargado": "10-12-2026 12:35"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "ultimo_ejercicio": "2025-09-30"
+}

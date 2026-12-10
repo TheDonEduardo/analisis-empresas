@@ -1,0 +1,141 @@
+{
+ "ticker": "AXP",
+ "nombre": "American Express Company",
+ "precio": 311.72,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:03",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 213839920000.0,
+ "per": 17.7,
+ "bpa": 17.627,
+ "p_vc": 6.39,
+ "vc_por_accion": 48.8,
+ "roe_pct": 33.6,
+ "roe_historico_pct": [
+  29.9,
+  29.4,
+  33.0,
+  32.0
+ ],
+ "margen_neto_pct": [
+  14.0,
+  13.6,
+  15.2,
+  14.8
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 11.0,
+ "crec_beneficio_anual_pct": 13.1,
+ "cambio_acciones_pct": -7.7,
+ "crec_bpa_anual_pct": 16.1,
+ "peg": 1.1,
+ "deuda_neta": 57759000000.0,
+ "rentab_dividendo_pct": 1.2,
+ "pay_out_pct": 21.2,
+ "recompras_pct": 2.7,
+ "numero_graham": 139.11,
+ "margen_graham_pct": -124.1,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 7.0,
+   "base": 11.0,
+   "optimista": 15.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 31.5
+ },
+ "valor_por_accion": {
+  "prudente": 191.48,
+  "base": 205.42,
+  "optimista": 219.36
+ },
+ "margen_seguridad_pct": -51.7,
+ "precio_con_margen_30": 143.79,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -18.5,
+  "rentabilidad_3a_pct": 85.1,
+  "rentabilidad_3a_anual_pct": 22.8,
+  "rentabilidad_5a_pct": 86.6,
+  "rentabilidad_5a_anual_pct": 13.3,
+  "volatilidad_anual_pct": 23.6,
+  "peor_caida_5a_pct": -30.8,
+  "peor_caida_5a_desde_hasta": "14-02-2022 → 26-09-2022"
+ },
+ "rango_52_semanas": [
+  290.97,
+  387.49
+ ],
+ "desde_maximo_52s_pct": -19.6,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 18426000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 18981000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 18908000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 19637000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 20061000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2868000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 2429000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2938000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 3076000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 3649000000.0
+  }
+ ]
+}

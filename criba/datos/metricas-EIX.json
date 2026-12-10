@@ -1,0 +1,164 @@
+{
+ "ticker": "EIX",
+ "nombre": "Edison International",
+ "precio": 63.73,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham"
+ },
+ "avisos": [
+  "El beneficio por acción ha crecido un 93 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %."
+ ],
+ "capitalizacion": 24522479079.0,
+ "per": 6.7,
+ "bpa": 9.452,
+ "p_vc": 1.39,
+ "vc_por_accion": 45.69,
+ "roe_pct": 26.9,
+ "roe_historico_pct": [
+  3.9,
+  7.7,
+  8.2,
+  25.4
+ ],
+ "roic_pct": 10.3,
+ "margen_bruto_pct": [
+  35.5,
+  41.1,
+  41.0,
+  48.1
+ ],
+ "margen_operativo_pct": [
+  8.9,
+  16.1,
+  16.6,
+  27.1
+ ],
+ "margen_neto_pct": [
+  3.6,
+  7.3,
+  7.3,
+  23.1
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 3.9,
+ "crec_beneficio_anual_pct": 93.9,
+ "cambio_acciones_pct": 0.7,
+ "crec_bpa_anual_pct": 93.4,
+ "peg": 0.27,
+ "deuda_neta": 41391000000.0,
+ "deuda_sobre_patrimonio": 2.36,
+ "deuda_neta_ebitda": 4.88,
+ "liquidez_corriente": 0.73,
+ "ncav_por_accion": -174.33,
+ "rentab_fcf_pct": -0.5,
+ "ev_ebit": 8.8,
+ "ev_ebitda": 7.8,
+ "capex_sobre_ventas_pct": 33.7,
+ "fcf_sobre_beneficio_pct": [
+  -418.6,
+  -171.0,
+  -54.0,
+  -16.0
+ ],
+ "rentab_dividendo_pct": 5.5,
+ "pay_out_pct": 30.9,
+ "recompras_pct": 6.9,
+ "numero_graham": 98.57,
+ "margen_graham_pct": 35.3,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 3.9,
+   "optimista": 7.9
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 9.3,
+  "rentabilidad_3a_pct": -5.5,
+  "rentabilidad_3a_anual_pct": -1.9,
+  "rentabilidad_5a_pct": -5.0,
+  "rentabilidad_5a_anual_pct": -1.0,
+  "volatilidad_anual_pct": 32.1,
+  "peor_caida_5a_pct": -44.9,
+  "peor_caida_5a_desde_hasta": "25-11-2024 → 09-06-2025"
+ },
+ "rango_52_semanas": [
+  51.1,
+  81.62
+ ],
+ "desde_maximo_52s_pct": -21.9,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 5750000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 5213000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 4103000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 4357000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 4886000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 832000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1848000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 531000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 534000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 724000000.0
+  }
+ ]
+}

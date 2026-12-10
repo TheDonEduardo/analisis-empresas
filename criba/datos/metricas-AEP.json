@@ -1,0 +1,160 @@
+{
+ "ticker": "AEP",
+ "nombre": "American Electric Power Company, Inc.",
+ "precio": 127.67,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham"
+ },
+ "avisos": [],
+ "capitalizacion": 69051784258.0,
+ "per": 20.6,
+ "bpa": 6.205,
+ "p_vc": 2.22,
+ "vc_por_accion": 57.57,
+ "roe_pct": 12.3,
+ "roe_historico_pct": [
+  9.7,
+  8.7,
+  11.0,
+  11.5
+ ],
+ "roic_pct": 6.9,
+ "margen_bruto_pct": [
+  58.7,
+  60.1,
+  64.8,
+  62.5
+ ],
+ "margen_operativo_pct": [
+  19.5,
+  20.2,
+  23.1,
+  25.2
+ ],
+ "margen_neto_pct": [
+  12.0,
+  11.9,
+  15.4,
+  16.8
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 3.5,
+ "crec_beneficio_anual_pct": 15.8,
+ "cambio_acciones_pct": 5.3,
+ "crec_bpa_anual_pct": 13.8,
+ "peg": 1.49,
+ "deuda_neta": 49091000000.0,
+ "deuda_sobre_patrimonio": 1.59,
+ "deuda_neta_ebitda": 4.98,
+ "liquidez_corriente": 0.45,
+ "ncav_por_accion": -140.87,
+ "rentab_fcf_pct": -12.0,
+ "ev_ebit": 20.5,
+ "ev_ebitda": 12.0,
+ "capex_sobre_ventas_pct": 56.4,
+ "fcf_sobre_beneficio_pct": [
+  -116.7,
+  -120.0,
+  -46.0,
+  -142.2
+ ],
+ "rentab_dividendo_pct": 3.0,
+ "pay_out_pct": 56.1,
+ "numero_graham": 89.65,
+ "margen_graham_pct": -42.4,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 3.5,
+   "optimista": 7.5
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 11.9,
+  "rentabilidad_3a_pct": 60.3,
+  "rentabilidad_3a_anual_pct": 17.0,
+  "rentabilidad_5a_pct": 52.0,
+  "rentabilidad_5a_anual_pct": 8.7,
+  "volatilidad_anual_pct": 21.5,
+  "peor_caida_5a_pct": -31.2,
+  "peor_caida_5a_desde_hasta": "15-08-2022 → 02-10-2023"
+ },
+ "rango_52_semanas": [
+  112.54,
+  140.58
+ ],
+ "desde_maximo_52s_pct": -9.2,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 5885000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 5205100000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 5890000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 5311000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 6698000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 972000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 582000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 874000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 713000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1187000000.0
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "ticker": "TFC",
+ "nombre": "Truist Financial Corporation",
+ "precio": 44.45,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 56116791500.0,
+ "per": 11.5,
+ "bpa": 3.857,
+ "p_vc": 0.86,
+ "vc_por_accion": 51.64,
+ "roe_pct": 7.7,
+ "roe_historico_pct": [
+  9.8,
+  -2.5,
+  7.0,
+  7.6
+ ],
+ "margen_neto_pct": [
+  29.7,
+  -7.3,
+  33.7,
+  24.5
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 0.6,
+ "crec_beneficio_anual_pct": -5.7,
+ "cambio_acciones_pct": -4.9,
+ "crec_bpa_anual_pct": -4.1,
+ "deuda_neta": 64305000000.0,
+ "rentab_dividendo_pct": 4.7,
+ "pay_out_pct": 60.2,
+ "recompras_pct": 6.2,
+ "numero_graham": 66.94,
+ "margen_graham_pct": 33.6,
+ "anos_con_beneficio": "3 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.6,
+   "optimista": 4.6
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 4.1
+ },
+ "valor_por_accion": {
+  "prudente": 0.47,
+  "base": 15.22,
+  "optimista": 29.98
+ },
+ "margen_seguridad_pct": -192.0,
+ "precio_con_margen_30": 10.65,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -10.9,
+  "rentabilidad_3a_pct": 29.5,
+  "rentabilidad_3a_anual_pct": 9.0,
+  "rentabilidad_5a_pct": -25.2,
+  "rentabilidad_5a_anual_pct": -5.6,
+  "volatilidad_anual_pct": 26.3,
+  "peor_caida_5a_pct": -59.7,
+  "peor_caida_5a_desde_hasta": "10-01-2022 → 16-10-2023"
+ },
+ "rango_52_semanas": [
+  43.13,
+  56.2
+ ],
+ "desde_maximo_52s_pct": -20.9,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-06-30",
+   "valor": 4987000000.0
+  },
+  {
+   "fecha": "2025-09-30",
+   "valor": 5187000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 5246000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 5152000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 3747000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-06-30",
+   "valor": 1180000000.0
+  },
+  {
+   "fecha": "2025-09-30",
+   "valor": 1348000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1289000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1377000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 684000000.0
+  }
+ ]
+}

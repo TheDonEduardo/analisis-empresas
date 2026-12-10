@@ -1,0 +1,150 @@
+{
+ "ticker": "MRNA",
+ "nombre": "Moderna, Inc.",
+ "precio": 250.36,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización"
+ },
+ "avisos": [],
+ "capitalizacion": 98641840000.0,
+ "per": null,
+ "bpa": -7.079,
+ "p_vc": 11.4,
+ "vc_por_accion": 21.95,
+ "roe_pct": -28.9,
+ "roe_historico_pct": [
+  43.7,
+  -34.0,
+  -32.7,
+  -32.6
+ ],
+ "roic_pct": -22.2,
+ "margen_bruto_pct": [
+  73.0,
+  25.1,
+  38.4,
+  31.9
+ ],
+ "margen_operativo_pct": [
+  51.1,
+  -51.7,
+  -87.3,
+  -93.0
+ ],
+ "margen_neto_pct": [
+  45.4,
+  -57.5,
+  -78.8,
+  -85.4
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": -43.6,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 2.3,
+ "id_sobre_ventas_pct": 94.8,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": -4494000000.0,
+ "deuda_sobre_patrimonio": 0.15,
+ "deuda_neta_ebitda": 1.87,
+ "liquidez_corriente": 3.29,
+ "ncav_por_accion": 7.25,
+ "rentab_fcf_pct": -2.1,
+ "capex_sobre_ventas_pct": 6.1,
+ "fcf_sobre_beneficio_pct": [
+  54.8,
+  81.1,
+  113.9,
+  73.5
+ ],
+ "anos_con_beneficio": "1 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.0,
+   "optimista": 4.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 749.8,
+  "rentabilidad_3a_pct": 211.7,
+  "rentabilidad_3a_anual_pct": 46.1,
+  "rentabilidad_5a_pct": -2.6,
+  "rentabilidad_5a_anual_pct": -0.5,
+  "volatilidad_anual_pct": 109.7,
+  "peor_caida_5a_pct": -92.0,
+  "peor_caida_5a_desde_hasta": "13-12-2021 → 08-09-2025"
+ },
+ "rango_52_semanas": [
+  28.66,
+  280.8
+ ],
+ "desde_maximo_52s_pct": -10.8,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1971000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1053000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 350000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 122000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2597000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": -200000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": -826000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": -1343000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": -782000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 162000000.0
+  }
+ ]
+}

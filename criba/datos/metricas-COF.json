@@ -1,0 +1,139 @@
+{
+ "ticker": "COF",
+ "nombre": "Capital One Financial Corporation",
+ "precio": 173.66,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 108555260382.0,
+ "per": 10.3,
+ "bpa": 16.8,
+ "p_vc": 0.96,
+ "vc_por_accion": 181.76,
+ "roe_pct": 2.5,
+ "roe_historico_pct": [
+  13.4,
+  7.9,
+  7.3,
+  1.9
+ ],
+ "margen_neto_pct": [
+  20.6,
+  12.5,
+  11.4,
+  4.1
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 16.0,
+ "crec_beneficio_anual_pct": -32.3,
+ "cambio_acciones_pct": 63.9,
+ "crec_bpa_anual_pct": -42.6,
+ "deuda_neta": 50413000000.0,
+ "rentab_dividendo_pct": 1.8,
+ "pay_out_pct": 81.1,
+ "recompras_pct": 4.2,
+ "numero_graham": 262.12,
+ "margen_graham_pct": 33.7,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 5.7
+ },
+ "valor_por_accion": {
+  "prudente": 44.32,
+  "base": 96.25,
+  "optimista": 148.18
+ },
+ "margen_seguridad_pct": -80.4,
+ "precio_con_margen_30": 67.38,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -27.0,
+  "rentabilidad_3a_pct": 47.1,
+  "rentabilidad_3a_anual_pct": 13.7,
+  "rentabilidad_5a_pct": 15.5,
+  "rentabilidad_5a_anual_pct": 2.9,
+  "volatilidad_anual_pct": 27.7,
+  "peor_caida_5a_pct": -46.2,
+  "peor_caida_5a_desde_hasta": "10-01-2022 → 08-05-2023"
+ },
+ "rango_52_semanas": [
+  172.63,
+  259.64
+ ],
+ "desde_maximo_52s_pct": -33.1,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 15359000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 15393000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 15231000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 15850000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 16344000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 3086000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 2064000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2081000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 2935000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 3422000000.0
+  }
+ ]
+}

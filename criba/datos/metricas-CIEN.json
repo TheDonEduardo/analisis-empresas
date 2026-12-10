@@ -1,0 +1,162 @@
+{
+ "ticker": "CIEN",
+ "nombre": "Ciena Corporation",
+ "precio": 264.25,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-10-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 37263557275.0,
+ "per": 56.9,
+ "bpa": 4.641,
+ "p_vc": 13.65,
+ "vc_por_accion": 19.35,
+ "roe_pct": 4.4,
+ "roe_historico_pct": [
+  5.6,
+  8.9,
+  3.0,
+  4.5
+ ],
+ "roic_pct": 4.6,
+ "margen_bruto_pct": [
+  43.0,
+  42.8,
+  42.8,
+  42.0
+ ],
+ "margen_operativo_pct": [
+  7.1,
+  8.8,
+  4.8,
+  6.5
+ ],
+ "margen_neto_pct": [
+  4.2,
+  5.8,
+  2.1,
+  2.6
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 9.5,
+ "crec_beneficio_anual_pct": -6.9,
+ "cambio_acciones_pct": -5.0,
+ "id_sobre_ventas_pct": 17.8,
+ "crec_bpa_anual_pct": -5.3,
+ "deuda_neta": 317454000.0,
+ "deuda_sobre_patrimonio": 0.6,
+ "deuda_neta_ebitda": 0.29,
+ "liquidez_corriente": 2.73,
+ "ncav_por_accion": 3.05,
+ "rentab_fcf_pct": 2.2,
+ "ev_ebit": 151.5,
+ "ev_ebitda": 34.5,
+ "capex_sobre_ventas_pct": 3.0,
+ "fcf_sobre_beneficio_pct": [
+  -169.1,
+  24.4,
+  450.1,
+  539.4
+ ],
+ "recompras_pct": 1.1,
+ "numero_graham": 44.95,
+ "margen_graham_pct": -487.9,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 5.5,
+   "base": 9.5,
+   "optimista": 13.5
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 21.0,
+  "rentabilidad_3a_pct": 495.8,
+  "rentabilidad_3a_anual_pct": 81.3,
+  "rentabilidad_5a_pct": 260.3,
+  "rentabilidad_5a_anual_pct": 29.2,
+  "volatilidad_anual_pct": 77.3,
+  "peor_caida_5a_pct": -59.9,
+  "peor_caida_5a_desde_hasta": "18-05-2026 → 16-11-2026"
+ },
+ "rango_52_semanas": [
+  201.7,
+  637.51
+ ],
+ "desde_maximo_52s_pct": -58.5,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-07-31",
+   "valor": 1219385000.0
+  },
+  {
+   "fecha": "2025-10-31",
+   "valor": 1351984000.0
+  },
+  {
+   "fecha": "2026-01-31",
+   "valor": 1427042000.0
+  },
+  {
+   "fecha": "2026-04-30",
+   "valor": 1570739000.0
+  },
+  {
+   "fecha": "2026-07-31",
+   "valor": 1671129000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-07-31",
+   "valor": 50308000.0
+  },
+  {
+   "fecha": "2025-10-31",
+   "valor": 19489000.0
+  },
+  {
+   "fecha": "2026-01-31",
+   "valor": 150283000.0
+  },
+  {
+   "fecha": "2026-04-30",
+   "valor": 218220000.0
+  },
+  {
+   "fecha": "2026-07-31",
+   "valor": 266418000.0
+  }
+ ]
+}

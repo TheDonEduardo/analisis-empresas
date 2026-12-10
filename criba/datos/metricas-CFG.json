@@ -1,0 +1,139 @@
+{
+ "ticker": "CFG",
+ "nombre": "Citizens Financial Group, Inc.",
+ "precio": 57.89,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 24848829453.0,
+ "per": 11.7,
+ "bpa": 4.953,
+ "p_vc": 0.94,
+ "vc_por_accion": 61.31,
+ "roe_pct": 6.7,
+ "roe_historico_pct": [
+  8.3,
+  6.1,
+  5.7,
+  6.4
+ ],
+ "margen_neto_pct": [
+  24.4,
+  18.1,
+  17.6,
+  20.5
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 0.9,
+ "crec_beneficio_anual_pct": -4.9,
+ "cambio_acciones_pct": -12.8,
+ "crec_bpa_anual_pct": -0.4,
+ "deuda_neta": 11282000000.0,
+ "rentab_dividendo_pct": 3.3,
+ "pay_out_pct": 52.6,
+ "recompras_pct": 4.0,
+ "numero_graham": 82.66,
+ "margen_graham_pct": 30.0,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.9,
+   "optimista": 4.9
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 6.1
+ },
+ "valor_por_accion": {
+  "prudente": 18.09,
+  "base": 35.61,
+  "optimista": 53.12
+ },
+ "margen_seguridad_pct": -62.6,
+ "precio_con_margen_30": 24.93,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -0.9,
+  "rentabilidad_3a_pct": 95.5,
+  "rentabilidad_3a_anual_pct": 25.0,
+  "rentabilidad_5a_pct": 22.1,
+  "rentabilidad_5a_anual_pct": 4.1,
+  "volatilidad_anual_pct": 26.1,
+  "peor_caida_5a_pct": -59.4,
+  "peor_caida_5a_desde_hasta": "10-01-2022 → 23-10-2023"
+ },
+ "rango_52_semanas": [
+  55.49,
+  75.33
+ ],
+ "desde_maximo_52s_pct": -23.2,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2118000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 2157000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2168000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 2283000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2322000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 457000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 489000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 484000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 554000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 599000000.0
+  }
+ ]
+}

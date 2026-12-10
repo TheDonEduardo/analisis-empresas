@@ -1,0 +1,141 @@
+{
+ "ticker": "HIG",
+ "nombre": "The Hartford Insurance Group, Inc.",
+ "precio": 133.37,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 36933274125.0,
+ "per": 8.1,
+ "bpa": 16.564,
+ "p_vc": 1.95,
+ "vc_por_accion": 68.54,
+ "roe_pct": 21.5,
+ "roe_historico_pct": [
+  13.1,
+  16.2,
+  18.8,
+  20.1
+ ],
+ "margen_neto_pct": [
+  8.2,
+  10.2,
+  11.7,
+  13.6
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 8.7,
+ "crec_beneficio_anual_pct": 28.5,
+ "cambio_acciones_pct": -12.1,
+ "crec_bpa_anual_pct": 34.2,
+ "peg": 0.32,
+ "deuda_neta": -17779000000.0,
+ "rentab_dividendo_pct": 1.9,
+ "pay_out_pct": 16.1,
+ "recompras_pct": 4.4,
+ "numero_graham": 159.82,
+ "margen_graham_pct": 16.5,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 4.7,
+   "base": 8.7,
+   "optimista": 12.7
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 18.4
+ },
+ "valor_por_accion": {
+  "prudente": 140.62,
+  "base": 160.21,
+  "optimista": 179.79
+ },
+ "margen_seguridad_pct": 16.8,
+ "precio_con_margen_30": 112.15,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -1.4,
+  "rentabilidad_3a_pct": 70.4,
+  "rentabilidad_3a_anual_pct": 19.4,
+  "rentabilidad_5a_pct": 95.7,
+  "rentabilidad_5a_anual_pct": 14.4,
+  "volatilidad_anual_pct": 19.6,
+  "peor_caida_5a_pct": -17.4,
+  "peor_caida_5a_desde_hasta": "11-04-2022 → 19-09-2022"
+ },
+ "rango_52_semanas": [
+  120.42,
+  146.07
+ ],
+ "desde_maximo_52s_pct": -8.7,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 6861000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 7179000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 7151000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 7149000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 7064000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1074000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1126000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 851000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1293000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1317000000.0
+  }
+ ]
+}

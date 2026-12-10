@@ -1,0 +1,466 @@
+{
+ "ticker": "BRK-B",
+ "nombre": "Berkshire Hathaway Inc.",
+ "bolsa": "NYSE",
+ "moneda_cotizacion": "USD",
+ "moneda_informes": "USD",
+ "precio": 571.49,
+ "fecha_precio": "09-12-2026 21:00",
+ "max_52_semanas": 596.92,
+ "min_52_semanas": 464.01,
+ "acciones": 1438223.0,
+ "capitalizacion": 821930062,
+ "dividendo_12m_por_accion": null,
+ "dividendos": [],
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 14.4,
+  "rentabilidad_3a_pct": 61.9,
+  "rentabilidad_3a_anual_pct": 17.4,
+  "rentabilidad_5a_pct": 98.3,
+  "rentabilidad_5a_anual_pct": 14.7,
+  "volatilidad_anual_pct": 14.9,
+  "peor_caida_5a_pct": -25.6,
+  "peor_caida_5a_desde_hasta": "21-03-2022 → 26-09-2022"
+ },
+ "anual": {
+  "NetDebt": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 86933000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 90249000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 77033000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 77204000000.0
+   }
+  ],
+  "TaxRateForCalcs": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 0.279
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 0.192
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 0.189
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 0.184
+   }
+  ],
+  "NetIncomeCommonStockholders": [
+   {
+    "fecha": "2022-12-31",
+    "valor": -22759000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 96223000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 88995000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 66968000000.0
+   }
+  ],
+  "InvestedCapital": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 596168000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 689544000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 774130000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 846500000000.0
+   }
+  ],
+  "StockholdersEquity": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 473424000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 561273000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 649368000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 717419000000.0
+   }
+  ],
+  "InterestExpense": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 4352000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 5003000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 5200000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 5069000000.0
+   }
+  ],
+  "ReconciledDepreciation": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 10899000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 12486000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 12855000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 13476000000.0
+   }
+  ],
+  "OrdinarySharesNumber": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 1459733.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 1441483.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 1438223.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 1438223.0
+   }
+  ],
+  "FreeCashFlow": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 21886000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 29787000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 11616000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 25042000000.0
+   }
+  ],
+  "TotalAssets": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 948465000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 1069978000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 1153881000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 1222176000000.0
+   }
+  ],
+  "TotalLiabilitiesNetMinorityInterest": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 466784000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 499208000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 502226000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 502473000000.0
+   }
+  ],
+  "CashCashEquivalentsAndShortTermInvestments": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 128585000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 167641000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 334201000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 373311000000.0
+   }
+  ],
+  "RepurchaseOfCapitalStock": [
+   {
+    "fecha": "2022-12-31",
+    "valor": -7854000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": -9171000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": -2918000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 0.0
+   }
+  ],
+  "TangibleBookValue": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 366118000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 440763000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 530850000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 600543000000.0
+   }
+  ],
+  "CapitalExpenditure": [
+   {
+    "fecha": "2022-12-31",
+    "valor": -15464000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": -19409000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": -18976000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -20927000000.0
+   }
+  ],
+  "EBIT": [
+   {
+    "fecha": "2022-12-31",
+    "valor": -26148000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 125169000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 115576000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 87528000000.0
+   }
+  ],
+  "TotalDebt": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 122744000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 128271000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 124762000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 129081000000.0
+   }
+  ],
+  "OperatingCashFlow": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 37350000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 49196000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 30592000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 45969000000.0
+   }
+  ],
+  "TotalRevenue": [
+   {
+    "fecha": "2022-12-31",
+    "valor": 234121000000.0
+   },
+   {
+    "fecha": "2023-12-31",
+    "valor": 439337000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 424232000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 410522000000.0
+   }
+  ]
+ },
+ "ttm": {
+  "NetIncomeCommonStockholders": [
+   {
+    "fecha": "2025-06-30",
+    "valor": 62918000000.0
+   },
+   {
+    "fecha": "2026-09-30",
+    "valor": 77084000000.0
+   }
+  ],
+  "OperatingCashFlow": [
+   {
+    "fecha": "2025-06-30",
+    "valor": 27412000000.0
+   },
+   {
+    "fecha": "2026-09-30",
+    "valor": 45106000000.0
+   }
+  ],
+  "FreeCashFlow": [
+   {
+    "fecha": "2025-06-30",
+    "valor": 8225000000.0
+   },
+   {
+    "fecha": "2026-09-30",
+    "valor": 22767000000.0
+   }
+  ],
+  "TotalRevenue": [
+   {
+    "fecha": "2025-06-30",
+    "valor": 397146000000.0
+   },
+   {
+    "fecha": "2026-09-30",
+    "valor": 438990000000.0
+   }
+  ]
+ },
+ "trimestres": {
+  "NetIncomeCommonStockholders": [
+   {
+    "fecha": "2025-06-30",
+    "valor": 12370000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 19199000000.0
+   },
+   {
+    "fecha": "2026-03-31",
+    "valor": 10106000000.0
+   },
+   {
+    "fecha": "2026-06-30",
+    "valor": 25667000000.0
+   },
+   {
+    "fecha": "2026-09-30",
+    "valor": 22112000000.0
+   }
+  ],
+  "TotalRevenue": [
+   {
+    "fecha": "2025-06-30",
+    "valor": 98879000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 111442000000.0
+   },
+   {
+    "fecha": "2026-03-31",
+    "valor": 92070000000.0
+   },
+   {
+    "fecha": "2026-06-30",
+    "valor": 117885000000.0
+   },
+   {
+    "fecha": "2026-09-30",
+    "valor": 117593000000.0
+   }
+  ]
+ },
+ "fuente": {
+  "nombre": "Yahoo Finance (cotización y series de los informes; fuente pública, no oficial)",
+  "enlace": "https://finance.yahoo.com/quote/BRK-B/",
+  "descargado": "10-12-2026 12:34"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "ultimo_ejercicio": "2025-12-31"
+}

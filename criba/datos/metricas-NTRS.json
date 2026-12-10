@@ -1,0 +1,141 @@
+{
+ "ticker": "NTRS",
+ "nombre": "Northern Trust Corporation",
+ "precio": 158.29,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 29495376805.0,
+ "per": 12.5,
+ "bpa": 12.697,
+ "p_vc": 2.28,
+ "vc_por_accion": 69.54,
+ "roe_pct": 13.0,
+ "roe_historico_pct": [
+  11.4,
+  8.9,
+  15.4,
+  13.0
+ ],
+ "margen_neto_pct": [
+  19.0,
+  15.6,
+  23.8,
+  20.8
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 6.1,
+ "crec_beneficio_anual_pct": 9.4,
+ "cambio_acciones_pct": -10.6,
+ "crec_bpa_anual_pct": 13.6,
+ "peg": 0.92,
+ "deuda_neta": 13994200000.0,
+ "rentab_dividendo_pct": 2.1,
+ "pay_out_pct": 37.7,
+ "recompras_pct": 4.3,
+ "numero_graham": 140.95,
+ "margen_graham_pct": -12.3,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 2.1,
+   "base": 6.1,
+   "optimista": 10.1
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 12.4
+ },
+ "valor_por_accion": {
+  "prudente": 83.58,
+  "base": 103.45,
+  "optimista": 123.32
+ },
+ "margen_seguridad_pct": -53.0,
+ "precio_con_margen_30": 72.41,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 14.3,
+  "rentabilidad_3a_pct": 96.9,
+  "rentabilidad_3a_anual_pct": 25.3,
+  "rentabilidad_5a_pct": 33.7,
+  "rentabilidad_5a_anual_pct": 6.0,
+  "volatilidad_anual_pct": 21.8,
+  "peor_caida_5a_pct": -52.4,
+  "peor_caida_5a_desde_hasta": "10-01-2022 → 23-10-2023"
+ },
+ "rango_52_semanas": [
+  132.77,
+  195.78
+ ],
+ "desde_maximo_52s_pct": -19.1,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2025400000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 2123200000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2205600000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 2172600000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2245700000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 437200000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 457000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 504800000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 782200000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 621900000.0
+  }
+ ]
+}

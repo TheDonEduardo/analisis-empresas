@@ -1,0 +1,157 @@
+{
+ "ticker": "COHR",
+ "nombre": "Coherent Corp.",
+ "precio": 240.76,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2026-06-30",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham"
+ },
+ "avisos": [],
+ "capitalizacion": 47129442202.0,
+ "per": 49.0,
+ "bpa": 4.913,
+ "p_vc": 4.32,
+ "vc_por_accion": 55.7,
+ "roe_pct": 8.1,
+ "roe_historico_pct": [
+  -5.6,
+  -3.7,
+  -1.0,
+  7.1
+ ],
+ "roic_pct": 6.8,
+ "margen_bruto_pct": [
+  31.4,
+  30.9,
+  35.2,
+  37.5
+ ],
+ "margen_operativo_pct": [
+  1.6,
+  2.6,
+  9.2,
+  12.7
+ ],
+ "margen_neto_pct": [
+  -7.8,
+  -5.9,
+  -1.4,
+  10.8
+ ],
+ "anos": [
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "crec_ventas_anual_pct": 11.3,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 40.2,
+ "id_sobre_ventas_pct": 10.2,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": 1551416000.0,
+ "deuda_sobre_patrimonio": 0.32,
+ "deuda_neta_ebitda": 0.86,
+ "liquidez_corriente": 2.43,
+ "ncav_por_accion": -0.7,
+ "rentab_fcf_pct": -3.9,
+ "ev_ebit": 46.9,
+ "ev_ebitda": 26.8,
+ "capex_sobre_ventas_pct": 15.6,
+ "fcf_sobre_beneficio_pct": [
+  -49.0,
+  -71.2,
+  -239.3,
+  -133.9
+ ],
+ "pay_out_pct": 1.5,
+ "numero_graham": 78.47,
+ "margen_graham_pct": -206.8,
+ "anos_con_beneficio": "1 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 7.3,
+   "base": 11.3,
+   "optimista": 15.3
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 35.0,
+  "rentabilidad_3a_pct": 481.8,
+  "rentabilidad_3a_anual_pct": 79.9,
+  "rentabilidad_5a_pct": 260.6,
+  "rentabilidad_5a_anual_pct": 29.2,
+  "volatilidad_anual_pct": 76.2,
+  "peor_caida_5a_pct": -62.1,
+  "peor_caida_5a_desde_hasta": "21-03-2022 → 08-05-2023"
+ },
+ "rango_52_semanas": [
+  160.23,
+  440.0
+ ],
+ "desde_maximo_52s_pct": -45.3,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1581378000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1685629000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1805641000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 2045533000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2370324000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 192870000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 145094000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 191402000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 240530000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 384673000.0
+  }
+ ]
+}

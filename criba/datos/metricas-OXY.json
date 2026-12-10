@@ -1,0 +1,168 @@
+{
+ "ticker": "OXY",
+ "nombre": "Occidental Petroleum Corporation",
+ "precio": 54.4,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [],
+ "capitalizacion": 53639837030.0,
+ "per": 7.1,
+ "bpa": 7.611,
+ "p_vc": 1.49,
+ "vc_por_accion": 36.54,
+ "roe_pct": 4.6,
+ "roe_historico_pct": [
+  41.3,
+  12.4,
+  6.9,
+  4.5
+ ],
+ "roic_pct": 5.6,
+ "margen_bruto_pct": [
+  48.7,
+  36.3,
+  36.5,
+  35.0
+ ],
+ "margen_operativo_pct": [
+  37.7,
+  20.5,
+  20.7,
+  17.3
+ ],
+ "margen_neto_pct": [
+  34.3,
+  16.1,
+  10.4,
+  7.5
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": -15.9,
+ "crec_beneficio_anual_pct": -49.4,
+ "cambio_acciones_pct": 9.6,
+ "crec_bpa_anual_pct": -50.9,
+ "deuda_neta": 21383000000.0,
+ "deuda_sobre_patrimonio": 0.65,
+ "deuda_neta_ebitda": 1.42,
+ "liquidez_corriente": 0.94,
+ "ncav_por_accion": -39.31,
+ "rentab_fcf_pct": 10.9,
+ "ev_ebit": 18.2,
+ "ev_ebitda": 5.0,
+ "capex_sobre_ventas_pct": 29.8,
+ "fcf_sobre_beneficio_pct": [
+  99.1,
+  176.3,
+  219.0,
+  254.7
+ ],
+ "rentab_dividendo_pct": 1.9,
+ "pay_out_pct": 98.9,
+ "numero_graham": 79.11,
+ "margen_graham_pct": 31.2,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.0,
+   "optimista": 4.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 0.6,
+ "valor_por_accion": {
+  "prudente": 51.99,
+  "base": 51.99,
+  "optimista": 70.6
+ },
+ "margen_seguridad_pct": -4.6,
+ "precio_con_margen_30": 36.39,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 32.5,
+  "rentabilidad_3a_pct": -3.7,
+  "rentabilidad_3a_anual_pct": -1.2,
+  "rentabilidad_5a_pct": 76.8,
+  "rentabilidad_5a_anual_pct": 12.1,
+  "volatilidad_anual_pct": 36.8,
+  "peor_caida_5a_pct": -49.3,
+  "peor_caida_5a_desde_hasta": "07-11-2022 → 07-04-2025"
+ },
+ "rango_52_semanas": [
+  38.8,
+  67.45
+ ],
+ "desde_maximo_52s_pct": -19.3,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 5578000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1658000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 5569000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 7053000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 7079000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 657000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": -67000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 3155000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 2787000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1627000000.0
+  }
+ ]
+}

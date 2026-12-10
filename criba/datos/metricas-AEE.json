@@ -1,0 +1,160 @@
+{
+ "ticker": "AEE",
+ "nombre": "Ameren Corporation",
+ "precio": 110.55,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham"
+ },
+ "avisos": [],
+ "capitalizacion": 30556020000.0,
+ "per": 19.1,
+ "bpa": 5.785,
+ "p_vc": 2.28,
+ "vc_por_accion": 48.48,
+ "roe_pct": 11.4,
+ "roe_historico_pct": [
+  10.2,
+  10.2,
+  9.8,
+  10.9
+ ],
+ "roic_pct": 6.5,
+ "margen_bruto_pct": [
+  42.0,
+  46.2,
+  47.9,
+  47.4
+ ],
+ "margen_operativo_pct": [
+  19.0,
+  20.8,
+  19.9,
+  23.0
+ ],
+ "margen_neto_pct": [
+  13.5,
+  15.4,
+  15.5,
+  16.5
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 3.4,
+ "crec_beneficio_anual_pct": 10.7,
+ "cambio_acciones_pct": 5.5,
+ "crec_bpa_anual_pct": 8.7,
+ "peg": 2.19,
+ "deuda_neta": 19817000000.0,
+ "deuda_sobre_patrimonio": 1.48,
+ "deuda_neta_ebitda": 4.61,
+ "liquidez_corriente": 0.66,
+ "ncav_por_accion": -117.13,
+ "rentab_fcf_pct": -6.6,
+ "ev_ebit": 21.2,
+ "ev_ebitda": 11.7,
+ "capex_sobre_ventas_pct": 47.4,
+ "fcf_sobre_beneficio_pct": [
+  -104.0,
+  -104.8,
+  -139.3,
+  -56.4
+ ],
+ "rentab_dividendo_pct": 2.7,
+ "pay_out_pct": 52.7,
+ "numero_graham": 79.44,
+ "margen_graham_pct": -39.2,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 3.4,
+   "optimista": 7.4
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 13.7,
+  "rentabilidad_3a_pct": 41.7,
+  "rentabilidad_3a_anual_pct": 12.3,
+  "rentabilidad_5a_pct": 26.7,
+  "rentabilidad_5a_anual_pct": 4.9,
+  "volatilidad_anual_pct": 19.2,
+  "peor_caida_5a_pct": -29.4,
+  "peor_caida_5a_desde_hasta": "15-08-2022 → 05-02-2024"
+ },
+ "rango_52_semanas": [
+  96.57,
+  118.32
+ ],
+ "desde_maximo_52s_pct": -6.6,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-06-30",
+   "valor": 2221000000.0
+  },
+  {
+   "fecha": "2025-09-30",
+   "valor": 2699000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1782000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2176000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2882000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-06-30",
+   "valor": 275000000.0
+  },
+  {
+   "fecha": "2025-09-30",
+   "valor": 640000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 252000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 357000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 676000000.0
+  }
+ ]
+}

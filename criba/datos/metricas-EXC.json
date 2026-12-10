@@ -1,0 +1,160 @@
+{
+ "ticker": "EXC",
+ "nombre": "Exelon Corporation",
+ "precio": 45.16,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham"
+ },
+ "avisos": [],
+ "capitalizacion": 46171629160.0,
+ "per": 17.5,
+ "bpa": 2.58,
+ "p_vc": 1.6,
+ "vc_por_accion": 28.17,
+ "roe_pct": 9.9,
+ "roe_historico_pct": [
+  8.8,
+  9.0,
+  9.1,
+  9.6
+ ],
+ "roic_pct": 5.8,
+ "margen_bruto_pct": [
+  42.1,
+  41.1,
+  40.8,
+  42.9
+ ],
+ "margen_operativo_pct": [
+  17.4,
+  18.5,
+  18.7,
+  21.2
+ ],
+ "margen_neto_pct": [
+  11.4,
+  10.7,
+  10.7,
+  11.4
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 8.3,
+ "crec_beneficio_anual_pct": 8.5,
+ "cambio_acciones_pct": 2.9,
+ "crec_bpa_anual_pct": 7.4,
+ "peg": 2.35,
+ "deuda_neta": 49454000000.0,
+ "deuda_sobre_patrimonio": 1.74,
+ "deuda_neta_ebitda": 5.31,
+ "liquidez_corriente": 0.92,
+ "ncav_por_accion": -76.51,
+ "rentab_fcf_pct": -5.6,
+ "ev_ebit": 17.6,
+ "ev_ebitda": 10.3,
+ "capex_sobre_ventas_pct": 35.2,
+ "fcf_sobre_beneficio_pct": [
+  -104.9,
+  -116.2,
+  -62.1,
+  -82.2
+ ],
+ "rentab_dividendo_pct": 3.7,
+ "pay_out_pct": 58.4,
+ "numero_graham": 40.44,
+ "margen_graham_pct": -11.7,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 4.3,
+   "base": 8.3,
+   "optimista": 12.3
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 3.6,
+  "rentabilidad_3a_pct": 15.2,
+  "rentabilidad_3a_anual_pct": 4.8,
+  "rentabilidad_5a_pct": 17.4,
+  "rentabilidad_5a_anual_pct": 3.3,
+  "volatilidad_anual_pct": 20.7,
+  "peor_caida_5a_pct": -32.5,
+  "peor_caida_5a_desde_hasta": "04-04-2022 → 05-02-2024"
+ },
+ "rango_52_semanas": [
+  39.73,
+  50.65
+ ],
+ "desde_maximo_52s_pct": -10.8,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 6705000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 5412000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 7242000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 5967000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 7319000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 875000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 594000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 919000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 396000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 729000000.0
+  }
+ ]
+}

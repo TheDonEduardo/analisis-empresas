@@ -1,0 +1,162 @@
+{
+ "ticker": "PLTR",
+ "nombre": "Palantir Technologies Inc.",
+ "precio": 188.41,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 450524484720.0,
+ "per": 122.8,
+ "bpa": 1.534,
+ "p_vc": 60.99,
+ "vc_por_accion": 3.09,
+ "roe_pct": 26.2,
+ "roe_historico_pct": [
+  -14.6,
+  6.0,
+  9.2,
+  22.0
+ ],
+ "roic_pct": 18.9,
+ "margen_bruto_pct": [
+  78.6,
+  80.6,
+  80.2,
+  82.4
+ ],
+ "margen_operativo_pct": [
+  -8.5,
+  5.4,
+  10.8,
+  31.6
+ ],
+ "margen_neto_pct": [
+  -19.6,
+  9.4,
+  16.1,
+  36.3
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 32.9,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 13.9,
+ "id_sobre_ventas_pct": 12.5,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": -6947705000.0,
+ "deuda_sobre_patrimonio": 0.03,
+ "deuda_neta_ebitda": -2.07,
+ "liquidez_corriente": 7.11,
+ "ncav_por_accion": 2.9,
+ "rentab_fcf_pct": 0.9,
+ "ev_ebit": 313.7,
+ "ev_ebitda": 132.2,
+ "capex_sobre_ventas_pct": 0.8,
+ "fcf_sobre_beneficio_pct": [
+  -49.2,
+  332.2,
+  246.9,
+  129.3
+ ],
+ "recompras_pct": 0.0,
+ "numero_graham": 10.33,
+ "margen_graham_pct": -1723.9,
+ "anos_con_beneficio": "3 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 2.6,
+  "rentabilidad_3a_pct": 960.3,
+  "rentabilidad_3a_anual_pct": 119.7,
+  "rentabilidad_5a_pct": 894.8,
+  "rentabilidad_5a_anual_pct": 58.3,
+  "volatilidad_anual_pct": 67.3,
+  "peor_caida_5a_pct": -67.0,
+  "peor_caida_5a_desde_hasta": "13-12-2021 → 19-12-2022"
+ },
+ "rango_52_semanas": [
+  106.37,
+  212.94
+ ],
+ "desde_maximo_52s_pct": -11.5,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1181092000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1406802000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1632583000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1935464000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2313411000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 475599000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 608676000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 870527000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1061890000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1128012000.0
+  }
+ ]
+}

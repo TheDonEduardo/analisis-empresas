@@ -1,0 +1,130 @@
+{
+ "ticker": "RKT",
+ "nombre": "Rocket Companies, Inc.",
+ "precio": 15.43,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 43484169392.0,
+ "per": 33.3,
+ "bpa": 0.463,
+ "p_vc": 1.9,
+ "vc_por_accion": 8.13,
+ "roe_pct": -0.6,
+ "roe_historico_pct": [
+  8.1,
+  -2.6,
+  4.1,
+  -0.3
+ ],
+ "margen_neto_pct": [
+  0.8,
+  -0.4,
+  0.6,
+  -1.1
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 3.2,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 2182.1,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": 15561000000.0,
+ "numero_graham": 9.2,
+ "margen_graham_pct": -67.7,
+ "anos_con_beneficio": "2 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 3.2,
+   "optimista": 7.2
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 0.4
+ },
+ "valor_por_accion": {
+  "prudente": null,
+  "base": null,
+  "optimista": 0.49
+ },
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -17.5,
+  "rentabilidad_3a_pct": 46.8,
+  "rentabilidad_3a_anual_pct": 13.7,
+  "rentabilidad_5a_pct": -4.5,
+  "rentabilidad_5a_anual_pct": -0.9,
+  "volatilidad_anual_pct": 56.4,
+  "peor_caida_5a_pct": -61.0,
+  "peor_caida_5a_desde_hasta": "06-12-2021 → 31-10-2022"
+ },
+ "rango_52_semanas": [
+  10.18,
+  24.36
+ ],
+ "desde_maximo_52s_pct": -36.7,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1460000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 2487401000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2592000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 2410000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2925000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": -124000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 68022000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 297000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 230000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 709000000.0
+  }
+ ]
+}

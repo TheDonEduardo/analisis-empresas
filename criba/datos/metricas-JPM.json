@@ -1,0 +1,141 @@
+{
+ "ticker": "JPM",
+ "nombre": "JPMorgan Chase & Co.",
+ "precio": 312.69,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 843097471789.0,
+ "per": 13.1,
+ "bpa": 23.932,
+ "p_vc": 2.33,
+ "vc_por_accion": 134.42,
+ "roe_pct": 15.7,
+ "roe_historico_pct": [
+  12.3,
+  14.6,
+  16.5,
+  15.4
+ ],
+ "margen_neto_pct": [
+  28.1,
+  30.8,
+  33.6,
+  30.6
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 12.5,
+ "crec_beneficio_anual_pct": 15.8,
+ "cambio_acciones_pct": -8.1,
+ "crec_bpa_anual_pct": 19.1,
+ "peg": 0.69,
+ "deuda_neta": 499982000000.0,
+ "rentab_dividendo_pct": 2.0,
+ "pay_out_pct": 29.9,
+ "recompras_pct": 4.1,
+ "numero_graham": 269.04,
+ "margen_graham_pct": -16.2,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 8.5,
+   "base": 12.5,
+   "optimista": 16.5
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 15.5
+ },
+ "valor_por_accion": {
+  "prudente": 220.35,
+  "base": 258.76,
+  "optimista": 297.16
+ },
+ "margen_seguridad_pct": -20.8,
+ "precio_con_margen_30": 181.13,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -1.8,
+  "rentabilidad_3a_pct": 97.3,
+  "rentabilidad_3a_anual_pct": 25.4,
+  "rentabilidad_5a_pct": 95.7,
+  "rentabilidad_5a_anual_pct": 14.4,
+  "volatilidad_anual_pct": 22.5,
+  "peor_caida_5a_pct": -37.5,
+  "peor_caida_5a_desde_hasta": "03-01-2022 → 26-09-2022"
+ },
+ "rango_52_semanas": [
+  279.1,
+  366.5
+ ],
+ "desde_maximo_52s_pct": -14.7,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 46430000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 45796000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 49833000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 52852000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 50172000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 14043000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 12690000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 16148000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 20752000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 14936000000.0
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "ticker": "AFL",
+ "nombre": "Aflac Incorporated",
+ "precio": 124.53,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 64592465700.0,
+ "per": 18.3,
+ "bpa": 6.798,
+ "p_vc": 2.19,
+ "vc_por_accion": 56.85,
+ "roe_pct": 13.1,
+ "roe_historico_pct": [
+  21.9,
+  21.2,
+  20.9,
+  12.4
+ ],
+ "margen_neto_pct": [
+  23.1,
+  24.7,
+  28.5,
+  21.0
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": -3.2,
+ "crec_beneficio_anual_pct": -6.2,
+ "cambio_acciones_pct": -15.7,
+ "crec_bpa_anual_pct": -0.7,
+ "deuda_neta": -61989000000.0,
+ "rentab_dividendo_pct": 2.0,
+ "pay_out_pct": 32.9,
+ "recompras_pct": 5.5,
+ "numero_graham": 93.25,
+ "margen_graham_pct": -33.5,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.0,
+   "optimista": 4.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 18.1
+ },
+ "valor_por_accion": {
+  "prudente": 114.82,
+  "base": 131.07,
+  "optimista": 147.31
+ },
+ "margen_seguridad_pct": 5.0,
+ "precio_con_margen_30": 91.75,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 13.2,
+  "rentabilidad_3a_pct": 50.9,
+  "rentabilidad_3a_anual_pct": 14.7,
+  "rentabilidad_5a_pct": 115.3,
+  "rentabilidad_5a_anual_pct": 16.6,
+  "volatilidad_anual_pct": 17.2,
+  "peor_caida_5a_pct": -19.0,
+  "peor_caida_5a_desde_hasta": "21-03-2022 → 13-06-2022"
+ },
+ "rango_52_semanas": [
+  105.76,
+  131.19
+ ],
+ "desde_maximo_52s_pct": -5.1,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 4793000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 4891000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 4408000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 4194000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 3373000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1639000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1379000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1019000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 825000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 303000000.0
+  }
+ ]
+}

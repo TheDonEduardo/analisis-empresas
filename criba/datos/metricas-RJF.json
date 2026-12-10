@@ -1,0 +1,141 @@
+{
+ "ticker": "RJF",
+ "nombre": "Raymond James Financial, Inc.",
+ "precio": 158.54,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-09-30",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 31413051233.0,
+ "per": 13.3,
+ "bpa": 11.936,
+ "p_vc": 2.51,
+ "vc_por_accion": 63.1,
+ "roe_pct": 17.6,
+ "roe_historico_pct": [
+  15.9,
+  16.9,
+  17.6,
+  17.0
+ ],
+ "margen_neto_pct": [
+  13.8,
+  15.1,
+  16.3,
+  15.4
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 8.5,
+ "crec_beneficio_anual_pct": 12.3,
+ "cambio_acciones_pct": -7.9,
+ "crec_bpa_anual_pct": 15.4,
+ "peg": 0.86,
+ "deuda_neta": 4220000000.0,
+ "rentab_dividendo_pct": 1.4,
+ "pay_out_pct": 19.6,
+ "recompras_pct": 4.0,
+ "numero_graham": 130.18,
+ "margen_graham_pct": -21.8,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 4.5,
+   "base": 8.5,
+   "optimista": 12.5
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 17.2
+ },
+ "valor_por_accion": {
+  "prudente": 118.9,
+  "base": 136.93,
+  "optimista": 154.96
+ },
+ "margen_seguridad_pct": -15.8,
+ "precio_con_margen_30": 95.85,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -3.2,
+  "rentabilidad_3a_pct": 48.1,
+  "rentabilidad_3a_anual_pct": 14.0,
+  "rentabilidad_5a_pct": 62.4,
+  "rentabilidad_5a_anual_pct": 10.2,
+  "volatilidad_anual_pct": 23.3,
+  "peor_caida_5a_pct": -31.6,
+  "peor_caida_5a_desde_hasta": "07-11-2022 → 08-05-2023"
+ },
+ "rango_52_semanas": [
+  138.82,
+  182.73
+ ],
+ "desde_maximo_52s_pct": -13.2,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-06-30",
+   "valor": 3342000000.0
+  },
+  {
+   "fecha": "2025-09-30",
+   "valor": 3667000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 3672000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 3796000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 3865000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-06-30",
+   "valor": 435000000.0
+  },
+  {
+   "fecha": "2025-09-30",
+   "valor": 602000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 562000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 542000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 595000000.0
+  }
+ ]
+}

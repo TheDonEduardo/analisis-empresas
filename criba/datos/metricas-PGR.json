@@ -1,0 +1,142 @@
+{
+ "ticker": "PGR",
+ "nombre": "The Progressive Corporation",
+ "precio": 230.86,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual).",
+  "El beneficio por acción ha crecido un 153 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %."
+ ],
+ "capitalizacion": 135307046000.0,
+ "per": 11.6,
+ "bpa": 19.829,
+ "p_vc": 4.46,
+ "vc_por_accion": 51.74,
+ "roe_pct": 40.4,
+ "roe_historico_pct": [
+  4.4,
+  19.1,
+  33.1,
+  37.3
+ ],
+ "margen_neto_pct": [
+  1.4,
+  6.2,
+  11.2,
+  12.9
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 20.9,
+ "crec_beneficio_anual_pct": 153.4,
+ "cambio_acciones_pct": 0.2,
+ "crec_bpa_anual_pct": 153.2,
+ "peg": 0.46,
+ "deuda_neta": -12939000000.0,
+ "rentab_dividendo_pct": 6.0,
+ "pay_out_pct": 25.4,
+ "recompras_pct": 0.1,
+ "numero_graham": 151.93,
+ "margen_graham_pct": -52.0,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 29.8
+ },
+ "valor_por_accion": {
+  "prudente": 190.74,
+  "base": 205.53,
+  "optimista": 220.31
+ },
+ "margen_seguridad_pct": -12.3,
+ "precio_con_margen_30": 143.87,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -1.7,
+  "rentabilidad_3a_pct": 43.2,
+  "rentabilidad_3a_anual_pct": 12.7,
+  "rentabilidad_5a_pct": 142.9,
+  "rentabilidad_5a_anual_pct": 19.4,
+  "volatilidad_anual_pct": 24.7,
+  "peor_caida_5a_pct": -33.4,
+  "peor_caida_5a_desde_hasta": "12-05-2025 → 25-05-2026"
+ },
+ "rango_52_semanas": [
+  189.2,
+  241.02
+ ],
+ "desde_maximo_52s_pct": -4.2,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 22502000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 22738000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 22180000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 23599000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 23182000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2615000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 2951000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2818000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 3311000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2542000000.0
+  }
+ ]
+}

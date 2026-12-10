@@ -1,0 +1,157 @@
+{
+ "ticker": "LITE",
+ "nombre": "Lumentum Holdings Inc.",
+ "precio": 582.62,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2026-06-30",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 51620132000.0,
+ "per": null,
+ "bpa": -74.255,
+ "p_vc": 11.12,
+ "vc_por_accion": 52.41,
+ "roe_pct": -240.0,
+ "roe_historico_pct": [
+  -9.7,
+  -57.1,
+  2.3,
+  -149.3
+ ],
+ "roic_pct": -110.2,
+ "margen_bruto_pct": [
+  32.2,
+  18.5,
+  28.0,
+  41.7
+ ],
+ "margen_operativo_pct": [
+  -5.0,
+  -26.6,
+  -11.7,
+  17.8
+ ],
+ "margen_neto_pct": [
+  -7.4,
+  -40.2,
+  1.6,
+  -230.1
+ ],
+ "anos": [
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "crec_ventas_anual_pct": 19.5,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 33.4,
+ "id_sobre_ventas_pct": 11.8,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": -1067200000.0,
+ "deuda_sobre_patrimonio": 0.36,
+ "deuda_neta_ebitda": -0.87,
+ "liquidez_corriente": 1.68,
+ "ncav_por_accion": 16.91,
+ "rentab_fcf_pct": 0.7,
+ "ev_ebitda": 41.2,
+ "capex_sobre_ventas_pct": 15.0,
+ "fcf_sobre_beneficio_pct": [
+  -39.0,
+  20.5,
+  -404.2,
+  -4.3
+ ],
+ "recompras_pct": 0.2,
+ "anos_con_beneficio": "1 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 79.6,
+  "rentabilidad_3a_pct": 1223.2,
+  "rentabilidad_3a_anual_pct": 136.5,
+  "rentabilidad_5a_pct": 479.1,
+  "rentabilidad_5a_anual_pct": 42.1,
+  "volatilidad_anual_pct": 93.5,
+  "peor_caida_5a_pct": -66.1,
+  "peor_caida_5a_desde_hasta": "10-01-2022 → 23-10-2023"
+ },
+ "rango_52_semanas": [
+  309.07,
+  1143.0
+ ],
+ "desde_maximo_52s_pct": -49.0,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 533800000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 665500000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 808400000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1006300000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1262600000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 4200000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 78200000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 142500000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": -7160800000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 360300000.0
+  }
+ ]
+}

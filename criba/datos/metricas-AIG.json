@@ -1,0 +1,139 @@
+{
+ "ticker": "AIG",
+ "nombre": "American International Group, Inc.",
+ "precio": 78.79,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 42403373017.0,
+ "per": 12.9,
+ "bpa": 6.113,
+ "p_vc": 1.03,
+ "vc_por_accion": 76.44,
+ "roe_pct": 7.4,
+ "roe_historico_pct": [
+  24.9,
+  8.0,
+  -3.4,
+  7.5
+ ],
+ "margen_neto_pct": [
+  34.0,
+  12.9,
+  -5.2,
+  11.6
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": -3.7,
+ "crec_beneficio_anual_pct": -32.8,
+ "cambio_acciones_pct": -26.7,
+ "crec_bpa_anual_pct": -25.5,
+ "deuda_neta": -29217000000.0,
+ "rentab_dividendo_pct": 2.4,
+ "pay_out_pct": 31.5,
+ "recompras_pct": 13.8,
+ "numero_graham": 102.54,
+ "margen_graham_pct": 23.2,
+ "anos_con_beneficio": "3 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.0,
+   "optimista": 4.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 4.0
+ },
+ "valor_por_accion": {
+  "prudente": 0.51,
+  "base": 22.35,
+  "optimista": 44.19
+ },
+ "margen_seguridad_pct": -252.5,
+ "precio_con_margen_30": 15.64,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -7.2,
+  "rentabilidad_3a_pct": 20.2,
+  "rentabilidad_3a_anual_pct": 6.3,
+  "rentabilidad_5a_pct": 44.9,
+  "rentabilidad_5a_anual_pct": 7.7,
+  "volatilidad_anual_pct": 22.1,
+  "peor_caida_5a_pct": -26.8,
+  "peor_caida_5a_desde_hasta": "02-01-2023 → 13-03-2023"
+ },
+ "rango_52_semanas": [
+  71.25,
+  87.29
+ ],
+ "desde_maximo_52s_pct": -9.7,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 6402000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 6557000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 6616000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 7086000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 7453000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 519000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 735000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 763000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 948000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 844000000.0
+  }
+ ]
+}

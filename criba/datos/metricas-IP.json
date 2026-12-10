@@ -1,0 +1,159 @@
+{
+ "ticker": "IP",
+ "nombre": "International Paper Company",
+ "precio": 31.21,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:02",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 16478880000.0,
+ "per": null,
+ "bpa": -6.557,
+ "p_vc": 1.11,
+ "vc_por_accion": 28.08,
+ "roe_pct": -30.6,
+ "roe_historico_pct": [
+  17.7,
+  3.4,
+  6.8,
+  -23.7
+ ],
+ "roic_pct": -9.6,
+ "margen_bruto_pct": [
+  28.4,
+  28.2,
+  28.0,
+  29.6
+ ],
+ "margen_operativo_pct": [
+  8.3,
+  4.7,
+  3.7,
+  -0.0
+ ],
+ "margen_neto_pct": [
+  7.1,
+  1.8,
+  3.5,
+  -14.9
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 3.8,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 50.7,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": 9172000000.0,
+ "deuda_sobre_patrimonio": 0.7,
+ "deuda_neta_ebitda": 3.1,
+ "liquidez_corriente": 1.28,
+ "ncav_por_accion": -24.68,
+ "rentab_fcf_pct": 0.5,
+ "ev_ebitda": 8.7,
+ "capex_sobre_ventas_pct": 7.9,
+ "fcf_sobre_beneficio_pct": [
+  82.6,
+  240.3,
+  135.9,
+  4.5
+ ],
+ "rentab_dividendo_pct": 5.9,
+ "pay_out_pct": -27.8,
+ "recompras_pct": 0.4,
+ "anos_con_beneficio": "3 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 3.8,
+   "optimista": 7.8
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -19.0,
+  "rentabilidad_3a_pct": -15.3,
+  "rentabilidad_3a_anual_pct": -5.4,
+  "rentabilidad_5a_pct": -32.0,
+  "rentabilidad_5a_anual_pct": -7.4,
+  "volatilidad_anual_pct": 44.9,
+  "peor_caida_5a_pct": -49.6,
+  "peor_caida_5a_desde_hasta": "20-01-2025 → 11-05-2026"
+ },
+ "rango_52_semanas": [
+  28.42,
+  50.25
+ ],
+ "desde_maximo_52s_pct": -37.9,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 6222000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 6006000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 5971000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 6004000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 6197000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": -1102000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": -2384000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 60000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": -12000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": -1126000000.0
+  }
+ ]
+}

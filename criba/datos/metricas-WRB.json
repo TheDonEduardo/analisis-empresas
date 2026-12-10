@@ -1,0 +1,141 @@
+{
+ "ticker": "WRB",
+ "nombre": "W. R. Berkley Corporation",
+ "precio": 76.5,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 28852418624.0,
+ "per": 15.5,
+ "bpa": 4.94,
+ "p_vc": 2.97,
+ "vc_por_accion": 25.72,
+ "roe_pct": 19.7,
+ "roe_historico_pct": [
+  20.5,
+  18.5,
+  20.9,
+  18.3
+ ],
+ "margen_neto_pct": [
+  12.3,
+  11.4,
+  12.8,
+  12.2
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 9.3,
+ "crec_beneficio_anual_pct": 8.8,
+ "cambio_acciones_pct": -5.0,
+ "crec_bpa_anual_pct": 10.7,
+ "peg": 1.45,
+ "deuda_neta": -24717269000.0,
+ "rentab_dividendo_pct": 2.5,
+ "pay_out_pct": 39.4,
+ "recompras_pct": 0.9,
+ "numero_graham": 53.47,
+ "margen_graham_pct": -43.1,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 5.3,
+   "base": 9.3,
+   "optimista": 13.3
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 19.3
+ },
+ "valor_por_accion": {
+  "prudente": 56.08,
+  "base": 63.43,
+  "optimista": 70.78
+ },
+ "margen_seguridad_pct": -20.6,
+ "precio_con_margen_30": 44.4,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 10.3,
+  "rentabilidad_3a_pct": 60.9,
+  "rentabilidad_3a_anual_pct": 17.2,
+  "rentabilidad_5a_pct": 112.7,
+  "rentabilidad_5a_anual_pct": 16.3,
+  "volatilidad_anual_pct": 19.3,
+  "peor_caida_5a_pct": -25.8,
+  "peor_caida_5a_desde_hasta": "28-11-2022 → 22-05-2023"
+ },
+ "rango_52_semanas": [
+  62.87,
+  79.78
+ ],
+ "desde_maximo_52s_pct": -4.1,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 3780134000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 3716172000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 3707345000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 3714145000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 3743942000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 511032000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 449511000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 515216000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 452261000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 446005000.0
+  }
+ ]
+}

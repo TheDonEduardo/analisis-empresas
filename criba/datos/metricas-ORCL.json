@@ -1,0 +1,163 @@
+{
+ "ticker": "ORCL",
+ "nombre": "Oracle Corporation",
+ "precio": 99.35,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:04",
+ "ultimo_ejercicio": "2026-05-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham"
+ },
+ "avisos": [],
+ "capitalizacion": 286128000000.0,
+ "per": 15.3,
+ "bpa": 6.506,
+ "p_vc": 6.73,
+ "vc_por_accion": 14.76,
+ "roe_pct": 54.0,
+ "roe_historico_pct": [
+  792.5,
+  120.3,
+  60.8,
+  40.0
+ ],
+ "roic_pct": 12.6,
+ "margen_bruto_pct": [
+  72.8,
+  71.4,
+  70.5,
+  65.8
+ ],
+ "margen_operativo_pct": [
+  27.6,
+  30.3,
+  31.5,
+  33.3
+ ],
+ "margen_neto_pct": [
+  17.0,
+  19.8,
+  21.7,
+  25.2
+ ],
+ "anos": [
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "crec_ventas_anual_pct": 10.5,
+ "crec_beneficio_anual_pct": 25.9,
+ "cambio_acciones_pct": 6.2,
+ "id_sobre_ventas_pct": 15.3,
+ "crec_bpa_anual_pct": 23.5,
+ "peg": 0.65,
+ "deuda_neta": 124295000000.0,
+ "deuda_sobre_patrimonio": 3.67,
+ "deuda_neta_ebitda": 3.41,
+ "liquidez_corriente": 1.12,
+ "ncav_por_accion": -59.77,
+ "rentab_fcf_pct": -10.0,
+ "ev_ebit": 17.0,
+ "ev_ebitda": 11.3,
+ "capex_sobre_ventas_pct": 82.6,
+ "fcf_sobre_beneficio_pct": [
+  99.6,
+  112.8,
+  -3.2,
+  -139.5
+ ],
+ "rentab_dividendo_pct": 2.0,
+ "pay_out_pct": 34.1,
+ "recompras_pct": 0.1,
+ "numero_graham": 46.48,
+ "margen_graham_pct": -113.7,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 6.5,
+   "base": 10.5,
+   "optimista": 14.5
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -47.7,
+  "rentabilidad_3a_pct": -12.6,
+  "rentabilidad_3a_anual_pct": -4.4,
+  "rentabilidad_5a_pct": -3.2,
+  "rentabilidad_5a_anual_pct": -0.6,
+  "volatilidad_anual_pct": 63.0,
+  "peor_caida_5a_pct": -68.4,
+  "peor_caida_5a_desde_hasta": "15-09-2025 → 30-11-2026"
+ },
+ "rango_52_semanas": [
+  92.27,
+  250.25
+ ],
+ "desde_maximo_52s_pct": -60.3,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-08-31",
+   "valor": 14926000000.0
+  },
+  {
+   "fecha": "2025-11-30",
+   "valor": 16058000000.0
+  },
+  {
+   "fecha": "2026-02-28",
+   "valor": 17190000000.0
+  },
+  {
+   "fecha": "2026-05-31",
+   "valor": 19184000000.0
+  },
+  {
+   "fecha": "2026-08-31",
+   "valor": 19345000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-08-31",
+   "valor": 2927000000.0
+  },
+  {
+   "fecha": "2025-11-30",
+   "valor": 6135000000.0
+  },
+  {
+   "fecha": "2026-02-28",
+   "valor": 3699000000.0
+  },
+  {
+   "fecha": "2026-05-31",
+   "valor": 4223000000.0
+  },
+  {
+   "fecha": "2026-08-31",
+   "valor": 4679000000.0
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "ticker": "CNP",
+ "nombre": "CenterPoint Energy, Inc.",
+ "precio": 41.73,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham"
+ },
+ "avisos": [],
+ "capitalizacion": 27244247365.0,
+ "per": 23.6,
+ "bpa": 1.769,
+ "p_vc": 2.44,
+ "vc_por_accion": 17.08,
+ "roe_pct": 9.6,
+ "roe_historico_pct": [
+  10.0,
+  9.0,
+  9.6,
+  9.4
+ ],
+ "roic_pct": 5.3,
+ "margen_bruto_pct": [
+  36.4,
+  42.4,
+  46.0,
+  45.1
+ ],
+ "margen_operativo_pct": [
+  16.8,
+  20.2,
+  23.0,
+  22.5
+ ],
+ "margen_neto_pct": [
+  10.8,
+  10.0,
+  11.8,
+  11.2
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 0.1,
+ "crec_beneficio_anual_pct": 1.4,
+ "cambio_acciones_pct": 3.7,
+ "crec_bpa_anual_pct": 0.2,
+ "peg": 111.73,
+ "deuda_neta": 22432000000.0,
+ "deuda_sobre_patrimonio": 2.06,
+ "deuda_neta_ebitda": 5.31,
+ "liquidez_corriente": 0.91,
+ "ncav_por_accion": -45.46,
+ "rentab_fcf_pct": -10.4,
+ "ev_ebit": 23.1,
+ "ev_ebitda": 11.8,
+ "capex_sobre_ventas_pct": 52.0,
+ "fcf_sobre_beneficio_pct": [
+  -258.8,
+  -60.4,
+  -233.0,
+  -226.6
+ ],
+ "rentab_dividendo_pct": 2.3,
+ "pay_out_pct": 54.6,
+ "numero_graham": 26.08,
+ "margen_graham_pct": -60.0,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.1,
+   "optimista": 4.1
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 10.3,
+  "rentabilidad_3a_pct": 45.0,
+  "rentabilidad_3a_anual_pct": 13.2,
+  "rentabilidad_5a_pct": 49.7,
+  "rentabilidad_5a_anual_pct": 8.4,
+  "volatilidad_anual_pct": 20.3,
+  "peor_caida_5a_pct": -21.5,
+  "peor_caida_5a_desde_hasta": "05-09-2022 → 12-08-2024"
+ },
+ "rango_52_semanas": [
+  36.37,
+  45.26
+ ],
+ "desde_maximo_52s_pct": -7.8,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1988000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 2505000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2975000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 2152000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2191000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 293000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 264000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 316000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 244000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 331000000.0
+  }
+ ]
+}

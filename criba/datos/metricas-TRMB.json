@@ -1,0 +1,165 @@
+{
+ "ticker": "TRMB",
+ "nombre": "Trimble Inc.",
+ "precio": 54.46,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [],
+ "capitalizacion": 12852560000.0,
+ "per": null,
+ "bpa": -0.666,
+ "p_vc": 2.2,
+ "vc_por_accion": 24.73,
+ "roe_pct": 7.3,
+ "roe_historico_pct": [
+  11.1,
+  6.9,
+  26.2,
+  7.3
+ ],
+ "roic_pct": 6.7,
+ "margen_bruto_pct": [
+  57.3,
+  61.4,
+  65.1,
+  69.1
+ ],
+ "margen_operativo_pct": [
+  14.7,
+  13.0,
+  12.9,
+  17.0
+ ],
+ "margen_neto_pct": [
+  12.2,
+  8.2,
+  40.8,
+  11.8
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": -0.8,
+ "crec_beneficio_anual_pct": -1.9,
+ "cambio_acciones_pct": -4.4,
+ "id_sobre_ventas_pct": 17.6,
+ "crec_bpa_anual_pct": -0.5,
+ "deuda_neta": 1138800000.0,
+ "deuda_sobre_patrimonio": 0.24,
+ "deuda_neta_ebitda": 1.31,
+ "liquidez_corriente": 1.09,
+ "ncav_por_accion": -7.81,
+ "rentab_fcf_pct": 6.2,
+ "ev_ebit": 24.0,
+ "ev_ebitda": 16.1,
+ "capex_sobre_ventas_pct": 0.7,
+ "fcf_sobre_beneficio_pct": [
+  77.4,
+  178.3,
+  33.1,
+  85.1
+ ],
+ "recompras_pct": 6.7,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.0,
+   "optimista": 4.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 9.4,
+ "valor_por_accion": {
+  "prudente": 30.19,
+  "base": 30.19,
+  "optimista": 39.03
+ },
+ "margen_seguridad_pct": -80.4,
+ "precio_con_margen_30": 21.13,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -32.1,
+  "rentabilidad_3a_pct": 16.1,
+  "rentabilidad_3a_anual_pct": 5.1,
+  "rentabilidad_5a_pct": -36.7,
+  "rentabilidad_5a_anual_pct": -8.8,
+  "volatilidad_anual_pct": 36.6,
+  "peor_caida_5a_pct": -52.0,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 06-11-2023"
+ },
+ "rango_52_semanas": [
+  47.92,
+  83.65
+ ],
+ "desde_maximo_52s_pct": -34.9,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 901200000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 969800000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 939900000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 972000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 966800000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 111500000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 156600000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 98900000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": -471700000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 59100000.0
+  }
+ ]
+}

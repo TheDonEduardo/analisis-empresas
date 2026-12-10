@@ -1,0 +1,173 @@
+{
+ "ticker": "HON",
+ "nombre": "Honeywell International Inc.",
+ "precio": 235.83,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [],
+ "capitalizacion": 74911399500.0,
+ "per": 10.6,
+ "bpa": 22.201,
+ "p_vc": 5.39,
+ "vc_por_accion": 43.77,
+ "roe_pct": 29.1,
+ "roe_historico_pct": [
+  29.7,
+  35.7,
+  30.6,
+  34.0
+ ],
+ "roic_pct": 11.5,
+ "margen_bruto_pct": [
+  37.0,
+  37.5,
+  38.5,
+  36.9
+ ],
+ "margen_operativo_pct": [
+  18.1,
+  18.5,
+  19.2,
+  17.5
+ ],
+ "margen_neto_pct": [
+  14.0,
+  17.1,
+  16.4,
+  12.6
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 1.8,
+ "crec_beneficio_anual_pct": -1.6,
+ "cambio_acciones_pct": -4.8,
+ "id_sobre_ventas_pct": 4.8,
+ "crec_bpa_anual_pct": 0.0,
+ "peg": 460.19,
+ "deuda_neta": 22633000000.0,
+ "deuda_sobre_patrimonio": 2.56,
+ "deuda_neta_ebitda": 2.42,
+ "liquidez_corriente": 1.3,
+ "ncav_por_accion": -88.98,
+ "rentab_fcf_pct": 1.3,
+ "ev_ebit": 14.3,
+ "ev_ebitda": 10.4,
+ "capex_sobre_ventas_pct": 2.6,
+ "fcf_sobre_beneficio_pct": [
+  90.8,
+  81.3,
+  91.6,
+  114.7
+ ],
+ "rentab_dividendo_pct": 1.7,
+ "pay_out_pct": 62.9,
+ "recompras_pct": 5.1,
+ "numero_graham": 147.87,
+ "margen_graham_pct": -59.5,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 1.8,
+   "optimista": 5.8
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 16.4,
+ "valor_por_accion": {
+  "prudente": 52.69,
+  "base": 66.13,
+  "optimista": 100.66
+ },
+ "margen_seguridad_pct": -256.6,
+ "precio_con_margen_30": 46.29,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 16.1,
+  "rentabilidad_3a_pct": 22.6,
+  "rentabilidad_3a_anual_pct": 7.0,
+  "rentabilidad_5a_pct": 13.7,
+  "rentabilidad_5a_anual_pct": 2.6,
+  "volatilidad_anual_pct": 28.2,
+  "peor_caida_5a_pct": -23.3,
+  "peor_caida_5a_desde_hasta": "10-01-2022 → 26-09-2022"
+ },
+ "rango_52_semanas": [
+  196.98,
+  260.283
+ ],
+ "desde_maximo_52s_pct": -9.4,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 4929000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 6860000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 9143000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 9719000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 4994000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1825000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": -115000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 821000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 5682000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 664000000.0
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "ticker": "VRSN",
+ "nombre": "VeriSign, Inc.",
+ "precio": 327.25,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [],
+ "capitalizacion": 30074275000.0,
+ "per": 35.4,
+ "bpa": 9.247,
+ "p_vc": null,
+ "vc_por_accion": -23.44,
+ "roe_pct": -40.2,
+ "roe_historico_pct": [
+  -43.1,
+  -51.7,
+  -40.1,
+  -38.3
+ ],
+ "roic_pct": -241.9,
+ "margen_bruto_pct": [
+  85.9,
+  86.8,
+  87.7,
+  88.2
+ ],
+ "margen_operativo_pct": [
+  66.2,
+  67.0,
+  67.9,
+  67.7
+ ],
+ "margen_neto_pct": [
+  47.3,
+  54.8,
+  50.4,
+  49.8
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 5.2,
+ "crec_beneficio_anual_pct": 7.0,
+ "cambio_acciones_pct": -12.7,
+ "id_sobre_ventas_pct": 6.3,
+ "crec_bpa_anual_pct": 12.0,
+ "peg": 2.96,
+ "deuda_neta": 1217500000.0,
+ "deuda_sobre_patrimonio": -0.83,
+ "deuda_neta_ebitda": 1.0,
+ "liquidez_corriente": 0.49,
+ "ncav_por_accion": -30.77,
+ "rentab_fcf_pct": 3.4,
+ "ev_ebit": 27.3,
+ "ev_ebitda": 25.7,
+ "capex_sobre_ventas_pct": 1.4,
+ "fcf_sobre_beneficio_pct": [
+  119.3,
+  98.8,
+  111.3,
+  129.4
+ ],
+ "rentab_dividendo_pct": 1.0,
+ "pay_out_pct": 26.1,
+ "recompras_pct": 2.9,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 1.2,
+   "base": 5.2,
+   "optimista": 9.2
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 16.4,
+ "valor_por_accion": {
+  "prudente": 133.42,
+  "base": 170.35,
+  "optimista": 216.02
+ },
+ "margen_seguridad_pct": -92.1,
+ "precio_con_margen_30": 119.24,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 35.2,
+  "rentabilidad_3a_pct": 53.7,
+  "rentabilidad_3a_anual_pct": 15.4,
+  "rentabilidad_5a_pct": 33.7,
+  "rentabilidad_5a_anual_pct": 6.0,
+  "volatilidad_anual_pct": 25.8,
+  "peor_caida_5a_pct": -37.9,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 13-06-2022"
+ },
+ "rango_52_semanas": [
+  208.86,
+  343.88
+ ],
+ "desde_maximo_52s_pct": -4.8,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 419100000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 425300000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 428900000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 434600000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 443000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 212800000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 206200000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 214500000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 216500000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 212600000.0
+  }
+ ]
+}

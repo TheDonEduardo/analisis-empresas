@@ -1,0 +1,166 @@
+{
+ "ticker": "ORLY",
+ "nombre": "O'Reilly Automotive, Inc.",
+ "precio": 91.14,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [],
+ "capitalizacion": 76731607951.0,
+ "per": 28.3,
+ "bpa": 3.219,
+ "p_vc": null,
+ "vc_por_accion": -0.91,
+ "roe_pct": -237.8,
+ "roe_historico_pct": [
+  -204.8,
+  -134.9,
+  -174.1,
+  -332.5
+ ],
+ "roic_pct": 51.8,
+ "margen_bruto_pct": [
+  51.2,
+  51.3,
+  51.2,
+  51.6
+ ],
+ "margen_operativo_pct": [
+  20.5,
+  20.2,
+  19.5,
+  19.5
+ ],
+ "margen_neto_pct": [
+  15.1,
+  14.8,
+  14.3,
+  14.3
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 7.3,
+ "crec_beneficio_anual_pct": 5.3,
+ "cambio_acciones_pct": -10.0,
+ "crec_bpa_anual_pct": 9.1,
+ "peg": 3.12,
+ "deuda_neta": 8297706000.0,
+ "deuda_sobre_patrimonio": -11.12,
+ "deuda_neta_ebitda": 1.92,
+ "liquidez_corriente": 0.77,
+ "ncav_por_accion": -12.54,
+ "rentab_fcf_pct": 2.7,
+ "ev_ebit": 24.5,
+ "ev_ebitda": 19.7,
+ "capex_sobre_ventas_pct": 6.6,
+ "fcf_sobre_beneficio_pct": [
+  119.0,
+  86.4,
+  84.9,
+  62.8
+ ],
+ "recompras_pct": 2.7,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 3.3,
+   "base": 7.3,
+   "optimista": 11.3
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 21.7,
+ "valor_por_accion": {
+  "prudente": 27.16,
+  "base": 36.42,
+  "optimista": 47.85
+ },
+ "margen_seguridad_pct": -150.2,
+ "precio_con_margen_30": 25.49,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -3.2,
+  "rentabilidad_3a_pct": 44.5,
+  "rentabilidad_3a_anual_pct": 13.1,
+  "rentabilidad_5a_pct": 100.3,
+  "rentabilidad_5a_anual_pct": 14.9,
+  "volatilidad_anual_pct": 20.8,
+  "peor_caida_5a_pct": -22.3,
+  "peor_caida_5a_desde_hasta": "04-04-2022 → 16-05-2022"
+ },
+ "rango_52_semanas": [
+  82.59,
+  102.11
+ ],
+ "desde_maximo_52s_pct": -10.7,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 4612586000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 4694548000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 4480916000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 4806440000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 5049235000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 725896000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 605233000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 604181000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 715064000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 785621000.0
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "ticker": "WAT",
+ "nombre": "Waters Corporation",
+ "precio": 475.31,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:01",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 28304235190.0,
+ "per": 287.0,
+ "bpa": 1.656,
+ "p_vc": 11.05,
+ "vc_por_accion": 43.01,
+ "roe_pct": 29.3,
+ "roe_historico_pct": [
+  140.3,
+  55.8,
+  34.9,
+  25.1
+ ],
+ "roic_pct": 17.7,
+ "margen_bruto_pct": [
+  58.0,
+  59.6,
+  59.4,
+  59.3
+ ],
+ "margen_operativo_pct": [
+  29.7,
+  27.7,
+  28.3,
+  25.4
+ ],
+ "margen_neto_pct": [
+  23.8,
+  21.7,
+  21.6,
+  20.3
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 2.1,
+ "crec_beneficio_anual_pct": -3.2,
+ "cambio_acciones_pct": 0.8,
+ "id_sobre_ventas_pct": 6.2,
+ "crec_bpa_anual_pct": -3.4,
+ "deuda_neta": 903253000.0,
+ "deuda_sobre_patrimonio": 0.58,
+ "deuda_neta_ebitda": 0.75,
+ "liquidez_corriente": 1.73,
+ "ncav_por_accion": -6.17,
+ "rentab_fcf_pct": 1.0,
+ "ev_ebit": 35.4,
+ "ev_ebitda": 24.1,
+ "capex_sobre_ventas_pct": 3.6,
+ "fcf_sobre_beneficio_pct": [
+  60.5,
+  68.8,
+  97.1,
+  84.0
+ ],
+ "recompras_pct": 0.1,
+ "numero_graham": 40.04,
+ "margen_graham_pct": -1087.1,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 2.1,
+   "optimista": 6.1
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 23.4,
+  "rentabilidad_3a_pct": 62.7,
+  "rentabilidad_3a_anual_pct": 17.6,
+  "rentabilidad_5a_pct": 39.4,
+  "rentabilidad_5a_anual_pct": 6.9,
+  "volatilidad_anual_pct": 34.9,
+  "peor_caida_5a_pct": -34.3,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 23-10-2023"
+ },
+ "rango_52_semanas": [
+  282.77,
+  492.17
+ ],
+ "desde_maximo_52s_pct": -3.4,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 800000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 932362000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1267000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1645000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1767000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 149000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 225214000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": -72000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": -136000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 81000000.0
+  }
+ ]
+}

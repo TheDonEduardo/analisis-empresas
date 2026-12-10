@@ -1,0 +1,141 @@
+{
+ "ticker": "GL",
+ "nombre": "Globe Life Inc.",
+ "precio": 154.47,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 12217511311.0,
+ "per": 10.3,
+ "bpa": 14.988,
+ "p_vc": 2.04,
+ "vc_por_accion": 75.54,
+ "roe_pct": 20.6,
+ "roe_historico_pct": [
+  22.6,
+  21.6,
+  20.2,
+  19.4
+ ],
+ "margen_neto_pct": [
+  17.1,
+  17.8,
+  18.5,
+  19.4
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 4.7,
+ "crec_beneficio_anual_pct": 9.1,
+ "cambio_acciones_pct": -18.2,
+ "crec_bpa_anual_pct": 16.7,
+ "peg": 0.62,
+ "deuda_neta": -15423308000.0,
+ "rentab_dividendo_pct": 0.8,
+ "pay_out_pct": 7.4,
+ "recompras_pct": 7.2,
+ "numero_graham": 159.61,
+ "margen_graham_pct": 3.2,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.7,
+   "base": 4.7,
+   "optimista": 8.7
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 20.4
+ },
+ "valor_por_accion": {
+  "prudente": 177.17,
+  "base": 198.75,
+  "optimista": 220.34
+ },
+ "margen_seguridad_pct": 22.3,
+ "precio_con_margen_30": 139.12,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 10.8,
+  "rentabilidad_3a_pct": 26.2,
+  "rentabilidad_3a_anual_pct": 8.1,
+  "rentabilidad_5a_pct": 68.0,
+  "rentabilidad_5a_anual_pct": 10.9,
+  "volatilidad_anual_pct": 22.0,
+  "peor_caida_5a_pct": -53.4,
+  "peor_caida_5a_desde_hasta": "19-02-2024 → 08-04-2024"
+ },
+ "rango_52_semanas": [
+  135.02,
+  191.55
+ ],
+ "desde_maximo_52s_pct": -19.4,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1512988000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1519621000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1559619000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1599730000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1595937000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 387843000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 266083000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 270526000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 287747000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 361107000.0
+  }
+ ]
+}

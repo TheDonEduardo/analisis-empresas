@@ -1,0 +1,141 @@
+{
+ "ticker": "MTB",
+ "nombre": "M&T Bank Corporation",
+ "precio": 200.53,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:01",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 30446924301.0,
+ "per": 10.7,
+ "bpa": 18.777,
+ "p_vc": 1.04,
+ "vc_por_accion": 192.17,
+ "roe_pct": 9.3,
+ "roe_historico_pct": [
+  7.5,
+  9.8,
+  8.4,
+  9.3
+ ],
+ "margen_neto_pct": [
+  23.6,
+  28.0,
+  26.5,
+  28.0
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 6.3,
+ "crec_beneficio_anual_pct": 12.6,
+ "cambio_acciones_pct": -10.3,
+ "crec_bpa_anual_pct": 16.7,
+ "peg": 0.64,
+ "deuda_neta": 13011000000.0,
+ "rentab_dividendo_pct": 3.1,
+ "pay_out_pct": 38.7,
+ "recompras_pct": 8.6,
+ "numero_graham": 284.94,
+ "margen_graham_pct": 29.6,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 2.3,
+   "base": 6.3,
+   "optimista": 10.3
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 9.2
+ },
+ "valor_por_accion": {
+  "prudente": 141.53,
+  "base": 196.43,
+  "optimista": 251.33
+ },
+ "margen_seguridad_pct": -2.1,
+ "precio_con_margen_30": 137.5,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -1.6,
+  "rentabilidad_3a_pct": 51.2,
+  "rentabilidad_3a_anual_pct": 14.8,
+  "rentabilidad_5a_pct": 31.7,
+  "rentabilidad_5a_anual_pct": 5.7,
+  "volatilidad_anual_pct": 23.4,
+  "peor_caida_5a_pct": -42.6,
+  "peor_caida_5a_desde_hasta": "08-08-2022 → 23-10-2023"
+ },
+ "rango_52_semanas": [
+  193.95,
+  255.95
+ ],
+ "desde_maximo_52s_pct": -21.7,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2513000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 2437000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2408000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 2485000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2505000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 754000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 718000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 620000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 781000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 732000000.0
+  }
+ ]
+}

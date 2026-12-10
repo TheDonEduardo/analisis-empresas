@@ -1,0 +1,160 @@
+{
+ "ticker": "NI",
+ "nombre": "NiSource Inc.",
+ "precio": 44.61,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham"
+ },
+ "avisos": [],
+ "capitalizacion": 21342854107.0,
+ "per": 23.6,
+ "bpa": 1.894,
+ "p_vc": 2.26,
+ "vc_por_accion": 19.75,
+ "roe_pct": 10.2,
+ "roe_historico_pct": [
+  9.9,
+  8.0,
+  8.5,
+  9.8
+ ],
+ "roic_pct": 6.1,
+ "margen_bruto_pct": [
+  39.2,
+  46.3,
+  53.1,
+  51.3
+ ],
+ "margen_operativo_pct": [
+  20.2,
+  24.3,
+  27.7,
+  28.1
+ ],
+ "margen_neto_pct": [
+  13.1,
+  12.4,
+  14.0,
+  14.2
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 4.4,
+ "crec_beneficio_anual_pct": 7.4,
+ "cambio_acciones_pct": 16.1,
+ "crec_bpa_anual_pct": 2.2,
+ "peg": 10.95,
+ "deuda_neta": 16103400000.0,
+ "deuda_sobre_patrimonio": 1.72,
+ "deuda_neta_ebitda": 5.09,
+ "liquidez_corriente": 0.69,
+ "ncav_por_accion": -45.61,
+ "rentab_fcf_pct": -6.8,
+ "ev_ebit": 19.9,
+ "ev_ebitda": 11.8,
+ "capex_sobre_ventas_pct": 48.4,
+ "fcf_sobre_beneficio_pct": [
+  -106.0,
+  -107.5,
+  -116.7,
+  -85.6
+ ],
+ "rentab_dividendo_pct": 2.7,
+ "pay_out_pct": 57.2,
+ "numero_graham": 29.01,
+ "margen_graham_pct": -53.8,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.4,
+   "base": 4.4,
+   "optimista": 8.4
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 7.7,
+  "rentabilidad_3a_pct": 69.6,
+  "rentabilidad_3a_anual_pct": 19.3,
+  "rentabilidad_5a_pct": 72.0,
+  "rentabilidad_5a_anual_pct": 11.5,
+  "volatilidad_anual_pct": 18.5,
+  "peor_caida_5a_pct": -23.7,
+  "peor_caida_5a_desde_hasta": "28-03-2022 → 10-10-2022"
+ },
+ "rango_52_semanas": [
+  38.42,
+  49.21
+ ],
+ "desde_maximo_52s_pct": -9.3,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-06-30",
+   "valor": 1246500000.0
+  },
+  {
+   "fecha": "2025-09-30",
+   "valor": 1240200000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1886600000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2322300000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1289500000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-06-30",
+   "valor": 102200000.0
+  },
+  {
+   "fecha": "2025-09-30",
+   "valor": 94700000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 255200000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 510700000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 45500000.0
+  }
+ ]
+}

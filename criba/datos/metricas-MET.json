@@ -1,0 +1,139 @@
+{
+ "ticker": "MET",
+ "nombre": "MetLife, Inc.",
+ "precio": 99.05,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 64910810216.0,
+ "per": 13.1,
+ "bpa": 7.59,
+ "p_vc": 2.29,
+ "vc_por_accion": 43.33,
+ "roe_pct": 11.4,
+ "roe_historico_pct": [
+  17.1,
+  4.6,
+  15.4,
+  11.2
+ ],
+ "margen_neto_pct": [
+  7.6,
+  2.0,
+  6.0,
+  4.2
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 3.9,
+ "crec_beneficio_anual_pct": -14.6,
+ "cambio_acciones_pct": -15.9,
+ "crec_bpa_anual_pct": -9.6,
+ "deuda_neta": -98134000000.0,
+ "rentab_dividendo_pct": 2.4,
+ "pay_out_pct": 53.7,
+ "recompras_pct": 6.0,
+ "numero_graham": 86.03,
+ "margen_graham_pct": -15.1,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 3.9,
+   "optimista": 7.9
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 10.4
+ },
+ "valor_por_accion": {
+  "prudente": 39.56,
+  "base": 51.94,
+  "optimista": 64.32
+ },
+ "margen_seguridad_pct": -90.7,
+ "precio_con_margen_30": 36.36,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 20.6,
+  "rentabilidad_3a_pct": 54.5,
+  "rentabilidad_3a_anual_pct": 15.6,
+  "rentabilidad_5a_pct": 63.4,
+  "rentabilidad_5a_anual_pct": 10.3,
+  "volatilidad_anual_pct": 23.2,
+  "peor_caida_5a_pct": -34.7,
+  "peor_caida_5a_desde_hasta": "21-11-2022 → 08-05-2023"
+ },
+ "rango_52_semanas": [
+  67.33,
+  106.72
+ ],
+ "desde_maximo_52s_pct": -7.2,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 16881000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 23291000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 18616000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 18877000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 19892000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 818000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 778000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1140000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 705000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2351000000.0
+  }
+ ]
+}

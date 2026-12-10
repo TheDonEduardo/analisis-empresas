@@ -1,0 +1,139 @@
+{
+ "ticker": "PFG",
+ "nombre": "Principal Financial Group, Inc.",
+ "precio": 107.47,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 23361926613.0,
+ "per": 11.8,
+ "bpa": 9.094,
+ "p_vc": 1.97,
+ "vc_por_accion": 54.67,
+ "roe_pct": 10.3,
+ "roe_historico_pct": [
+  47.7,
+  5.7,
+  14.2,
+  10.0
+ ],
+ "margen_neto_pct": [
+  27.1,
+  4.6,
+  9.7,
+  7.6
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": -3.8,
+ "crec_beneficio_anual_pct": -37.1,
+ "cambio_acciones_pct": -10.7,
+ "crec_bpa_anual_pct": -34.7,
+ "deuda_neta": -28293500000.0,
+ "rentab_dividendo_pct": 3.1,
+ "pay_out_pct": 57.7,
+ "recompras_pct": 3.9,
+ "numero_graham": 105.76,
+ "margen_graham_pct": -1.6,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.0,
+   "optimista": 4.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 10.0
+ },
+ "valor_por_accion": {
+  "prudente": 46.47,
+  "base": 62.09,
+  "optimista": 77.71
+ },
+ "margen_seguridad_pct": -73.1,
+ "precio_con_margen_30": 43.46,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 19.5,
+  "rentabilidad_3a_pct": 43.0,
+  "rentabilidad_3a_anual_pct": 12.7,
+  "rentabilidad_5a_pct": 49.3,
+  "rentabilidad_5a_anual_pct": 8.3,
+  "volatilidad_anual_pct": 22.9,
+  "peor_caida_5a_pct": -29.0,
+  "peor_caida_5a_desde_hasta": "07-11-2022 → 08-05-2023"
+ },
+ "rango_52_semanas": [
+  84.95,
+  121.18
+ ],
+ "desde_maximo_52s_pct": -11.3,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 3681600000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 4576700000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 3529100000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 3905800000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 4616400000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 213800000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 517000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 424600000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 403400000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 631900000.0
+  }
+ ]
+}

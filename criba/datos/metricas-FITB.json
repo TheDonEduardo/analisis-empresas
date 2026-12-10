@@ -1,0 +1,141 @@
+{
+ "ticker": "FITB",
+ "nombre": "Fifth Third Bancorp",
+ "precio": 48.86,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 32306123873.0,
+ "per": 13.4,
+ "bpa": 3.657,
+ "p_vc": 1.49,
+ "vc_por_accion": 32.86,
+ "roe_pct": 11.5,
+ "roe_historico_pct": [
+  13.4,
+  11.5,
+  11.0,
+  10.9
+ ],
+ "margen_neto_pct": [
+  28.7,
+  26.2,
+  26.0,
+  26.9
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 2.9,
+ "crec_beneficio_anual_pct": 0.7,
+ "cambio_acciones_pct": -3.2,
+ "crec_bpa_anual_pct": 1.8,
+ "peg": 7.46,
+ "deuda_neta": 13959000000.0,
+ "rentab_dividendo_pct": 3.3,
+ "pay_out_pct": 48.9,
+ "recompras_pct": 2.7,
+ "numero_graham": 51.99,
+ "margen_graham_pct": 6.0,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 2.9,
+   "optimista": 6.9
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 11.1
+ },
+ "valor_por_accion": {
+  "prudente": 33.55,
+  "base": 42.94,
+  "optimista": 52.33
+ },
+ "margen_seguridad_pct": -13.8,
+ "precio_con_margen_30": 30.06,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 1.5,
+  "rentabilidad_3a_pct": 56.4,
+  "rentabilidad_3a_anual_pct": 16.1,
+  "rentabilidad_5a_pct": 11.7,
+  "rentabilidad_5a_anual_pct": 2.2,
+  "volatilidad_anual_pct": 27.6,
+  "peor_caida_5a_pct": -54.6,
+  "peor_caida_5a_desde_hasta": "10-01-2022 → 23-10-2023"
+ },
+ "rango_52_semanas": [
+  42.94,
+  59.5
+ ],
+ "desde_maximo_52s_pct": -17.9,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2279000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 2209000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2795000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 3209000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 3239000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 608000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 699000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 128000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 763000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 828000000.0
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "ticker": "CB",
+ "nombre": "Chubb Limited",
+ "precio": 372.12,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 145536588591.0,
+ "per": 13.0,
+ "bpa": 28.709,
+ "p_vc": 1.97,
+ "vc_por_accion": 188.59,
+ "roe_pct": 15.0,
+ "roe_historico_pct": [
+  10.4,
+  15.2,
+  14.5,
+  14.0
+ ],
+ "margen_neto_pct": [
+  12.2,
+  18.0,
+  16.5,
+  17.2
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 11.8,
+ "crec_beneficio_anual_pct": 25.3,
+ "cambio_acciones_pct": -5.7,
+ "crec_bpa_anual_pct": 27.7,
+ "peg": 0.52,
+ "deuda_neta": -25358000000.0,
+ "rentab_dividendo_pct": 0.8,
+ "pay_out_pct": 14.6,
+ "recompras_pct": 2.5,
+ "numero_graham": 349.02,
+ "margen_graham_pct": -6.6,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 7.8,
+   "base": 11.8,
+   "optimista": 15.8
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 14.5
+ },
+ "valor_por_accion": {
+  "prudente": 284.07,
+  "base": 337.95,
+  "optimista": 391.84
+ },
+ "margen_seguridad_pct": -10.1,
+ "precio_con_margen_30": 236.56,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 20.6,
+  "rentabilidad_3a_pct": 66.9,
+  "rentabilidad_3a_anual_pct": 18.6,
+  "rentabilidad_5a_pct": 94.3,
+  "rentabilidad_5a_anual_pct": 14.2,
+  "volatilidad_anual_pct": 18.0,
+  "peor_caida_5a_pct": -18.5,
+  "peor_caida_5a_desde_hasta": "02-01-2023 → 20-03-2023"
+ },
+ "rango_52_semanas": [
+  296.06,
+  384.26
+ ],
+ "desde_maximo_52s_pct": -3.2,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 16342000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 15340000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 14801000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 15954000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 16331000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2801000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 3210000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2320000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 2854000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2844000000.0
+  }
+ ]
+}

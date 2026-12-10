@@ -1,0 +1,157 @@
+{
+ "ticker": "GPN",
+ "nombre": "Global Payments Inc.",
+ "precio": 92.43,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización"
+ },
+ "avisos": [],
+ "capitalizacion": 21877496279.0,
+ "per": null,
+ "bpa": -5.444,
+ "p_vc": 0.96,
+ "vc_por_accion": 96.7,
+ "roe_pct": 6.2,
+ "roe_historico_pct": [
+  0.5,
+  4.3,
+  7.0,
+  6.1
+ ],
+ "roic_pct": 3.4,
+ "margen_bruto_pct": [
+  57.9,
+  72.0,
+  73.7,
+  72.6
+ ],
+ "margen_operativo_pct": [
+  18.6,
+  19.7,
+  22.0,
+  19.1
+ ],
+ "margen_neto_pct": [
+  1.2,
+  13.4,
+  20.3,
+  18.2
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": -5.0,
+ "crec_beneficio_anual_pct": 132.4,
+ "cambio_acciones_pct": -10.0,
+ "crec_bpa_anual_pct": 140.8,
+ "deuda_neta": 13528974000.0,
+ "deuda_sobre_patrimonio": 0.96,
+ "deuda_neta_ebitda": 3.42,
+ "liquidez_corriente": 1.69,
+ "ncav_por_accion": -71.64,
+ "rentab_fcf_pct": -0.8,
+ "ev_ebit": 18.5,
+ "ev_ebitda": 8.9,
+ "capex_sobre_ventas_pct": 8.0,
+ "fcf_sobre_beneficio_pct": [
+  1460.5,
+  191.8,
+  151.7,
+  145.6
+ ],
+ "rentab_dividendo_pct": 1.1,
+ "pay_out_pct": 17.0,
+ "recompras_pct": 5.6,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.0,
+   "optimista": 4.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 12.7,
+  "rentabilidad_3a_pct": -23.1,
+  "rentabilidad_3a_anual_pct": -8.4,
+  "rentabilidad_5a_pct": -26.5,
+  "rentabilidad_5a_anual_pct": -6.0,
+  "volatilidad_anual_pct": 44.6,
+  "peor_caida_5a_pct": -57.5,
+  "peor_caida_5a_desde_hasta": "10-01-2022 → 30-03-2026"
+ },
+ "rango_52_semanas": [
+  61.16,
+  102.91
+ ],
+ "desde_maximo_52s_pct": -10.2,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2019509000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1932807000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2969682000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 3320791000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 3306284000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 635209000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 217524000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": -1799878000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 12971000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 280888000.0
+  }
+ ]
+}

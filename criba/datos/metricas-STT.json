@@ -1,0 +1,141 @@
+{
+ "ticker": "STT",
+ "nombre": "State Street Corporation",
+ "precio": 158.62,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 44267337608.0,
+ "per": 12.8,
+ "bpa": 12.359,
+ "p_vc": 1.59,
+ "vc_por_accion": 99.76,
+ "roe_pct": 10.2,
+ "roe_historico_pct": [
+  10.6,
+  7.7,
+  9.8,
+  9.8
+ ],
+ "margen_neto_pct": [
+  21.9,
+  15.2,
+  19.2,
+  19.5
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 4.8,
+ "crec_beneficio_anual_pct": 0.7,
+ "cambio_acciones_pct": -20.0,
+ "crec_bpa_anual_pct": 8.5,
+ "peg": 1.51,
+ "deuda_neta": 28964000000.0,
+ "rentab_dividendo_pct": 2.2,
+ "pay_out_pct": 41.2,
+ "recompras_pct": 3.0,
+ "numero_graham": 166.55,
+ "margen_graham_pct": 4.8,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.8,
+   "base": 4.8,
+   "optimista": 8.8
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 9.1
+ },
+ "valor_por_accion": {
+  "prudente": 72.28,
+  "base": 100.78,
+  "optimista": 129.28
+ },
+ "margen_seguridad_pct": -57.4,
+ "precio_con_margen_30": 70.55,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 24.2,
+  "rentabilidad_3a_pct": 114.4,
+  "rentabilidad_3a_anual_pct": 29.0,
+  "rentabilidad_5a_pct": 69.6,
+  "rentabilidad_5a_anual_pct": 11.1,
+  "volatilidad_anual_pct": 24.3,
+  "peor_caida_5a_pct": -41.4,
+  "peor_caida_5a_desde_hasta": "10-01-2022 → 26-09-2022"
+ },
+ "rango_52_semanas": [
+  116.15,
+  195.93
+ ],
+ "desde_maximo_52s_pct": -19.0,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 3545000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 3667000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 3796000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 4048000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 4004000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 802000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 688000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 705000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1026000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1030000000.0
+  }
+ ]
+}

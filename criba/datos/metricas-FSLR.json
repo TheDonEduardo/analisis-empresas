@@ -1,0 +1,160 @@
+{
+ "ticker": "FSLR",
+ "nombre": "First Solar, Inc.",
+ "precio": 146.32,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 15701569058.0,
+ "per": 8.4,
+ "bpa": 17.344,
+ "p_vc": 1.65,
+ "vc_por_accion": 88.88,
+ "roe_pct": 17.4,
+ "roe_historico_pct": [
+  -0.8,
+  12.4,
+  16.2,
+  16.0
+ ],
+ "roic_pct": 15.7,
+ "margen_bruto_pct": [
+  2.7,
+  39.2,
+  44.2,
+  40.6
+ ],
+ "margen_operativo_pct": [
+  -10.7,
+  26.7,
+  33.1,
+  30.6
+ ],
+ "margen_neto_pct": [
+  -1.7,
+  25.0,
+  30.7,
+  29.3
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 25.8,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 0.7,
+ "id_sobre_ventas_pct": 4.5,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": -2200028000.0,
+ "deuda_sobre_patrimonio": 0.07,
+ "deuda_neta_ebitda": -0.85,
+ "liquidez_corriente": 2.67,
+ "ncav_por_accion": 20.93,
+ "rentab_fcf_pct": 1.5,
+ "ev_ebit": 8.3,
+ "ev_ebitda": 5.2,
+ "capex_sobre_ventas_pct": 16.7,
+ "fcf_sobre_beneficio_pct": [
+  68.5,
+  -94.4,
+  -23.8,
+  77.7
+ ],
+ "numero_graham": 186.24,
+ "margen_graham_pct": 21.4,
+ "anos_con_beneficio": "3 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -42.6,
+  "rentabilidad_3a_pct": 0.6,
+  "rentabilidad_3a_anual_pct": 0.2,
+  "rentabilidad_5a_pct": 50.5,
+  "rentabilidad_5a_anual_pct": 8.5,
+  "volatilidad_anual_pct": 57.4,
+  "peor_caida_5a_pct": -55.2,
+  "peor_caida_5a_desde_hasta": "25-05-2026 → 16-11-2026"
+ },
+ "rango_52_semanas": [
+  136.71,
+  320.95
+ ],
+ "desde_maximo_52s_pct": -54.4,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1594856000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1682782000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1044240000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1056193000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1230936000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 455943000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 520883000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 346619000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 422569000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 571063000.0
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "ticker": "TTWO",
+ "nombre": "Take-Two Interactive Software, Inc.",
+ "precio": 240.51,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2026-03-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 44590554000.0,
+ "per": null,
+ "bpa": -1.297,
+ "p_vc": 12.7,
+ "vc_por_accion": 18.94,
+ "roe_pct": -10.6,
+ "roe_historico_pct": [
+  -12.4,
+  -66.1,
+  -209.5,
+  -8.5
+ ],
+ "roic_pct": -0.4,
+ "margen_bruto_pct": [
+  42.7,
+  41.9,
+  54.4,
+  57.2
+ ],
+ "margen_operativo_pct": [
+  -21.5,
+  -21.4,
+  -13.1,
+  -1.6
+ ],
+ "margen_neto_pct": [
+  -21.0,
+  -70.0,
+  -79.5,
+  -4.5
+ ],
+ "anos": [
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "crec_ventas_anual_pct": 7.6,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 9.8,
+ "id_sobre_ventas_pct": 16.1,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": 969000000.0,
+ "deuda_sobre_patrimonio": 0.84,
+ "deuda_neta_ebitda": 0.82,
+ "liquidez_corriente": 1.24,
+ "ncav_por_accion": -14.42,
+ "rentab_fcf_pct": 0.2,
+ "ev_ebitda": 38.8,
+ "capex_sobre_ventas_pct": 2.4,
+ "fcf_sobre_beneficio_pct": [
+  18.1,
+  4.2,
+  4.8,
+  -154.8
+ ],
+ "anos_con_beneficio": "0 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 3.6,
+   "base": 7.6,
+   "optimista": 11.6
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -0.4,
+  "rentabilidad_3a_pct": 54.8,
+  "rentabilidad_3a_anual_pct": 15.7,
+  "rentabilidad_5a_pct": 45.2,
+  "rentabilidad_5a_anual_pct": 7.7,
+  "volatilidad_anual_pct": 38.5,
+  "peor_caida_5a_pct": -44.5,
+  "peor_caida_5a_desde_hasta": "20-12-2021 → 14-11-2022"
+ },
+ "rango_52_semanas": [
+  183.86,
+  265.94
+ ],
+ "desde_maximo_52s_pct": -9.6,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1773800000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1699000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1679800000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1533900000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1497000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": -133900000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": -92900000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": -59500000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": -34100000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": -54000000.0
+  }
+ ]
+}

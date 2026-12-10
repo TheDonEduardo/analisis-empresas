@@ -1,0 +1,166 @@
+{
+ "ticker": "VTRS",
+ "nombre": "Viatris Inc.",
+ "precio": 20.19,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [],
+ "capitalizacion": 23243032485.0,
+ "per": null,
+ "bpa": -0.528,
+ "p_vc": 1.58,
+ "vc_por_accion": 12.78,
+ "roe_pct": -21.1,
+ "roe_historico_pct": [
+  9.9,
+  0.3,
+  -3.4,
+  -23.9
+ ],
+ "roic_pct": -10.5,
+ "margen_bruto_pct": [
+  23.5,
+  25.1,
+  22.6,
+  21.1
+ ],
+ "margen_operativo_pct": [
+  6.0,
+  6.1,
+  2.9,
+  1.1
+ ],
+ "margen_neto_pct": [
+  7.5,
+  0.2,
+  -2.5,
+  -14.8
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": -5.0,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": -5.2,
+ "id_sobre_ventas_pct": 4.1,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": 13185000000.0,
+ "deuda_sobre_patrimonio": 1.0,
+ "deuda_neta_ebitda": 4.52,
+ "liquidez_corriente": 1.38,
+ "ncav_por_accion": -11.03,
+ "rentab_fcf_pct": 8.5,
+ "ev_ebitda": 12.5,
+ "capex_sobre_ventas_pct": 2.0,
+ "fcf_sobre_beneficio_pct": [
+  120.7,
+  4250.6,
+  -306.5,
+  -52.7
+ ],
+ "rentab_dividendo_pct": 2.4,
+ "pay_out_pct": -16.0,
+ "recompras_pct": 2.2,
+ "anos_con_beneficio": "2 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.0,
+   "optimista": 4.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 5.9,
+ "valor_por_accion": {
+  "prudente": 11.26,
+  "base": 11.26,
+  "optimista": 17.0
+ },
+ "margen_seguridad_pct": -79.3,
+ "precio_con_margen_30": 7.88,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 73.3,
+  "rentabilidad_3a_pct": 105.4,
+  "rentabilidad_3a_anual_pct": 27.1,
+  "rentabilidad_5a_pct": 59.0,
+  "rentabilidad_5a_anual_pct": 9.7,
+  "volatilidad_anual_pct": 31.2,
+  "peor_caida_5a_pct": -50.5,
+  "peor_caida_5a_desde_hasta": "10-01-2022 → 07-04-2025"
+ },
+ "rango_52_semanas": [
+  11.31,
+  21.2
+ ],
+ "desde_maximo_52s_pct": -4.8,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 6208300000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 5979600000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 5924000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 6079200000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 5860100000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": -128200000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": -340100000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 176400000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": -118800000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": -325300000.0
+  }
+ ]
+}

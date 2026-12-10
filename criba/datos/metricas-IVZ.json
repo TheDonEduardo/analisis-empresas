@@ -1,0 +1,165 @@
+{
+ "ticker": "IVZ",
+ "nombre": "Invesco Ltd.",
+ "precio": 29.0,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [],
+ "capitalizacion": 12876000000.0,
+ "per": null,
+ "bpa": -0.712,
+ "p_vc": 1.05,
+ "vc_por_accion": 27.55,
+ "roe_pct": -5.4,
+ "roe_historico_pct": [
+  4.5,
+  -2.3,
+  3.7,
+  -5.9
+ ],
+ "roic_pct": -1.2,
+ "margen_bruto_pct": [
+  41.8,
+  36.3,
+  34.5,
+  36.4
+ ],
+ "margen_operativo_pct": [
+  23.0,
+  -7.1,
+  14.2,
+  -11.3
+ ],
+ "margen_neto_pct": [
+  11.7,
+  -6.0,
+  9.2,
+  -11.8
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 1.9,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": -2.4,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": 7804700000.0,
+ "deuda_sobre_patrimonio": 0.8,
+ "deuda_neta_ebitda": 4.35,
+ "liquidez_corriente": 12.0,
+ "ncav_por_accion": -7.48,
+ "rentab_fcf_pct": 13.8,
+ "ev_ebitda": 11.5,
+ "capex_sobre_ventas_pct": 1.4,
+ "fcf_sobre_beneficio_pct": [
+  74.6,
+  -340.6,
+  208.3,
+  -198.4
+ ],
+ "rentab_dividendo_pct": 2.9,
+ "pay_out_pct": -80.1,
+ "recompras_pct": 14.5,
+ "anos_con_beneficio": "2 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 1.9,
+   "optimista": 5.9
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 1.0,
+ "valor_por_accion": {
+  "prudente": 26.54,
+  "base": 31.6,
+  "optimista": 43.95
+ },
+ "margen_seguridad_pct": 8.2,
+ "precio_con_margen_30": 22.12,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 10.4,
+  "rentabilidad_3a_pct": 90.7,
+  "rentabilidad_3a_anual_pct": 24.0,
+  "rentabilidad_5a_pct": 25.3,
+  "rentabilidad_5a_anual_pct": 4.6,
+  "volatilidad_anual_pct": 29.2,
+  "peor_caida_5a_pct": -49.0,
+  "peor_caida_5a_desde_hasta": "10-01-2022 → 16-10-2023"
+ },
+ "rango_52_semanas": [
+  21.82,
+  33.66
+ ],
+ "desde_maximo_52s_pct": -13.8,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1591900000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1641000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1695300000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1775400000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1827400000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 301300000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": -1186200000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 230400000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 345300000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 294500000.0
+  }
+ ]
+}

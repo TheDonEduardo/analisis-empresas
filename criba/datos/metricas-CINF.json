@@ -1,0 +1,139 @@
+{
+ "ticker": "CINF",
+ "nombre": "Cincinnati Financial Corporation",
+ "precio": 185.53,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 28834796717.0,
+ "per": 10.8,
+ "bpa": 17.141,
+ "p_vc": 1.81,
+ "vc_por_accion": 102.38,
+ "roe_pct": 16.0,
+ "roe_historico_pct": [
+  -4.6,
+  15.2,
+  16.4,
+  15.0
+ ],
+ "margen_neto_pct": [
+  -7.4,
+  18.4,
+  20.2,
+  18.9
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 24.4,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": -1.1,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": -18816000000.0,
+ "rentab_dividendo_pct": 2.0,
+ "pay_out_pct": 21.9,
+ "recompras_pct": 0.7,
+ "numero_graham": 198.7,
+ "margen_graham_pct": 6.6,
+ "anos_con_beneficio": "3 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 15.6
+ },
+ "valor_por_accion": {
+  "prudente": 169.27,
+  "base": 198.52,
+  "optimista": 227.77
+ },
+ "margen_seguridad_pct": 6.5,
+ "precio_con_margen_30": 138.96,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 11.9,
+  "rentabilidad_3a_pct": 80.5,
+  "rentabilidad_3a_anual_pct": 21.8,
+  "rentabilidad_5a_pct": 59.4,
+  "rentabilidad_5a_anual_pct": 9.8,
+  "volatilidad_anual_pct": 22.2,
+  "peor_caida_5a_pct": -35.2,
+  "peor_caida_5a_desde_hasta": "11-04-2022 → 26-09-2022"
+ },
+ "rango_52_semanas": [
+  153.4,
+  195.72
+ ],
+ "desde_maximo_52s_pct": -5.2,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-06-30",
+   "valor": 3248000000.0
+  },
+  {
+   "fecha": "2025-09-30",
+   "valor": 3726000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 3091000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2863000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 3047000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-06-30",
+   "valor": 685000000.0
+  },
+  {
+   "fecha": "2025-09-30",
+   "valor": 1122000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 676000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 274000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 459000000.0
+  }
+ ]
+}

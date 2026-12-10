@@ -1,0 +1,140 @@
+{
+ "ticker": "ACGL",
+ "nombre": "Arch Capital Group Ltd.",
+ "precio": 103.64,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual).",
+  "El beneficio por acción ha crecido un 46 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %."
+ ],
+ "capitalizacion": 37206760000.0,
+ "per": 8.6,
+ "bpa": 12.081,
+ "p_vc": 1.54,
+ "vc_por_accion": 67.43,
+ "roe_pct": 19.4,
+ "roe_historico_pct": [
+  11.1,
+  24.0,
+  20.5,
+  18.0
+ ],
+ "margen_neto_pct": [
+  14.9,
+  33.1,
+  25.2,
+  22.6
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 26.1,
+ "crec_beneficio_anual_pct": 44.8,
+ "cambio_acciones_pct": -3.1,
+ "crec_bpa_anual_pct": 46.3,
+ "peg": 0.34,
+ "deuda_neta": -8814000000.0,
+ "pay_out_pct": 1.1,
+ "recompras_pct": 5.1,
+ "numero_graham": 135.38,
+ "margen_graham_pct": 23.4,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 20.8
+ },
+ "valor_por_accion": {
+  "prudente": 162.2,
+  "base": 181.46,
+  "optimista": 200.73
+ },
+ "margen_seguridad_pct": 42.9,
+ "precio_con_margen_30": 127.02,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 10.3,
+  "rentabilidad_3a_pct": 30.7,
+  "rentabilidad_3a_anual_pct": 9.3,
+  "rentabilidad_5a_pct": 138.6,
+  "rentabilidad_5a_anual_pct": 19.0,
+  "volatilidad_anual_pct": 19.8,
+  "peor_caida_5a_pct": -24.9,
+  "peor_caida_5a_desde_hasta": "30-09-2024 → 27-10-2025"
+ },
+ "rango_52_semanas": [
+  87.05,
+  113.63
+ ],
+ "desde_maximo_52s_pct": -8.8,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 4977000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 4760000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 4376000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 4485000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 4450000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1340000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1228000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1037000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1047000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1025000000.0
+  }
+ ]
+}

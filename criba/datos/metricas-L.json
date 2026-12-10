@@ -1,0 +1,141 @@
+{
+ "ticker": "L",
+ "nombre": "Loews Corporation",
+ "precio": 109.08,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 22470916211.0,
+ "per": 15.1,
+ "bpa": 7.228,
+ "p_vc": 1.2,
+ "vc_por_accion": 90.71,
+ "roe_pct": 9.3,
+ "roe_historico_pct": [
+  5.7,
+  9.1,
+  8.3,
+  8.9
+ ],
+ "margen_neto_pct": [
+  5.9,
+  9.1,
+  8.2,
+  9.2
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 9.0,
+ "crec_beneficio_anual_pct": 26.6,
+ "cambio_acciones_pct": -12.7,
+ "crec_bpa_anual_pct": 32.4,
+ "peg": 0.6,
+ "deuda_neta": 1561000000.0,
+ "rentab_dividendo_pct": 0.2,
+ "pay_out_pct": 3.1,
+ "recompras_pct": 3.6,
+ "numero_graham": 121.46,
+ "margen_graham_pct": 10.2,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 5.0,
+   "base": 9.0,
+   "optimista": 13.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 8.8
+ },
+ "valor_por_accion": {
+  "prudente": 61.93,
+  "base": 87.85,
+  "optimista": 113.76
+ },
+ "margen_seguridad_pct": -24.2,
+ "precio_con_margen_30": 61.49,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 4.6,
+  "rentabilidad_3a_pct": 58.5,
+  "rentabilidad_3a_anual_pct": 16.6,
+  "rentabilidad_5a_pct": 91.0,
+  "rentabilidad_5a_anual_pct": 13.8,
+  "volatilidad_anual_pct": 17.0,
+  "peor_caida_5a_pct": -24.4,
+  "peor_caida_5a_desde_hasta": "23-05-2022 → 26-09-2022"
+ },
+ "rango_52_semanas": [
+  101.08,
+  121.01
+ ],
+ "desde_maximo_52s_pct": -9.9,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 4603000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 4661000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 4500000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 4635000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 4724000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 504000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 402000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 337000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 444000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 306000000.0
+  }
+ ]
+}

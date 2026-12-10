@@ -1,0 +1,139 @@
+{
+ "ticker": "KEY",
+ "nombre": "KeyCorp",
+ "precio": 18.98,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 20923565172.0,
+ "per": 10.6,
+ "bpa": 1.788,
+ "p_vc": 1.03,
+ "vc_por_accion": 18.49,
+ "roe_pct": 8.7,
+ "roe_historico_pct": [
+  13.4,
+  5.6,
+  -1.7,
+  8.3
+ ],
+ "margen_neto_pct": [
+  25.6,
+  13.3,
+  -6.9,
+  23.1
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 1.2,
+ "crec_beneficio_anual_pct": -2.1,
+ "cambio_acciones_pct": 18.1,
+ "crec_bpa_anual_pct": -7.4,
+ "deuda_neta": 10988000000.0,
+ "rentab_dividendo_pct": 4.3,
+ "pay_out_pct": 62.5,
+ "recompras_pct": 1.0,
+ "numero_graham": 27.27,
+ "margen_graham_pct": 30.4,
+ "anos_con_beneficio": "3 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 1.2,
+   "optimista": 5.2
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 4.1
+ },
+ "valor_por_accion": {
+  "prudente": 0.2,
+  "base": 5.48,
+  "optimista": 10.77
+ },
+ "margen_seguridad_pct": -246.4,
+ "precio_con_margen_30": 3.84,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -8.1,
+  "rentabilidad_3a_pct": 43.1,
+  "rentabilidad_3a_anual_pct": 12.7,
+  "rentabilidad_5a_pct": -17.5,
+  "rentabilidad_5a_anual_pct": -3.8,
+  "volatilidad_anual_pct": 25.1,
+  "peor_caida_5a_pct": -66.7,
+  "peor_caida_5a_desde_hasta": "10-01-2022 → 08-05-2023"
+ },
+ "rango_52_semanas": [
+  18.67,
+  24.07
+ ],
+ "desde_maximo_52s_pct": -21.1,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1842000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1936000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1909000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1910000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1998000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 453000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 475000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 486000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 473000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 537000000.0
+  }
+ ]
+}

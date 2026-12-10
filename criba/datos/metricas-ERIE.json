@@ -1,0 +1,139 @@
+{
+ "ticker": "ERIE",
+ "nombre": "Erie Indemnity Company",
+ "precio": 274.45,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 14350954273.0,
+ "per": 24.9,
+ "bpa": 11.018,
+ "p_vc": 6.28,
+ "vc_por_accion": 43.67,
+ "roe_pct": 26.2,
+ "roe_historico_pct": [
+  20.6,
+  26.8,
+  30.2,
+  24.5
+ ],
+ "margen_neto_pct": [
+  10.5,
+  13.5,
+  15.5,
+  13.5
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 13.3,
+ "crec_beneficio_anual_pct": 23.3,
+ "cambio_acciones_pct": 0.0,
+ "crec_bpa_anual_pct": 23.3,
+ "peg": 1.07,
+ "deuda_neta": -353023000.0,
+ "rentab_dividendo_pct": 2.1,
+ "pay_out_pct": 45.5,
+ "numero_graham": 104.05,
+ "margen_graham_pct": -163.8,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 9.3,
+   "base": 13.3,
+   "optimista": 17.3
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 27.2
+ },
+ "valor_por_accion": {
+  "prudente": 144.58,
+  "base": 157.06,
+  "optimista": 169.53
+ },
+ "margen_seguridad_pct": -74.7,
+ "precio_con_margen_30": 109.94,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -4.5,
+  "rentabilidad_3a_pct": -10.2,
+  "rentabilidad_3a_anual_pct": -3.5,
+  "rentabilidad_5a_pct": 41.5,
+  "rentabilidad_5a_anual_pct": 7.2,
+  "volatilidad_anual_pct": 29.6,
+  "peor_caida_5a_pct": -60.8,
+  "peor_caida_5a_desde_hasta": "30-09-2024 → 11-05-2026"
+ },
+ "rango_52_semanas": [
+  204.63,
+  294.07
+ ],
+ "desde_maximo_52s_pct": -6.7,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1304077000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 333526000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1233805000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1314162000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1287442000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 182853000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 63380000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 150474000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 180294000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 181989000.0
+  }
+ ]
+}

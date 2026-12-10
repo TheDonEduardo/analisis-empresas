@@ -1,0 +1,139 @@
+{
+ "ticker": "PRU",
+ "nombre": "Prudential Financial, Inc.",
+ "precio": 117.65,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 40935575246.0,
+ "per": 10.7,
+ "bpa": 10.999,
+ "p_vc": 1.26,
+ "vc_por_accion": 93.23,
+ "roe_pct": 11.7,
+ "roe_historico_pct": [
+  -5.5,
+  8.8,
+  9.7,
+  10.9
+ ],
+ "margen_neto_pct": [
+  -2.9,
+  4.5,
+  3.8,
+  5.8
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 2.3,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": -4.9,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": -50067000000.0,
+ "rentab_dividendo_pct": 4.8,
+ "pay_out_pct": 54.5,
+ "recompras_pct": 2.4,
+ "numero_graham": 151.89,
+ "margen_graham_pct": 22.5,
+ "anos_con_beneficio": "3 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 2.3,
+   "optimista": 6.3
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 9.8
+ },
+ "valor_por_accion": {
+  "prudente": 77.27,
+  "base": 103.91,
+  "optimista": 130.54
+ },
+ "margen_seguridad_pct": -13.2,
+ "precio_con_margen_30": 72.74,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 0.6,
+  "rentabilidad_3a_pct": 16.6,
+  "rentabilidad_3a_anual_pct": 5.3,
+  "rentabilidad_5a_pct": 9.9,
+  "rentabilidad_5a_anual_pct": 1.9,
+  "volatilidad_anual_pct": 23.5,
+  "peor_caida_5a_pct": -35.8,
+  "peor_caida_5a_desde_hasta": "21-03-2022 → 20-03-2023"
+ },
+ "rango_52_semanas": [
+  91.89,
+  128.78
+ ],
+ "desde_maximo_52s_pct": -8.6,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 17950000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 15676000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 15546000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 15692000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 14500000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1416000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 895000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 588000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 973000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1371000000.0
+  }
+ ]
+}

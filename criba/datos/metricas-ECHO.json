@@ -1,0 +1,156 @@
+{
+ "ticker": "ECHO",
+ "nombre": "EchoStar Corporation",
+ "precio": 96.43,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham"
+ },
+ "avisos": [],
+ "capitalizacion": 27851482019.0,
+ "per": 2.8,
+ "bpa": 34.244,
+ "p_vc": 4.83,
+ "vc_por_accion": 19.96,
+ "roe_pct": -111.7,
+ "roe_historico_pct": [
+  11.5,
+  -8.6,
+  -0.6,
+  -251.4
+ ],
+ "roic_pct": -42.0,
+ "margen_bruto_pct": [
+  34.5,
+  29.8,
+  25.6,
+  25.8
+ ],
+ "margen_operativo_pct": [
+  12.0,
+  2.8,
+  -1.9,
+  -0.6
+ ],
+ "margen_neto_pct": [
+  13.3,
+  -10.0,
+  -0.8,
+  -96.6
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": -7.0,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 248.1,
+ "id_sobre_ventas_pct": 0.2,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": 27133175000.0,
+ "deuda_sobre_patrimonio": 5.22,
+ "deuda_neta_ebitda": 12.14,
+ "liquidez_corriente": 0.42,
+ "ncav_por_accion": -111.04,
+ "rentab_fcf_pct": -1.9,
+ "ev_ebitda": 24.6,
+ "capex_sobre_ventas_pct": 10.9,
+ "fcf_sobre_beneficio_pct": [
+  -307.6,
+  107.7,
+  1041.5,
+  12.0
+ ],
+ "recompras_pct": 0.2,
+ "numero_graham": 124.02,
+ "margen_graham_pct": 22.2,
+ "anos_con_beneficio": "1 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 0.0,
+   "optimista": 4.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -10.2,
+  "rentabilidad_3a_pct": 639.5,
+  "rentabilidad_3a_anual_pct": 94.8,
+  "rentabilidad_5a_pct": 266.7,
+  "rentabilidad_5a_anual_pct": 29.7,
+  "volatilidad_anual_pct": 44.7,
+  "peor_caida_5a_pct": -62.6,
+  "peor_caida_5a_desde_hasta": "14-02-2022 → 06-11-2023"
+ },
+ "rango_52_semanas": [
+  79.6,
+  147.25
+ ],
+ "desde_maximo_52s_pct": -34.5,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 3614258000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 3796014000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 3667489000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 3576164000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1127611000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": -12781196000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": -1207183000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": -146885000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 8462372000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2782249000.0
+  }
+ ]
+}

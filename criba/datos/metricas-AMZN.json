@@ -1,0 +1,155 @@
+{
+ "ticker": "AMZN",
+ "nombre": "Amazon.com, Inc.",
+ "precio": 257.55,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham"
+ },
+ "avisos": [],
+ "capitalizacion": 2763769050000.0,
+ "per": 20.5,
+ "bpa": 12.56,
+ "p_vc": 6.72,
+ "vc_por_accion": 38.31,
+ "roe_pct": 22.3,
+ "roe_historico_pct": [
+  -1.9,
+  15.1,
+  20.7,
+  18.9
+ ],
+ "roic_pct": 16.8,
+ "margen_bruto_pct": [
+  43.8,
+  47.0,
+  48.9,
+  50.3
+ ],
+ "margen_operativo_pct": [
+  2.4,
+  6.4,
+  10.8,
+  11.2
+ ],
+ "margen_neto_pct": [
+  -0.5,
+  5.3,
+  9.3,
+  10.8
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 11.7,
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 4.8,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": 29958000000.0,
+ "deuda_sobre_patrimonio": 0.37,
+ "deuda_neta_ebitda": 0.16,
+ "liquidez_corriente": 1.05,
+ "ncav_por_accion": -16.58,
+ "rentab_fcf_pct": -1.7,
+ "ev_ebit": 28.1,
+ "ev_ebitda": 14.8,
+ "capex_sobre_ventas_pct": 18.4,
+ "fcf_sobre_beneficio_pct": [
+  620.6,
+  105.9,
+  55.5,
+  9.9
+ ],
+ "numero_graham": 104.04,
+ "margen_graham_pct": -147.5,
+ "anos_con_beneficio": "3 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 7.7,
+   "base": 11.7,
+   "optimista": 15.7
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 13.9,
+  "rentabilidad_3a_pct": 74.7,
+  "rentabilidad_3a_anual_pct": 20.4,
+  "rentabilidad_5a_pct": 49.6,
+  "rentabilidad_5a_anual_pct": 8.4,
+  "volatilidad_anual_pct": 36.1,
+  "peor_caida_5a_pct": -51.2,
+  "peor_caida_5a_desde_hasta": "06-12-2021 → 26-12-2022"
+ },
+ "rango_52_semanas": [
+  196.0,
+  287.2
+ ],
+ "desde_maximo_52s_pct": -10.3,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-06-30",
+   "valor": 167702000000.0
+  },
+  {
+   "fecha": "2025-09-30",
+   "valor": 180169000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 213386000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 181519000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 201944000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-06-30",
+   "valor": 18164000000.0
+  },
+  {
+   "fecha": "2025-09-30",
+   "valor": 21187000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 21192000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 30255000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 20685000000.0
+  }
+ ]
+}

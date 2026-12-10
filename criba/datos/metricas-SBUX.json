@@ -1,0 +1,165 @@
+{
+ "ticker": "SBUX",
+ "nombre": "Starbucks Corporation",
+ "precio": 108.08,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2026-09-30",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [],
+ "capitalizacion": 123222008000.0,
+ "per": 48.8,
+ "bpa": 2.216,
+ "p_vc": null,
+ "vc_por_accion": -6.73,
+ "roe_pct": -32.1,
+ "roe_historico_pct": [
+  -51.6,
+  -50.5,
+  -22.9,
+  -32.9
+ ],
+ "roic_pct": 51.3,
+ "margen_bruto_pct": [
+  29.0,
+  28.3,
+  24.1,
+  23.9
+ ],
+ "margen_operativo_pct": [
+  16.2,
+  14.9,
+  10.2,
+  11.5
+ ],
+ "margen_neto_pct": [
+  12.1,
+  11.0,
+  5.3,
+  7.1
+ ],
+ "anos": [
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "crec_ventas_anual_pct": 1.5,
+ "crec_beneficio_anual_pct": -15.1,
+ "cambio_acciones_pct": -0.2,
+ "crec_bpa_anual_pct": -15.0,
+ "deuda_neta": 18549400000.0,
+ "deuda_sobre_patrimonio": -2.92,
+ "deuda_neta_ebitda": 3.03,
+ "liquidez_corriente": 0.76,
+ "ncav_por_accion": -24.89,
+ "rentab_fcf_pct": 3.0,
+ "ev_ebit": 32.4,
+ "ev_ebitda": 23.2,
+ "capex_sobre_ventas_pct": 3.6,
+ "fcf_sobre_beneficio_pct": [
+  89.1,
+  88.2,
+  131.5,
+  147.4
+ ],
+ "rentab_dividendo_pct": 2.3,
+ "pay_out_pct": 111.8,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 1.5,
+   "optimista": 5.5
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 21.0,
+ "valor_por_accion": {
+  "prudente": 23.04,
+  "base": 26.58,
+  "optimista": 37.36
+ },
+ "margen_seguridad_pct": -306.6,
+ "precio_con_margen_30": 18.61,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 26.6,
+  "rentabilidad_3a_pct": 11.9,
+  "rentabilidad_3a_anual_pct": 3.8,
+  "rentabilidad_5a_pct": -7.4,
+  "rentabilidad_5a_anual_pct": -1.5,
+  "volatilidad_anual_pct": 28.1,
+  "peor_caida_5a_pct": -38.6,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 13-06-2022"
+ },
+ "rango_52_semanas": [
+  83.02,
+  112.12
+ ],
+ "desde_maximo_52s_pct": -3.6,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 8955000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 9318400000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 8904800000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 8706900000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 8625800000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 133200000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 293300000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 510900000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1045300000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 677100000.0
+  }
+ ]
+}

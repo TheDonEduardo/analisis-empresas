@@ -1,0 +1,141 @@
+{
+ "ticker": "EG",
+ "nombre": "Everest Group, Ltd.",
+ "precio": 412.79,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": true,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "crec_ventas_anual_pct": "crecimiento anual compuesto de 3 años",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "valor_banco": "patrimonio × (ROE − crecimiento) ÷ (rentabilidad pedida − crecimiento)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+ ],
+ "capitalizacion": 16800553000.0,
+ "per": 9.0,
+ "bpa": 45.897,
+ "p_vc": 1.09,
+ "vc_por_accion": 379.85,
+ "roe_pct": 10.7,
+ "roe_historico_pct": [
+  7.0,
+  18.8,
+  9.8,
+  10.2
+ ],
+ "margen_neto_pct": [
+  4.9,
+  17.2,
+  8.0,
+  9.1
+ ],
+ "anos": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "crec_ventas_anual_pct": 12.8,
+ "crec_beneficio_anual_pct": 38.7,
+ "cambio_acciones_pct": 4.1,
+ "crec_bpa_anual_pct": 36.9,
+ "peg": 0.36,
+ "deuda_neta": -15924000000.0,
+ "rentab_dividendo_pct": 1.9,
+ "pay_out_pct": 21.3,
+ "recompras_pct": 4.7,
+ "numero_graham": 626.31,
+ "margen_graham_pct": 34.1,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 8.8,
+   "base": 12.8,
+   "optimista": 16.8
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "patrimonio y ROE",
+  "roe_medio_pct": 12.9
+ },
+ "valor_por_accion": {
+  "prudente": 484.89,
+  "base": 593.42,
+  "optimista": 701.95
+ },
+ "margen_seguridad_pct": 30.4,
+ "precio_con_margen_30": 415.39,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 26.2,
+  "rentabilidad_3a_pct": 7.3,
+  "rentabilidad_3a_anual_pct": 2.4,
+  "rentabilidad_5a_pct": 52.9,
+  "rentabilidad_5a_anual_pct": 8.9,
+  "volatilidad_anual_pct": 19.9,
+  "peor_caida_5a_pct": -25.2,
+  "peor_caida_5a_desde_hasta": "20-11-2023 → 01-12-2025"
+ },
+ "rango_52_semanas": [
+  306.09,
+  437.77
+ ],
+ "desde_maximo_52s_pct": -5.7,
+ "ventas_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 4254000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 4321000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 3950000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 3910000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 3619000000.0
+  }
+ ],
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 252000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 441000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 645000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 552000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 230000000.0
+  }
+ ]
+}
