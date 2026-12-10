@@ -1,0 +1,119 @@
+{
+ "ticker": "UBER",
+ "nombre": "Uber Technologies, Inc.",
+ "precio": 61.57,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 10.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Beneficio de 12 meses a 30-09-2026 limpio: el contable (3.465 M $) lo mueven las revalorizaciones de participaciones (Grab, Aurora, Didi: -476 M $ antes de impuestos solo en el 3T 2026) y en 2025 una liberación fiscal de 4.900 M $. Se usa el beneficio operativo de 12 meses (7.034 M $, Yahoo) por (1 - 25,6 % de impuesto) = 5.235 M $; prudente frente al beneficio no GAAP (1.800 M $ solo en el 3T). Flujo libre de 12 meses: 10.421 M $, récord (nota de prensa del 3T 2026, SEC 8-K, 04-11-2026). Crecimiento del 12 %: las reservas brutas crecen un 20 % y la empresa prevé un 18-22 % en el 4T, pero se rebaja por el riesgo de los robotaxis y porque el flujo ya multiplicó por 25 desde 2022."
+ ],
+ "capitalizacion": 127320910850.0,
+ "per": 24.3,
+ "bpa": 2.532,
+ "p_vc": 4.71,
+ "vc_por_accion": 13.08,
+ "roe_pct": 41.4,
+ "roe_historico_pct": [
+  -124.5,
+  16.8,
+  45.7,
+  37.2
+ ],
+ "roic_pct": 13.9,
+ "anos": [],
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 3.1,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": 4447000000.0,
+ "deuda_sobre_patrimonio": 0.45,
+ "liquidez_corriente": 1.14,
+ "ncav_por_accion": -9.54,
+ "rentab_fcf_pct": 8.2,
+ "ev_ebit": 18.7,
+ "fcf_sobre_beneficio_pct": [
+  -4.3,
+  178.2,
+  70.0,
+  97.1
+ ],
+ "recompras_pct": 5.1,
+ "numero_graham": 27.29,
+ "margen_graham_pct": -125.6,
+ "anos_con_beneficio": "3 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 8.0,
+   "base": 12.0,
+   "optimista": 16.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 10.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 1.8,
+ "valor_por_accion": {
+  "prudente": 86.99,
+  "base": 108.43,
+  "optimista": 134.65
+ },
+ "margen_seguridad_pct": 43.2,
+ "precio_con_margen_30": 75.9,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -27.7,
+  "rentabilidad_3a_pct": -0.2,
+  "rentabilidad_3a_anual_pct": -0.1,
+  "rentabilidad_5a_pct": 67.9,
+  "rentabilidad_5a_anual_pct": 10.9,
+  "volatilidad_anual_pct": 30.0,
+  "peor_caida_5a_pct": -51.4,
+  "peor_caida_5a_desde_hasta": "20-12-2021 → 27-06-2022"
+ },
+ "rango_52_semanas": [
+  60.77,
+  88.75
+ ],
+ "desde_maximo_52s_pct": -30.6,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 6626000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 296000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 263000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 2394000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 512000000.0
+  }
+ ]
+}
