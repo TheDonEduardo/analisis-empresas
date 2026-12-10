@@ -1,0 +1,396 @@
+{
+ "fecha": "10-12-2026",
+ "titulo": "SanDisk ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "SNDK",
+   "nombre": "SanDisk Corporation",
+   "bolsa": "Nasdaq",
+   "sector": "Tecnología: memoria flash NAND (cíclica)",
+   "que_hace": "Fabrica memoria flash NAND y discos SSD para centros de datos de IA, PC, móviles y consumo; produce en Japón con Kioxia. Se separó de Western Digital en febrero de 2025.",
+   "precio": 93.42,
+   "moneda": "USD",
+   "fecha_precio": "09-12-2026",
+   "veredicto": "EL CONSEJO SE DIVIDE",
+   "conviccion": "BAJA",
+   "frase": "Barata con los números del pico (PER 5,6), cara con los de mitad de ciclo (valor base 64 $): todo depende de cuánto dure el auge de la memoria.",
+   "marcador": {
+    "a_favor": 2,
+    "a_la_espera": 7,
+    "en_contra": 4,
+    "nota": 39
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 80,
+     "frase": "El PER de 5,6 engaña: con el beneficio medio de 4 años, su número de Graham ronda 21 $ y el precio es 93,42 $.",
+     "razones": [
+      "PER 5,6 × P/VC 6,93 ≈ 39; su tope es 22,5.",
+      "Beneficio solo 1 ejercicio de 4 (-2.143, -672, -1.641 y +11.433 M $): con el beneficio medio, el número de Graham sale ≈21 $ (71 $ con el del pico).",
+      "Balance fuerte (liquidez 2,29, caja neta ≈4.585 M $), pero el net-net es solo 5,14 $ por acción."
+     ],
+     "cambiaria": "Un precio de 21-30 $, o 3-4 ejercicios seguidos con beneficio.",
+     "precio_que_pagaria": 21
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Foso y dueño",
+     "voto": "EN CONTRA",
+     "confianza": 70,
+     "frase": "Un ROE del 91,6 % tras tres años en negativo no es un foso: es un buen momento del precio de la memoria.",
+     "razones": [
+      "ROE de -19 %, -7 % y -10 % antes del 91,6 % del ejercicio 2026; pide más del 15 % cada año.",
+      "Cuota de ≈11 % de los ingresos de NAND frente al 28 % de Samsung (TrendForce, 3T 2026): producto intercambiable, no fija precios.",
+      "Con flujo libre de mitad de ciclo vale 39-92 $; a 93,42 $ se paga la parte alta."
+     ],
+     "cambiaria": "ROE por encima del 15 % también con la NAND a la baja, contratos que fijen precios o un precio cerca de 55 $.",
+     "precio_que_pagaria": 55
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Calidad a precio justo y evitar tonterías",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Tres formas de morir: la NAND se hunde, Japón pide más capital y se recompra caro en el pico. Montón de «demasiado difícil».",
+     "razones": [
+      "Bernstein (07-12-2026) ve el techo de precios en 6-12 meses; TrendForce, contratos -20/-25 % hacia el 4T de 2027.",
+      "Con Kioxia invertirá más de 31.000 M $ en Japón hasta 2032 (SanDisk, 27-08-2026).",
+      "Colchón: caja neta de ≈4.585 M $ y el mercado ya descuenta un flujo libre a la baja (-11,6 % al año)."
+     ],
+     "cambiaria": "A FAVOR hacia 40-65 $ con contratos a largo plazo de precios estables; EN CONTRA si siguen las recompras agresivas con la NAND cayendo.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Contrario y flujo de caja",
+     "voto": "A FAVOR",
+     "confianza": 50,
+     "frase": "Flujo libre del 15,9 %, EV/EBIT de 5, caja neta y un 68 % por debajo del máximo: cumple lo que busco, con el riesgo del ciclo.",
+     "razones": [
+      "Flujo libre de 17.365 M $ en 12 meses sobre 109.100 M $ de capitalización (15,9 %) y EV/EBIT de 5,0.",
+      "Caja neta de 4.585 M $ y 5.000 M $ recomprados en el 1T fiscal 2027 (≈4 % de la empresa).",
+      "Hay miedo (-68 % desde el máximo), pero los directivos venden, sobre todo con planes programados."
+     ],
+     "cambiaria": "A LA ESPERA si el flujo libre trimestral cae de golpe antes que el precio; EN CONTRA si la caja se agota en recompras con la NAND cayendo.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Sobrevive al peor caso con 4.585 M $ de caja neta, pero a 93 $ no hay descuento sobre un valor de mitad de ciclo de 59-92 $.",
+     "razones": [
+      "Peor caso aguantable: el flujo libre de 2023-2025 sumó ≈-1.527 M $ frente a 4.762 M $ de caja.",
+      "Con flujo libre normalizado de 6.000-8.000 M $, vale 59-92 $: margen nulo o negativo a 93,42 $.",
+      "Negocio que invierte poco (177 M $ en el ejercicio 2026), pero el precio de la NAND lo fija el mercado."
+     ],
+     "cambiaria": "Un precio cerca de 40 $ (la mitad del valor de mitad de ciclo).",
+     "precio_que_pagaria": 40
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor con paciencia",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Castigada sí, pero la NAND seguirá siendo un negocio de ciclos: pagaría 55 $, con flujo libre de mitad de ciclo.",
+     "razones": [
+      "El precio ya descuenta ≈8.000 M $ de flujo libre medio; con 6.000 M $ vale 59-69 $.",
+      "Castigada (-68 % desde el máximo), pero aún +262,5 % en un año: miedo, no abandono.",
+      "A 10 años: demanda de centros de datos al alza, pero competencia china (YMTC) y sin ventaja sostenida demostrada."
+     ],
+     "cambiaria": "A FAVOR por debajo de ≈55 $ o si demuestra flujo libre positivo tras una caída de precios.",
+     "precio_que_pagaria": 55
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Es una cíclica: un PER de 5,6 en el pico es la señal de aviso, no la ganga. Espero a ver cómo caen los precios.",
+     "razones": [
+      "Categoría cíclica: 1 año con beneficio de 4.",
+      "PEG sin sentido en un pico cíclico.",
+      "Casi sin deuda y ventas del 1T fiscal 2027 +378 %, pero Bernstein ve el techo de precios en 6-12 meses."
+     ],
+     "cambiaria": "A FAVOR si el beneficio aguanta con precios más bajos o el precio descuenta un beneficio de mitad de ciclo; EN CONTRA si el beneficio trimestral baja con el PER aún bajo.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Los 15 puntos y el rumor",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Seis de quince puntos claros y un negocio de materia prima: sin ventaja duradera ni datos de la dirección, no firmo para siempre.",
+     "razones": [
+      "Cumple 6: mercado con recorrido (centros de datos 4.802 M $ en el 1T, +61 %), productos nuevos (BiCS 9-10, HBF en 2027), márgenes al alza, recompras.",
+      "I+D de 1.328 M $ en el ejercicio 2026 (6,6 % de las ventas); Glassdoor 3,4 estrellas.",
+      "Sin ventaja diferencial duradera: NAND casi materia prima, fábrica compartida con Kioxia."
+     ],
+     "cambiaria": "A FAVOR con una ventaja tecnológica propia confirmada (HBF con clientes) y márgenes que aguanten precios a la baja.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "La IA multiplica el almacenamiento flash: SSD de centros de datos de 269 M $ a 4.802 M $ en un año. Ese es el cambio.",
+     "razones": [
+      "Los SSD de empresa ya son el 48 % de los bits de NAND (26 % un año antes; Counterpoint).",
+      "McKinsey prevé que el SSD de empresa crezca ≈35 % al año en capacidad hasta 2030.",
+      "Pero el mercado en dinero crece mucho menos (Mordor: +5,3 % al año) y la memoria HBF aún no tiene clientes."
+     ],
+     "cambiaria": "A LA ESPERA si el mercado en dinero crece al 5 %; EN CONTRA si HBF no consigue clientes en 2027.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Liquidez y momento",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Los beneficios aún suben, pero el precio de la memoria gira y la acción ya cayó un 68 %. Sin ventaja clara: espero.",
+     "razones": [
+      "Beneficio trimestral 112 → 803 → 3.615 → 6.903 → 8.101 M $: sube, pero cada vez menos (+17 % el último).",
+      "Previsión del 2T fiscal 2027: ventas de 12.200-12.600 M $.",
+      "Entorno en contra: NAND al contado -20 % en una semana (TrendForce); Goldman baja su objetivo de 250 a 180 $."
+     ],
+     "cambiaria": "A FAVOR si los precios de contrato aguantan y la empresa sube previsiones; EN CONTRA si el 2T vende menos de 12.200 M $.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "EN CONTRA",
+     "confianza": 65,
+     "frase": "Genera caja de sobra, pero la NAND es una materia prima cíclica sin poder de precios: no es predecible.",
+     "razones": [
+      "Beneficio de -1.641 M $ a +11.433 M $ en un año: nada predecible.",
+      "No domina: comparte fábrica con Kioxia y compite con Samsung, SK Hynix, Micron y YMTC.",
+      "Palanca: recompras, pero hechas en el pico del ciclo."
+     ],
+     "cambiaria": "A LA ESPERA con flujo libre por encima de 8.000 M $ con la NAND a la baja o contratos con precio mínimo; A FAVOR por debajo de unos 50 $.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Antifrágil y colas",
+     "voto": "EN CONTRA",
+     "confianza": 65,
+     "frase": "Balance sólido, pero negocio frágil: todo el beneficio sale de un pico de precios y ya cayó un 71 % este año.",
+     "razones": [
+      "Caja neta, pero el golpe vendría por el precio de la NAND, no por la deuda.",
+      "Toda la memoria sale de la empresa conjunta con Kioxia en Japón; un solo producto.",
+      "Volatilidad del 110 % anual y peor caída del 71 % (15-06-2026 → 16-11-2026)."
+     ],
+     "cambiaria": "Un precio que ya pague un flujo libre de mitad de ciclo (≈4.000 M $, 39-46 $) o precios de contrato estabilizados.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "El mercado ya descuenta que el flujo libre caiga un 11,6 % al año, pero mi valor base de 64 $ queda por debajo del precio.",
+     "razones": [
+      "Valor de 42 / 64 / 85 $ con flujo libre normalizado de 4.000 / 6.000 / 8.000 M $; el DCF de 173,8 $ supone que el pico dura.",
+      "El precio equivale a ≈8.000 M $ de flujo libre medio, menos de la mitad del actual.",
+      "PER 5,6 y EV/EBITDA ≈4,9, en línea con Micron (PER adelantado ≈4): el mercado ya trata el beneficio como de pico."
+     ],
+     "cambiaria": "A FAVOR hacia 45 $ o si 2-3 trimestres de precios a la baja dejan más de 8.000 M $ de flujo libre; EN CONTRA si el flujo libre trimestral cae bajo 1.500 M $ con la acción sobre 90 $.",
+     "precio_que_pagaria": 45
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (12 meses)",
+     "valor": "5,6",
+     "explicacion": "años de beneficio que pagas",
+     "pide": "15 como mucho",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Años con beneficio",
+     "valor": "1 de 4",
+     "explicacion": "si gana dinero siempre",
+     "pide": "todos los años",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "P/VC",
+     "valor": "6,93",
+     "explicacion": "precio frente al valor contable",
+     "pide": "1,5 como mucho",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROE",
+     "valor": "91,6 % (antes -19 %, -7 %, -10 %)",
+     "explicacion": "beneficio sobre el dinero de los accionistas",
+     "pide": "15 % o más cada año",
+     "quien": "Buffett",
+     "cumple": false
+    },
+    {
+     "que": "Deuda / patrimonio",
+     "valor": "0,01 (caja neta 4.585 M $)",
+     "explicacion": "cuánto debe frente a lo que tiene",
+     "pide": "menos de 0,5",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "Liquidez corriente",
+     "valor": "2,29",
+     "explicacion": "activo corriente frente a deudas a corto",
+     "pide": "2 o más",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "15,9 %",
+     "explicacion": "flujo libre frente a lo que pagas",
+     "pide": "8 % o más",
+     "quien": "Burry",
+     "cumple": true
+    },
+    {
+     "que": "EV/EBIT",
+     "valor": "5,0",
+     "explicacion": "precio de toda la empresa frente a su beneficio operativo",
+     "pide": "10 o menos",
+     "quien": "Burry",
+     "cumple": true
+    },
+    {
+     "que": "Margen bruto",
+     "valor": "85,1 % (≈30 % un año antes)",
+     "explicacion": "lo que queda de cada venta tras fabricar",
+     "pide": "alto y estable",
+     "quien": "Fisher",
+     "cumple": false
+    },
+    {
+     "que": "Valor con flujo libre de mitad de ciclo",
+     "valor": "64 $ (42-85 $)",
+     "explicacion": "lo que vale si el pico no dura",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "-11,6 % al año",
+     "explicacion": "flujo libre que justifica el precio",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": true
+    },
+    {
+     "que": "Volatilidad anual",
+     "valor": "110 %",
+     "explicacion": "cuánto se mueve la acción",
+     "pide": "baja",
+     "quien": "Taleb",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 42,
+    "base": 64,
+    "optimista": 85,
+    "margen_pct": -46,
+    "supuestos": "Valor por acción tras el split 8 por 1 (≈1.168 M de acciones), descuento del 10 % y crecimiento del 0-3 %, con flujo libre «normalizado» de 4.000 / 6.000 / 8.000 M $ al año (frente a 17.365 M $ en los 12 meses a 02-10-2026 y flujo negativo en 2023-2025). Con el flujo libre del pico sin crecer, el valor sería de 173,8 $: se descarta porque supone que el pico dura.",
+    "crecimiento_que_descuenta_pct": -11.6
+   },
+   "gestor": {
+    "razonado": "Con los números de hoy SanDisk parece una ganga: PER de 5,6, flujo libre del 15,9 % y caja neta. Pero son cifras del pico de un negocio cíclico: perdió dinero en 2023, 2024 y 2025, y Bernstein y TrendForce ven los precios de la NAND bajando en 2027. Con un flujo libre de mitad de ciclo vale 42-85 $ (base 64 $), por debajo de los 93,42 $. Burry y Wood entrarían (caja barata y cambio estructural por la IA); Graham, Buffett, Ackman y Taleb no ven foso ni previsibilidad; siete esperan a ver cuánto caen los precios o un precio de 40-55 $.",
+    "a_favor": [
+     "Flujo libre de 17.365 M $ en 12 meses (15,9 % de la capitalización) y EV/EBIT de 5,0.",
+     "Caja neta de ≈4.585 M $ y 5.000 M $ recomprados en el 1T fiscal 2027.",
+     "Los SSD para centros de datos de IA: 4.802 M $ en el 1T fiscal 2027 (+61 % en un trimestre)."
+    ],
+    "en_contra": [
+     "Beneficio solo en 1 de 4 ejercicios: es un pico de precios de la NAND.",
+     "Producto casi de materia prima, con Samsung, SK Hynix, Micron, Kioxia y la china YMTC.",
+     "Recompras cuantiosas cerca del máximo del ciclo."
+    ],
+    "riesgos": [
+     "Caída de los precios de la NAND: contratos -20/-25 % interanual hacia el 4T de 2027 (TrendForce).",
+     "Competencia y nueva oferta china (YMTC).",
+     "Dependencia de la empresa conjunta con Kioxia en Japón y de su inversión de más de 31.000 M $.",
+     "Volatilidad del 110 % anual: cayó un 71 % entre junio y noviembre de 2026."
+    ],
+    "que_cambiaria": [
+     "Un precio de 40-55 $, que pague solo un flujo libre de mitad de ciclo.",
+     "Que los precios de contrato de la NAND se estabilicen y el flujo libre siga por encima de 8.000 M $ al año.",
+     "Contratos a largo plazo con precio mínimo que hagan el negocio más previsible."
+    ],
+    "precio_orientativo": "Entre 40 y 55 $ la mayoría del consejo vería margen de seguridad (dato del análisis, no un consejo).",
+    "hitos": [
+     {
+      "fecha": "01-2027",
+      "que": "Resultados del 2T fiscal 2027 y previsión del 3T (fecha por confirmar)"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": 262.5,
+    "rentabilidad_5a_anual_pct": null,
+    "volatilidad_anual_pct": 110.5,
+    "peor_caida_5a_pct": -71.0,
+    "max_52": 294.3,
+    "min_52": 24.94
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: SNDK (09-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/SNDK/"
+  },
+  {
+   "nombre": "SanDisk: resultados del 1T fiscal 2027 (29-10-2026)",
+   "enlace": "https://investor.sandisk.com/news-releases/news-release-details/sandisk-reports-fiscal-first-quarter-2027-financial-results"
+  },
+  {
+   "nombre": "SanDisk: resultados del 4T fiscal 2026 (05-08-2026)",
+   "enlace": "https://www.businesswire.com/news/home/20260805455789/en/Sandisk-Reports-Fiscal-Fourth-Quarter-2026-Financial-Results/"
+  },
+  {
+   "nombre": "Investing.com: split de 8 por 1",
+   "enlace": "https://www.investing.com/news/sec-filings/sandisk-corporation-completes-8for1-stock-split-and-increases-authorized-shares-93CH-5040233"
+  },
+  {
+   "nombre": "SanDisk y Kioxia: inversión en Japón (27-08-2026)",
+   "enlace": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-27-kioxia-and-sandisk-to-invest-over-31-billion-in-japan-extending-leadership-in-memory-industry"
+  },
+  {
+   "nombre": "Yahoo Finance: SanDisk cae por el techo de la NAND",
+   "enlace": "https://finance.yahoo.com/markets/stocks/articles/sandisk-shares-tumble-wall-street-174242841.html"
+  },
+  {
+   "nombre": "Motley Fool: por qué cayó SanDisk (07-12-2026)",
+   "enlace": "https://fool.com/investing/2026/12/07/why-sandisk-stock-just-dropped"
+  },
+  {
+   "nombre": "BigGo: precios de la NAND (TrendForce)",
+   "enlace": "https://finance.biggo.com/news/06a3e96f-d405-44c4-96d6-1f853856d8b9"
+  },
+  {
+   "nombre": "TrendForce vía iConnect007: ranking de NAND 3T 2026",
+   "enlace": "https://iconnect007.com/article/152593/top-five-nand-flash-suppliers-revenue-rises-252-in-3q26-kioxia-reclaims-third-place/152590/aep"
+  },
+  {
+   "nombre": "McKinsey: la IA y los SSD de empresa",
+   "enlace": "https://www.mckinsey.com/industries/semiconductors/our-insights/generative-ai-spurs-new-demand-for-enterprise-ssds"
+  }
+ ]
+}
