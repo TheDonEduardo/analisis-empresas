@@ -13,4 +13,5 @@ Las tareas de este repositorio suelen ser pesadas. Por defecto, antes de empezar
 ## Skills del repositorio
 
 - `inversores-legendarios`: analiza una acción con los métodos de 13 inversores y genera un informe PDF. Uso: `/inversores-legendarios Inditex` o `/inversores-legendarios Santander vs BBVA`.
+- `criba-inversores`: repasa un índice (IBEX 35, Euro Stoxx 50, S&P 500) o una lista con los umbrales numéricos de los 13 inversores, sin rebajarlos, y saca las candidatas que merecen el test completo. Uso: `/criba-inversores ibex35`. Usa los scripts de `inversores-legendarios`: si se cambian, cambian las dos.
 - `enrutador`: reparto de tareas entre modelos. Se aplica solo según lo de arriba, o a mano con `/enrutador <tarea>`.

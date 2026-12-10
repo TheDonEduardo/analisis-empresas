@@ -24,6 +24,11 @@ CAMPOS = [
 ]
 TTM = ["TotalRevenue", "NetIncomeCommonStockholders", "FreeCashFlow", "OperatingIncome", "EBITDA", "OperatingCashFlow", "DilutedEPS"]
 TRIM = ["TotalRevenue", "NetIncomeCommonStockholders", "OperatingIncome", "GrossProfit", "DilutedEPS"]
+# Yahoo dejó de dar algunos campos con su nombre de siempre (dic-2026): si falta el primero, se usa el segundo.
+SUSTITUTOS = {"TotalRevenue": "OperatingRevenue", "EBITDA": "NormalizedEBITDA"}
+CAMPOS += list(SUSTITUTOS.values())
+TTM += list(SUSTITUTOS.values())
+TRIM += ["OperatingRevenue"]
 
 
 def leer(url, intentos=3):
@@ -53,6 +58,11 @@ def series(ticker):
         for pre, dest in (("annual", anual), ("trailing", ttm), ("quarterly", trim)):
             if k.startswith(pre):
                 dest[k[len(pre):]] = puntos
+    for dest in (anual, ttm, trim):
+        for viejo, nuevo in SUSTITUTOS.items():
+            if not dest.get(viejo) and dest.get(nuevo):
+                dest[viejo] = dest[nuevo]
+            dest.pop(nuevo, None)
     return anual, ttm, trim, moneda
 
 
