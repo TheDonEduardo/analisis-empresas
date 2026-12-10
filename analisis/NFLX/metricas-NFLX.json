@@ -1,0 +1,121 @@
+{
+ "ticker": "NFLX",
+ "nombre": "Netflix, Inc.",
+ "precio": 59.94,
+ "moneda": "USD",
+ "fecha_precio": "09-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Netflix renunció a comprar Warner Bros. (Paramount cerró la compra el 06-10-2026, CNBC y TechCrunch) y recibió una comisión de ruptura de 2.800 M $ (Simply Wall St; importe con una sola fuente). El beneficio de 12 meses a 30-09-2026 de Yahoo (14.767 M $; 5.283 M $ en el 1T 2026) la incluye: se quitan ≈2.400 M $ (2.800 M menos un 14 % de impuestos) → 12.350 M $. El flujo libre de 12 meses (11.375 M $) también se rebaja en 2.800 M $ → ≈8.600 M $ (prudente: no se ha comprobado en qué trimestre entró la caja). Crecimiento del 12 %: la previsión de ingresos de 2026 es de ≈51.100 M $ (≈+13 %) y el margen operativo objetivo del 31,5 % (resultados del 3T 2026, 20-10-2026)."
+ ],
+ "capitalizacion": 253076399271.0,
+ "per": 20.5,
+ "bpa": 2.925,
+ "p_vc": 9.51,
+ "vc_por_accion": 6.3,
+ "roe_pct": 42.8,
+ "roe_historico_pct": [
+  21.6,
+  26.3,
+  35.2,
+  41.3
+ ],
+ "roic_pct": 28.4,
+ "anos": [],
+ "crec_beneficio_anual_pct": 34.7,
+ "cambio_acciones_pct": -5.2,
+ "crec_bpa_anual_pct": 37.1,
+ "peg": 0.82,
+ "deuda_neta": 5400477000.0,
+ "deuda_sobre_patrimonio": 0.54,
+ "liquidez_corriente": 1.19,
+ "ncav_por_accion": -3.78,
+ "rentab_fcf_pct": 3.4,
+ "ev_ebit": 19.1,
+ "fcf_sobre_beneficio_pct": [
+  36.0,
+  128.1,
+  79.5,
+  86.2
+ ],
+ "recompras_pct": 3.6,
+ "numero_graham": 20.37,
+ "margen_graham_pct": -194.3,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 8.0,
+   "base": 12.0,
+   "optimista": 16.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 15.1,
+ "valor_por_accion": {
+  "prudente": 40.22,
+  "base": 50.44,
+  "optimista": 62.97
+ },
+ "margen_seguridad_pct": -18.8,
+ "precio_con_margen_30": 35.31,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -37.0,
+  "rentabilidad_3a_pct": 32.1,
+  "rentabilidad_3a_anual_pct": 9.7,
+  "rentabilidad_5a_pct": -2.0,
+  "rentabilidad_5a_anual_pct": -0.4,
+  "volatilidad_anual_pct": 35.7,
+  "peor_caida_5a_pct": -71.4,
+  "peor_caida_5a_desde_hasta": "20-12-2021 → 13-06-2022"
+ },
+ "rango_52_semanas": [
+  56.56,
+  108.95
+ ],
+ "desde_maximo_52s_pct": -45.0,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2546916000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 2418521000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 5282791000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 3401414000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 3663927000.0
+  }
+ ]
+}
