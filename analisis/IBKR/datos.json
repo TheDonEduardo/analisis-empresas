@@ -1,0 +1,388 @@
+{
+ "fecha": "10-12-2026",
+ "titulo": "Interactive Brokers ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "IBKR",
+   "nombre": "Interactive Brokers Group, Inc.",
+   "bolsa": "Nasdaq",
+   "sector": "Finanzas: bróker electrónico",
+   "que_hace": "Bróker electrónico mundial de costes bajos: gana con comisiones y, sobre todo, con los intereses del efectivo y de los préstamos de sus clientes. La controla su fundador, Thomas Peterffy.",
+   "precio": 79.73,
+   "moneda": "USD",
+   "fecha_precio": "09-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "MEDIA",
+   "frase": "Negocio excelente (margen del 78 %, cuentas +35 %), pero a 80 $ el precio ya descuenta un 15 % anual y depende de los tipos.",
+   "marcador": {
+    "a_favor": 2,
+    "a_la_espera": 9,
+    "en_contra": 2,
+    "nota": 47
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "Pagar 30 veces el beneficio y 6,6 veces el patrimonio es comprar esperanza: su tope sería 26,76 $ y cotiza a 79,73 $.",
+     "razones": [
+      "PER 30,2 × P/VC 6,62 ≈ 200; su tope es 22,5.",
+      "Número de Graham de 26,76 $, un 198 % por debajo del precio.",
+      "A favor: beneficios los 4 años (380 → 984 M $), deuda financiera de 19 M $ y dividendo creciente."
+     ],
+     "cambiaria": "Un precio hacia 27-30 $, o que el beneficio por acción se duplicara con el precio quieto.",
+     "precio_que_pagaria": 26.76
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Foso y dueño",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Negocio maravilloso: margen del 78 % y ROE del 20,4 %. Pero el precio ya descuenta un 15 % anual; esperaría cerca de 66 $.",
+     "razones": [
+      "Foso de costes y escala: margen antes de impuestos del 78 % en el 3T 2026 y cuentas +35 % (5,58 millones).",
+      "ROE al alza cada año: 13,3 → 16,7 → 17,6 → 18,3 → 20,4 %.",
+      "Valor base de 79 $ (66-95 $): margen de seguridad del -0,7 %."
+     ],
+     "cambiaria": "Un precio cerca de 66 $, o que los tipos más bajos no recorten el beneficio.",
+     "precio_que_pagaria": 66
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Calidad a precio justo y evitar tonterías",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Tres cosas la hunden: tipos a la baja, un desplome con clientes apalancados y la sucesión del fundador. Mucha calidad, precio sin holgura.",
+     "razones": [
+      "Más de la mitad de los ingresos son intereses: cada 0,25 puntos de bajada cuesta ≈119 M $ al año (llamada del 2T 2026).",
+      "Un crac con clientes endeudados puede dejar pérdidas que asuma el bróker (peor caída de la acción: -37,6 % en 2025).",
+      "Peterffy controla unas tres cuartas partes del negocio; Galik es consejero delegado desde 2019."
+     ],
+     "cambiaria": "A FAVOR hacia 66 $ o si la bajada de tipos pesa poco; EN CONTRA si el margen cae de forma sostenida bajo el 70 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Contrario y flujo de caja",
+     "voto": "EN CONTRA",
+     "confianza": 70,
+     "frase": "Rentabilidad del beneficio del 3,3 % frente al 10 % que busco, y la acción solo cae un 19 % desde máximos: ni barata ni odiada.",
+     "razones": [
+      "Rentabilidad del beneficio atribuible (como flujo libre) del 3,3 %.",
+      "+24,3 % en un año y +56,5 % anual en tres: no hay miedo.",
+      "Los directivos venden (Nemser, enero de 2026, según agregadores de Form 4); sin compras de mercado."
+     ],
+     "cambiaria": "Una caída hacia 55 $ con miedo a los tipos, o compras de directivos con dinero propio.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "El peor caso se aguanta casi sin deuda, pero pagas el valor base de 79 $ y quiere un descuento grande: unos 47 $.",
+     "razones": [
+      "Deuda financiera de 19 M $; el balance de 203.000 M $ es dinero de clientes segregado.",
+      "Margen de seguridad nulo frente al valor base de 79,14 $.",
+      "Negocio simple que casi no necesita inversión (67 M $ en 2025), pero dependiente de los tipos."
+     ],
+     "cambiaria": "Un precio de 47-55 $, o pruebas de que el beneficio aguanta con tipos mucho más bajos.",
+     "precio_que_pagaria": 47
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor con paciencia",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Dentro de diez años seguirá siendo un gran negocio, pero 79,73 $ ya supera su valor prudente de 66 $.",
+     "razones": [
+      "Precio un 21 % por encima del valor prudente (66 $).",
+      "Negocio sano: margen del 78 %, ROE creciente y cuentas +35 %.",
+      "No está castigada: +33,1 % anual en 5 años y PER de 30."
+     ],
+     "cambiaria": "Una bajada hacia 66 $ o menos sin que empeore el negocio.",
+     "precio_que_pagaria": 66
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Crecimiento rápido que ya se frena: BPA +17 % y PER 30. Con PEG de 1,2-1,8 es buena empresa a precio justo, no una ganga.",
+     "razones": [
+      "Categoría: crecimiento rápido que se modera (BPA +33,7 % al año en 2022-2025; +17 % en el 3T 2026).",
+      "PEG 1,21 con el 25 % del script; ≈1,8 con el 17 % actual.",
+      "La historia se ve: cuentas +35 % y casi sin deuda, pero el ingreso depende de los tipos."
+     ],
+     "cambiaria": "A FAVOR hacia 55-60 $ o con el BPA otra vez por encima del 25 %; EN CONTRA si el BPA crece menos del 10 % con PER de 30.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Los 15 puntos y el rumor",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Cumple 8 de 15 puntos y 6 quedan sin dato, entre ellos la dirección y los empleados: sin eso no compra, aunque el margen sea del 78 %.",
+     "razones": [
+      "Cumple: mercado con recorrido, productos nuevos (mercados de predicción, IBKR Desktop), margen alto y sostenido, control de costes.",
+      "Dudoso: el beneficio a largo plazo depende en más de la mitad de los tipos.",
+      "Sin dato: I+D, empleados, profundidad y franqueza de la dirección."
+     ],
+     "cambiaria": "A FAVOR si se confirman con fuentes independientes al menos 2 de los 6 puntos sin dato.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A FAVOR",
+     "confianza": 50,
+     "frase": "Bróker automatizado que suma un 35 % más de cuentas al año y abre mercados de predicción: la escala baja costes y gana cuota.",
+     "razones": [
+      "3.182 empleados para 5,58 millones de cuentas, con margen del 78 %.",
+      "Beneficio bruto trimestral +14,9 % interanual; consenso de +18 % de ingresos en 2026 (Zacks).",
+      "Mercados de predicción unificados desde el 14-05-2026; cripto con socios."
+     ],
+     "cambiaria": "EN CONTRA si las ventas crecen menos del 10 % o las bajadas de tipos no se compensan con comisiones.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Liquidez y momento",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "El beneficio crece un 19 % interanual, pero el precio ya paga un 15,2 % anual durante cinco años: la asimetría no es clara.",
+     "razones": [
+      "Beneficio trimestral 263 → 284 → 267 → 312 → 314 M $: +19 % interanual, +0,6 % sobre el trimestre anterior.",
+      "El precio ya descuenta el crecimiento: margen del DCF del -0,7 %.",
+      "Noviembre de 2026: operaciones diarias +21 %, pero préstamos de margen -14 % en un mes (91.800 M $)."
+     ],
+     "cambiaria": "A FAVOR con un beneficio trimestral por encima de 350 M $ o un precio cerca de 66 $; EN CONTRA si el margen prestado sigue cayendo y el 4T se estanca.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Gran negocio, pero más de la mitad del ingreso depende de los tipos y no hay palanca: Peterffy controla.",
+     "razones": [
+      "Sencilla y con barreras de coste, pero no la mayor: Schwab cotiza a ≈15 veces el beneficio esperado frente a ≈32 de IBKR (Zacks).",
+      "Predecible a medias: ≈119 M $ menos al año por cada 0,25 puntos de bajada.",
+      "Sin palanca: recompras del 0,2 % y control de los fundadores."
+     ],
+     "cambiaria": "A FAVOR hacia 60-65 $ o con una recompra grande o un dividendo mucho mayor; EN CONTRA si el margen cae bajo el 70 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Antifrágil y colas",
+     "voto": "A FAVOR",
+     "confianza": 60,
+     "frase": "Casi sin deuda (19 M $) y con más negocio cuando hay caos: frágil solo a los tipos de interés, y eso se vigila.",
+     "razones": [
+      "Deuda financiera de 19 M $ frente a 1.177 M $ de beneficio atribuible.",
+      "Gana con el desorden: operaciones diarias +20 % en noviembre de 2026 sobre octubre.",
+      "Los fundadores y empleados poseen unas tres cuartas partes: se juegan su dinero."
+     ],
+     "cambiaria": "A LA ESPERA o EN CONTRA si un crac deja pérdidas de clientes que tenga que cubrir, o si los tipos hunden los ingresos por intereses.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "El precio pide un 15,2 % anual cinco años; ve creíble un 13 %, que da 73 $, no 80 $.",
+     "razones": [
+      "Valor de 60 / 73 / 92 $ con crecimientos del 9 / 13 / 18 %; margen del -9,2 % sobre el base.",
+      "El beneficio crecía un 33,7 % al año, pero el ritmo baja hacia el 15-20 %.",
+      "PER de 30 frente a ≈15 de Schwab: el mercado ya paga la calidad."
+     ],
+     "cambiaria": "A FAVOR hacia 62 $ o si sostiene un 17-18 % anual aunque bajen los tipos; EN CONTRA si el BPA crece menos del 10 % dos trimestres seguidos.",
+     "precio_que_pagaria": 62
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (12 meses)",
+     "valor": "30,2",
+     "explicacion": "años de beneficio que pagas",
+     "pide": "15 como mucho",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "P/VC",
+     "valor": "6,62",
+     "explicacion": "precio frente al valor contable",
+     "pide": "1,5 como mucho",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROE",
+     "valor": "20,4 % (sube cada año desde 13,3 %)",
+     "explicacion": "beneficio sobre el dinero de los accionistas",
+     "pide": "15 % o más",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "Margen antes de impuestos",
+     "valor": "78 % (3T 2026)",
+     "explicacion": "lo que queda de cada euro ingresado",
+     "pide": "alto y estable",
+     "quien": "Fisher",
+     "cumple": true
+    },
+    {
+     "que": "Cuentas de clientes",
+     "valor": "5,58 millones (+35 %)",
+     "explicacion": "cuánto crece el negocio",
+     "pide": "crecimiento alto",
+     "quien": "Wood",
+     "cumple": true
+    },
+    {
+     "que": "PEG",
+     "valor": "1,21 (≈1,8 con el +17 % actual)",
+     "explicacion": "PER frente al crecimiento",
+     "pide": "1 o menos",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Deuda financiera",
+     "valor": "19 M $",
+     "explicacion": "lo que debe la empresa (sin el dinero de clientes)",
+     "pide": "poca o ninguna",
+     "quien": "Taleb",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del beneficio",
+     "valor": "3,3 %",
+     "explicacion": "beneficio frente a lo que pagas",
+     "pide": "8 % o más",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "26,76 $",
+     "explicacion": "lo máximo que pagaría Graham",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "15,2 % al año",
+     "explicacion": "beneficio que justifica el precio",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Dividendo",
+     "valor": "0,15 $ al trimestre (≈0,75 %)",
+     "explicacion": "lo que reparte",
+     "pide": "creciente",
+     "quien": "Buffett",
+     "cumple": true
+    }
+   ],
+   "valor": {
+    "prudente": 60,
+    "base": 73,
+    "optimista": 92,
+    "margen_pct": -9.2,
+    "supuestos": "Por acción de clase A. Beneficio atribuible de 1.177 M $ (12 meses a 30-09-2026) que crece un 9 / 13 / 18 % al año durante 5 años y luego un 2 %; descuento del 10 %. El modelo del script, con 11 / 15 / 19 %, da 66 / 79 / 95 $. Cada 0,25 puntos de bajada de tipos resta ≈119 M $ al año al beneficio operativo (llamada del 2T 2026).",
+    "crecimiento_que_descuenta_pct": 15.2
+   },
+   "gestor": {
+    "razonado": "El consejo admira el negocio: márgenes del 78 %, cuentas +35 %, ROE creciente cada año y casi sin deuda. Pero a 79,73 $ el precio coincide con el valor base del script y supera los 73 $ que ve Damodaran: pide un 15 % anual de crecimiento durante 5 años cuando el BPA ya se frena al 17 % y más de la mitad del ingreso son intereses. Solo Taleb (robustez) y Wood (escala) entrarían; Graham y Burry la ven cara, y nueve esperan un precio de 47-66 $.",
+    "a_favor": [
+     "Margen antes de impuestos del 78 %, el octavo trimestre seguido por encima del 70 %.",
+     "Cuentas de clientes +35 % (5,58 millones en el 3T 2026; 5,83 en noviembre).",
+     "Deuda financiera de solo 19 M $, ROE del 20,4 % y dividendo subido a 0,15 $."
+    ],
+    "en_contra": [
+     "PER de 30 y rentabilidad del beneficio del 3,3 %; el precio descuenta un 15,2 % anual.",
+     "Más de la mitad de los ingresos son intereses: ≈119 M $ menos al año por cada 0,25 puntos de bajada.",
+     "Los directivos venden y no hay recompras relevantes."
+    ],
+    "riesgos": [
+     "Bajadas de tipos de interés que estrechen el margen de intereses.",
+     "Un crac con clientes apalancados (préstamos de margen de 91.800 M $ en noviembre de 2026).",
+     "Persona clave y control: Peterffy y empleados poseen unas tres cuartas partes del negocio.",
+     "Actividad de los clientes muy irregular de un mes a otro."
+    ],
+    "que_cambiaria": [
+     "Un precio de 60-66 $: la mayoría vería margen de seguridad.",
+     "Que el beneficio siga creciendo por encima del 17 % aunque bajen los tipos.",
+     "Una recompra grande o un dividendo mucho mayor."
+    ],
+    "precio_orientativo": "Entre 60 y 66 $ la mayoría del consejo la vería con margen de seguridad (dato del análisis, no un consejo).",
+    "hitos": [
+     {
+      "fecha": "01-2027",
+      "que": "Resultados del 4T y del año 2026 (fecha por confirmar)"
+     },
+     {
+      "fecha": "01-2027",
+      "que": "Métricas mensuales de diciembre: cuentas, operaciones y préstamos de margen"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": 24.3,
+    "rentabilidad_5a_anual_pct": 33.1,
+    "volatilidad_anual_pct": 36.0,
+    "peor_caida_5a_pct": -37.6,
+    "max_52": 98.75,
+    "min_52": 62.1
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: IBKR (09-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/IBKR/"
+  },
+  {
+   "nombre": "Interactive Brokers: resultados del 3T 2026 (SEC 8-K)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001381197/000138119726000154/ibkr-ex99_1.htm"
+  },
+  {
+   "nombre": "Nasdaq: resultados del 3T 2026",
+   "enlace": "https://www.nasdaq.com/press-release/interactive-brokers-group-announces-3q2026-results-2026-10-15"
+  },
+  {
+   "nombre": "Finviz: métricas de noviembre de 2026",
+   "enlace": "https://finviz.com/news/428699/interactive-brokers-group-reports-brokerage-metrics-and-other-financial-information-for-november-2026-includes-reg-nms-execution-statistics"
+  },
+  {
+   "nombre": "Finance Magnates: préstamos de margen en noviembre",
+   "enlace": "https://www.financemagnates.com/forex/brokers/ibkr-margin-loans-drop-nearly-15-billion-as-trading-activity-jumps-20-in-november/"
+  },
+  {
+   "nombre": "Motley Fool: llamada del 2T 2026 (sensibilidad a tipos)",
+   "enlace": "https://www.fool.com/earnings/call-transcripts/2026/07/21/interactive-brokers-ibkr-q2-2026-earnings-call-transcript/"
+  },
+  {
+   "nombre": "Zacks: Schwab frente a Interactive Brokers",
+   "enlace": "https://www.zacks.com/stock/news/2980282/schwab-vs-interactive-brokers-which-brokerage-stock-is-a-better-buy"
+  },
+  {
+   "nombre": "Nasdaq: tipos de interés e IBKR",
+   "enlace": "https://nasdaq.com/articles/interactive-brokers-quietly-winning-while-interest-rates-stay-high"
+  },
+  {
+   "nombre": "IBKR: mercados de predicción (14-05-2026)",
+   "enlace": "https://cdcdyn.interactivebrokers.com/en/general/about/mediaRelations/5-14-26.php"
+  }
+ ]
+}
