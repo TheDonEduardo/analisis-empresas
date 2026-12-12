@@ -1,0 +1,105 @@
+{
+ "ticker": "HIMS",
+ "nombre": "Hims & Hers Health, Inc.",
+ "precio": 12.91,
+ "moneda": "USD",
+ "fecha_precio": "11-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 11.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Resultados del 3T 2026 (9-11-2026; nota de prensa de la empresa, 8-K y 10-Q en la SEC, Fierce Healthcare): ventas 890,4 M $ (+49 %; EE. UU. +21 %, fuera de EE. UU. +321 % por la compra de Eucalyptus), suscriptores 2,788 M (+13 %), margen bruto 57 % (74 % un año antes), pérdida neta 33 M $ con 62,5 M $ de provisión legal (demanda de la FTC), EBITDA ajustado 82,4 M $, flujo libre del trimestre 26,0 M $. Previsión 2026: ventas 3.130-3.150 M $, EBITDA ajustado 257-277 M $ (rebajada), flujo libre positivo. Pérdida neta de 12 meses −190,8 M $ y EBIT −232,5 M $ (Yahoo). Flujo libre de 12 meses 8 M $ (Yahoo) y unos 11 M $ en 9 meses (fuente secundaria): se usa 30 M $ para 2026. Deuda neta: bonos convertibles 1.367 M $ (contable) + pagos aplazados de Eucalyptus 563 M $ − caja e inversiones 712 M $ ≈ 1.218 M $ (fuentes secundarias del 10-Q). Además, 433 M $ de cobros vendidos a JPMorgan en 9 meses inflan el flujo operativo. Crecimiento 20 %, descuento 11 % (pérdidas, regulación de los GLP-1 compuestos y demanda de la FTC).",
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 2933739676.0,
+ "per": null,
+ "bpa": -0.84,
+ "p_vc": 5.42,
+ "vc_por_accion": 2.38,
+ "roe_pct": 25.2,
+ "roe_historico_pct": [
+  -21.1,
+  -6.8,
+  26.4,
+  23.7
+ ],
+ "roic_pct": -11.4,
+ "anos": [],
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 9.0,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": 1218000000,
+ "deuda_sobre_patrimonio": 2.07,
+ "liquidez_corriente": 1.9,
+ "ncav_por_accion": -3.72,
+ "rentab_fcf_pct": 1.0,
+ "fcf_sobre_beneficio_pct": [
+  51.4,
+  -199.6,
+  157.4,
+  44.7
+ ],
+ "recompras_pct": 3.1,
+ "anos_con_beneficio": "2 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 16.0,
+   "base": 20.0,
+   "optimista": 24.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 11.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -65.3,
+  "rentabilidad_3a_pct": 52.8,
+  "rentabilidad_3a_anual_pct": 15.2,
+  "volatilidad_anual_pct": 101.3,
+  "peor_caida_5a_pct": -80.0,
+  "peor_caida_5a_desde_hasta": "12-05-2025 → 07-12-2026"
+ },
+ "rango_52_semanas": [
+  12.89,
+  39.05
+ ],
+ "desde_maximo_52s_pct": -66.9,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 15774000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 20601000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": -92115000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": -86290000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": -33040000.0
+  }
+ ]
+}
