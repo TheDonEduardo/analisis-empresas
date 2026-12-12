@@ -1,0 +1,400 @@
+{
+ "fecha": "12-12-2026",
+ "titulo": "Lululemon ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "LULU",
+   "nombre": "lululemon athletica inc.",
+   "bolsa": "Nasdaq",
+   "sector": "Consumo: ropa deportiva de gama alta",
+   "que_hace": "Diseña y vende ropa deportiva y de ocio de gama alta (mallas de yoga, ropa de correr y de entrenar), sobre todo en sus propias tiendas y en su web.",
+   "precio": 95.68,
+   "moneda": "USD",
+   "fecha_precio": "11-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "MEDIA",
+   "frase": "Parece barata (PER 10, flujo libre del 8,9 %), pero el beneficio cae y la mayoría no vería margen hasta unos 76-81 $.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 10,
+    "en_contra": 2,
+    "nota": 44
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Graham: el PER de 10,3 aprueba, pero el P/VC de 2,28 y un precio sobre el número de Graham (93,91 $) dejan sin margen.",
+     "razones": [
+      "El PER (años de beneficio que pagas) es 10,3, por debajo de 15. Pero ese BPA de 9,32 $ es la previsión de 2026 e incluye 0,56 $ de devoluciones de aranceles puntuales (metricas-LULU.json y ficha).",
+      "El P/VC (precio frente al valor en libros) es 2,28, por encima de 1,5. El PER por el P/VC da 23,5, por encima de 22,5. El número de Graham es 93,91 $, un 1,9 % por debajo del precio de 95,68 $. Si el BPA de 2027 cae a unos 7 $, ese número bajaría a unos 81 $ (cálculo propio).",
+      "El balance aprueba: liquidez corriente 2,26 y beneficios en 4 de 4 años. No hay net-net (6,51 $ por acción frente a 95,68 $). No paga dividendo, y la previsión de 2026 baja por tercera vez (ficha)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si el precio bajara de unos 80 $ sin que el beneficio de 2027 empeore. En EN CONTRA caería si el BPA de 2027 se confirma por debajo de 7 $.",
+     "precio_que_pagaria": 81
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Foso y precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "A la manera de Buffett: un ROE del 34 % habla de un gran negocio, pero un foso que pierde un 19 % de ventas comparables en América no se da por seguro.",
+     "razones": [
+      "El ROE (rentabilidad del patrimonio) fue del 27,1, 36,6, 42,0 y 31,8 % en los últimos 4 años, y el ROIC es del 25,7 %. Es un negocio excelente en el pasado (metricas-LULU.json). La deuda sobre patrimonio es 0,36, casi todo arrendamientos de tiendas.",
+      "El foso se está probando: en el 3T las ventas comparables de América cayeron un 19 % y las globales un 13 %. La CEO reconoce que los productos estrella se quedaron anticuados (ficha, resultados del 8-12-2026). Alo y Vuori tienen una cuota pequeña (1,3 % y 2,9 %, frente al 21,2 % de Lululemon), pero comparten con ella entre un 52 % y un 63 % de clientes (Earnest, dic. 2025, vía Retail TouchPoints).",
+      "El precio de 95,68 $ descuenta solo un 0,8 % de crecimiento anual. El DCF (descuento de flujos) da 91,38, 108,72 y 136,56 $. Con un flujo de 800-1.000 M $ en retroceso, el valor baja a 72-77 $ (ficha). El flujo libre fue solo el 58 % del beneficio en el último año."
+     ],
+     "cambiaria": "Entraría con un precio de unos 80 $, o con 2-3 trimestres de ventas comparables de América que dejen de caer. Saldría del todo si la marca pierde precio, con más descuentos y un inventario que no baja.",
+     "precio_que_pagaria": 80
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Invertir al revés",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "A la manera de Munger: tres cosas pueden hundirla, la moda, América y la dirección nueva. Con el beneficio de 2027 sin ver, va al montón de demasiado difícil.",
+     "razones": [
+      "Lo primero que podría hundirla es que la marca pase de moda. Ya cae un 53,3 % en un año y un 80,5 % en tres, y el beneficio operativo del 3T baja un 39 % (ficha). Lo segundo es América, con ventas del 3T un 16 % más bajas y un 4T previsto un 14-17 % por debajo. Lo tercero es que la nueva CEO, Heidi O'Neill (llegó de Nike), no acierte con el «año de reinicio» de 2027.",
+      "La calidad pasada es real: ROIC del 25,7 % y caja de 1.160 M $ con línea de crédito sin usar de 593 M $. Pero el beneficio de 2027 puede ser menor que el BPA de 9,32 $ y su visibilidad es mala.",
+      "En incentivos hay luz y sombra. La compañía recompró un 10,4 % de su capitalización en un año y las acciones bajaron un 4,5 % desde 2022. Pero recomprar acciones a un precio que luego cayó un 80 % es mal reparto del dinero. Elliott (más de 1.000 M $ en la compañía) y Chip Wilson (8,6 %) han forzado cambios en el consejo, y dos candidatos de Wilson entraron (varias fuentes en prensa)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR con señales claras de que América deja de caer y el beneficio de 2027 se estabiliza, o con un precio de unos 76 $, el valor con margen del 30 %. Pasaría a EN CONTRA si 2027 trae otra rebaja y los descuentos suben.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata y el mercado de espaldas",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "Caja del 8,9 % y 6,6 veces el beneficio operativo, tras caer un 57,7 %: está barata y odiada, aunque el 2027 puede doler.",
+     "razones": [
+      "Rentabilidad del flujo de caja libre (el dinero que sobra tras invertir) del 8,9 % con 1.000 M $ sobre 11.290 M $ de capitalización (metricas-LULU.json). Con 800 M $, el escenario malo de la ficha, bajaría al 7,1 %, por debajo del 10 % que pide este método.",
+      "EV/EBIT (valor de empresa entre beneficio operativo) de 6,6, por debajo de 8 (metricas-LULU.json). Si el EBIT cae un 25 % hasta unos 1.360 M $, sube a unos 8,8 (cálculo propio con los datos de la ficha).",
+      "Hay miedo: -57,7 % desde el máximo de 52 semanas, -80,5 % en 3 años y -6/-7 % tras los resultados del 8-12-2026 (ficha; StockAnalysis, FashionUnited). Recompras del 10,4 % de la capitalización en un año, con 1.300 M $ aún autorizados, y deuda neta de solo 640 M $ (casi todo arrendamientos)."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si el flujo libre de 2027 se acerca a 800 M $ sin que el precio baje de 80 $. Subiría su confianza si hay compras de directivos cerca de 95 $.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Sobrevive de sobra, con 1.160 M $ en caja, pero el margen de seguridad es del 12 % y yo busco muchísimo más.",
+     "razones": [
+      "Peor caso aguantable: caja de 1.160 M $ más 593 M $ de crédito sin usar, sin deuda bancaria relevante y liquidez corriente de 2,26 (ficha, resultados del 3T). Aun con el flujo libre en 800 M $ el negocio paga sus cuentas.",
+      "Descuento escaso: el valor base con flujos descontados es de 108,72 $ y el margen de seguridad, del 12 % (metricas-LULU.json). El caso prudente da 91,38 $ y los de estrés 72,0-76,6 $ (ficha), es decir, el precio de 95,68 $ no deja colchón si 2027 es el «año de reinicio».",
+      "Es sencillo y pide poco capital: el capex fue de unos 681 M $ frente a un flujo operativo de 1.602 M $ en el ejercicio 2025 (empresa-LULU.json). El riesgo está en que la marca pierda fuerza: ventas comparables en América -19 % y rebaja de previsión por tercera vez este año (ficha; StockAnalysis, FashionUnited)."
+     ],
+     "cambiaria": "Entraría con la acción por debajo de 54 $ (un 30 % menos que el valor de 76,6 $ con flujo cayendo un 3 % anual) o con pruebas de que las ventas comparables de América dejan de caer.",
+     "precio_que_pagaria": 54
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente y paciencia",
+     "voto": "A LA ESPERA",
+     "confianza": 45,
+     "frase": "Un negocio sano y castigado me gusta, pero con 95,68 $ pago más que el valor prudente de 91,38 $ sin saber cómo será el 2027.",
+     "razones": [
+      "Valor prudente (flujo sin crecimiento, descuento del 10 %) de 91,38 $ frente a 95,68 $ de precio: la acción cotiza un 4,7 % por encima (metricas-LULU.json). El número de Graham, 93,91 $, queda también por debajo del precio.",
+      "Calidad pasada alta (ROE del 27-42 % en 4 años, ROIC del 25,7 %, beneficio los 4 ejercicios; metricas-LULU.json) y castigada en bolsa, pero la dirección admite que los productos estrella se han quedado anticuados y no prevé crecer hasta después de 2027 (ficha; Univest, Bloomberg). Es moda: dudoso decir cómo estará dentro de 10 años.",
+      "Poca deuda real (deuda neta de 640 M $, casi todo arrendamientos) y recompras fuertes, que ayudan con horizonte largo. Pero el beneficio de 2027 puede ser menor que el BPA de 9,32 $, que mira la previsión de 2026 (incluye 0,56 $ de devoluciones de aranceles puntuales)."
+     ],
+     "cambiaria": "Entraría con la acción hacia 76 $ (cerca del valor de 76,6 $ si el flujo cae un 3 % al año) o si la nueva CEO muestra producto nuevo con ventas comparables que se frenan en la caída.",
+     "precio_que_pagaria": 76
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "A su manera: la marca fue de crecimiento rápido y hoy es una recuperación sin probar; con ventas −7 % en 2026, el PEG de 0,42 no sirve.",
+     "razones": [
+      "Categoría: «recuperación» (turnaround). Fue de crecimiento rápido (BPA +24,6 % al año, metricas-LULU.json), pero las ventas de 2026 caen un 7-8 % y el BPA previsto (9,34-9,59 $) baja frente al del año anterior (resultados del 3T, 8-12-2026, FashionUnited/StockAnalysis).",
+      "PEG de 0,42 engañoso: divide el PER de 10,3 entre el crecimiento pasado (24,6 %). Con el beneficio cayendo, el PEG real no se puede calcular o es negativo. Un PER bajo aquí refleja desconfianza del mercado, no un regalo.",
+      "Balance sano, que es lo que Lynch pide a una recuperación: deuda/patrimonio 0,36 (casi todo arrendamientos), caja de 1.160 M $ y liquidez corriente de 2,26 (ficha). Pero el inventario sigue en 1.990 M $, igual que hace un año, con las ventas cayendo."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si las ventas comparables de América dejaran de caer (−19 % en el 3T) durante dos trimestres seguidos y el inventario bajara, con el precio en torno a 90 $ o menos.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad y recorrido a largo plazo",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "A su manera: la marca tuvo un recorrido enorme, pero hoy la propia CEO admite que los productos estrella quedaron anticuados; la calidad está en duda.",
+     "razones": [
+      "Puntos a favor (aprox. 6 de 15, cuenta propia): márgenes altos (margen bruto ≈ 57 % estimado: 6.284 M $ de beneficio bruto sobre unas ventas de ≈ 11.100 M $ deducidas de la previsión, empresa-LULU.json y ficha), ROIC 25,7 %, mercado internacional creciendo (+8 % en el 3T), caja de 1.160 M $ y centro de investigación propio «Whitespace» (≈ 50 empleados, solo Wikipedia, dato de 2024). Plantilla: 4,1/5 en Indeed y 76 % recomendaría trabajar allí en Glassdoor.",
+      "Puntos en contra (aprox. 4): el margen operativo del 3T cayó al 11,4 % (266,2 M $ sobre 2.343 M $) desde cerca del 20 % del último ejercicio (cálculo propio con empresa-LULU.json). Ventas comparables −13 %. La CEO Heidi O'Neill llama a 2027 «año de reinicio» y reconoce productos anticuados (ficha). La empresa abandona el calzado en 2027, una categoría nueva que no funcionó.",
+      "Puntos sin información suficiente (aprox. 5): la dirección acaba de cambiar (CEO desde el 8-9-2026, exdirectiva de Nike, Retail Insider), no hay plan 2027 publicado con cifras que yo haya encontrado, y el gasto en desarrollo no sale en los archivos. Opinión de clientes mezclada: 1,5/5 en Trustpilot (quejas de costuras y tejido, reseñas no verificadas) frente a un NPS de 40 y calidad de 4,3/5 en Comparably (solo 73 opiniones)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si la nueva dirección presenta un plan con productos estrella renovados y las quejas de calidad bajan; aun así, el precio importa menos para él que ver 10 puntos cumplidos sobre 15.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "EN CONTRA",
+     "confianza": 80,
+     "frase": "A su manera: ropa deportiva premium no es una tecnología exponencial; con ventas −7 % en 2026 y sin crecimiento hasta después de 2027, no entra.",
+     "razones": [
+      "Crecimiento muy lejos de su umbral: ventas −9 % en el 3T, previsión de 2026 en −7/−8 % y el director financiero no espera volver a crecer hasta después de 2027 (resultados del 3T, FashionUnited/StockAnalysis). Su método pide más de un 15 % anual.",
+      "No cambia un sector ni tiene efectos de red: es una marca de gama alta que compite con Nike y marcas más baratas; los márgenes empeoran (beneficio operativo del 3T −39 %), no mejoran con la escala.",
+      "Lo único de crecimiento es internacional (+8 % en el 3T, solo +3 % a tipo de cambio constante) y China, donde el mercado se citaba como segundo en importancia con cuota de un solo dígito (Retail Touch Points, 2025, dato antiguo). Es una expansión de tiendas, no una disrupción."
+     ],
+     "cambiaria": "Cambiaría si apareciera un producto o tecnología propia (materiales, personalización) que devolviera ventas por encima del 15 % anual con márgenes al alza; hoy no hay dato que lo indique.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Dirección del cambio y tendencia de beneficios",
+     "voto": "EN CONTRA",
+     "confianza": 70,
+     "frase": "El beneficio se frena y la previsión del 4T es un 35 % menor que hace un año: el precio de 95,68 $ todavía espera un suelo que no se ve.",
+     "razones": [
+      "Tendencia a peor: el beneficio operativo del 3T cae un 39 % (266,2 M $) y el beneficio neto pasa de 306,8 M $ a 191,5 M $. El BPA de 1,74 $ incluye 0,56 $ de devoluciones de aranceles; sin ellas cae un 54 % (8-K y 24/7 Wall St, 8-12-2026).",
+      "Es la tercera rebaja de previsión del año. El 4T se prevé con ventas de −14 a −17 % y BPA de 3,03-3,29 $ frente a ≈4,85 $. El director financiero no ve crecimiento hasta después de 2027 (ficha).",
+      "Entorno de consumo y analistas: los analistas recortan precios objetivo (Goldman 85 $, Telsey 103 $, Freedom Broker 98 $, Truist 75 $ con Sell). Citan una recuperación poco visible y esperan el plan a tres años de abril de 2027 (Stocktwits y Benzinga, dic-2026). Asimetría: el precio ya descuenta solo un 0,8 % de crecimiento, pero los escenarios con flujo en caída dan 72-77 $, un 20-25 % por debajo."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA o A FAVOR con una cifra que rompa la tendencia: ventas comparables de América menos negativas durante dos trimestres seguidos, o un BPA del 4T por encima de 3,29 $ sin ayudas de aranceles. También ayudaría que el plan de abril de 2027 traiga márgenes estables.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Negocio sencillo y con mucha caja (8,9 % de rentabilidad del flujo libre), pero hoy es poco predecible. La palanca existe: recompras y nueva dirección.",
+     "razones": [
+      "Sencilla y con caja: ROIC (rentabilidad del capital invertido) del 25,7 %, flujo libre de 1.000 M $ y caja de 1.160 M $ sin deuda bancaria relevante (metricas-LULU.json y ficha). Pero no es predecible: tres rebajas de previsión en 2026 y ventas comparables del -13 % en el 3T (ficha, resultados del 8-12-2026).",
+      "Palanca 1, recompras: 10,4 % de la capitalización en el último año y 1.000 M $ más autorizados el 2-12-2026, con unos 1.300 M $ disponibles (ficha). A 95,68 $ cada dólar recomprado compra un 8,9 % de flujo libre.",
+      "Palanca 2, cambio de dirección y de rumbo: nueva CEO Heidi O'Neill (abril de 2026, exdirectiva de Nike) y salida del calzado en el primer semestre de 2027 (ficha). Hay activismo: Chip Wilson abrió una batalla por el consejo en diciembre de 2025, según RTÉ, y Semafor (19-01-2026) cita una posición de Elliott de más de 1.000 M $. El resultado de esas campañas y cualquier oferta de compra: sin dato; no hay rumor de compra en 2026."
+     ],
+     "cambiaria": "A FAVOR si el precio baja hacia 76 $ y las ventas comparables de América dejan de caer. Pasaría a EN CONTRA si la dirección sigue sin frenar la caída de 2027 y hay más rebajas de previsión.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Fragilidad y cisnes negros",
+     "voto": "A LA ESPERA",
+     "confianza": 52,
+     "frase": "Balance a prueba de golpes, pero un negocio de moda que ya cayó un 81,5 %: no es antifrágil, y yo no apuesto a que no vuelva a pasar.",
+     "razones": [
+      "Financieramente aguanta: caja de 1.160 M $, línea de crédito sin usar de 593 M $, deuda neta ≈640 M $ (casi todo arrendamientos de tiendas) y deuda/patrimonio de 0,36 (ficha y metricas-LULU.json).",
+      "Frágil en el negocio: depende de que el producto estrella siga de moda. Las ventas de América caen un 16 % (comparables −19 %) y la propia CEO admite productos estrella «anticuados» (8-K del 8-12-2026, StockAnalysis).",
+      "Historia de golpes: volatilidad del 43,3 % anual, caída del 53,3 % en un año y peor caída del 81,5 % (25-12-2023 a 28-09-2026) según empresa-LULU.json. Además hay exposición a aranceles: el BPA del 3T lleva 0,56 $ de devoluciones puntuales."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si la caída de ventas en América se frena durante varios trimestres sin ayudas puntuales y el precio se acerca a los 76 $ (margen del 30 % sobre el valor base). Pasaría a EN CONTRA si el flujo libre baja de 800 M $ o la empresa vuelve a rebajar la previsión.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Historia: marca premium que perdió el rumbo en EE. UU. El precio de 95,68 $ pide un 3 % de crecimiento desde un flujo de 900 M $, no más.",
+     "razones": [
+      "El DCF (valor con flujos de caja descontados) de la ficha da 91,38 / 108,72 / 136,56 $ con crecimiento del 0 / 3 / 7 % y descuento del 10 %. Parte de un flujo libre de 1.000 M $ (metricas-LULU.json). El precio queda un 12 % bajo la base, pero esa base es optimista.",
+      "El precio descuenta un 0,8 % anual si el flujo es de 1.000 M $. Si 2027 se queda en unos 900 M $, el 4T prevé un BPA un 35 % menor que hace un año, haría falta cerca de un 3 % anual (cálculo propio sobre los escenarios de la ficha). Con una caída del 3 % al año, el valor es 76,6 $.",
+      "Múltiplos: PER 10,3 y EV/EBIT 6,6 (ficha). Trefis (29-10-2026) daba PER 8,4 para LULU frente a Nike 17,8, Deckers 11 y Ralph Lauren 23,8. El descuento es real, pero las ventas comparables caen un 13 % y América un 19 %. EV/EBITDA actual de los rivales: sin dato."
+     ],
+     "cambiaria": "A FAVOR si baja de unos 76 $ (30 % bajo la base propia) o si 2027 muestra ventas comparables estables en América. EN CONTRA si el flujo libre cae por debajo de 800 M $ (valor 72-86 $).",
+     "precio_que_pagaria": 76
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (previsión 2026)",
+     "valor": "10,3 (≈12 sin aranceles)",
+     "explicacion": "años de beneficio que pagas",
+     "pide": "15 como mucho",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "93,91 $",
+     "explicacion": "precio máximo según beneficio y valor contable",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "P/VC",
+     "valor": "2,28",
+     "explicacion": "precio frente al valor en libros",
+     "pide": "1,5 como mucho",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROE / ROIC",
+     "valor": "34,0 % / 25,7 %",
+     "explicacion": "rentabilidad del patrimonio y del capital invertido",
+     "pide": "más del 15 % / 12 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "8,9 %",
+     "explicacion": "caja que sobra tras invertir, frente a lo que pagas",
+     "pide": "8 % o más",
+     "quien": "Burry",
+     "cumple": true
+    },
+    {
+     "que": "EV/EBIT",
+     "valor": "6,6",
+     "explicacion": "precio de toda la empresa frente a su beneficio operativo",
+     "pide": "10 o menos",
+     "quien": "Burry",
+     "cumple": true
+    },
+    {
+     "que": "Deuda neta",
+     "valor": "≈640 M $ (arrendamientos)",
+     "explicacion": "deuda menos caja",
+     "pide": "baja",
+     "quien": "Taleb",
+     "cumple": true
+    },
+    {
+     "que": "Ventas comparables (3T)",
+     "valor": "−13 % (América −19 %)",
+     "explicacion": "cuánto venden las mismas tiendas",
+     "pide": "creciendo",
+     "quien": "Druckenmiller",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento de ventas 2026",
+     "valor": "−7 a −8 %",
+     "explicacion": "cuánto crece el negocio",
+     "pide": "15 % o más",
+     "quien": "Wood",
+     "cumple": false
+    },
+    {
+     "que": "Recompras",
+     "valor": "10,4 % al año",
+     "explicacion": "lo que devuelve al accionista",
+     "pide": "alto",
+     "quien": "Ackman",
+     "cumple": true
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "97 $ (margen 1,4 %)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 74,
+    "base": 97,
+    "optimista": 137,
+    "margen_pct": 1.4,
+    "supuestos": "Damodaran. Descuento del 10 %, crecimiento final del 2 % y 118 M de acciones (estimación). Prudente: flujo libre de 800-1.000 M $ que baja un 0-3 % al año (72-77 $). Base: 900 M $ (2027 peor que 2026) creciendo un 3 %. Optimista: 1.000 M $ creciendo un 7 % (136,56 $). El DCF del script, con 1.000 M $ de partida, da 91 / 109 / 137 $. Ojo: la previsión de BPA de 2026 (9,34-9,59 $) lleva unos 1,43 $ de devoluciones puntuales de aranceles; sin ellas el BPA ronda 8 $ y el PER sube a unos 12.",
+    "crecimiento_que_descuenta_pct": 0.8
+   },
+   "gestor": {
+    "razonado": "Por números parece una ganga: PER de 10,3, flujo libre del 8,9 %, EV/EBIT de 6,6, ROIC del 26 % y casi sin deuda bancaria. Pero el negocio va hacia abajo: ventas del 3T −9 %, comparables de América −19 %, beneficio operativo −39 % y tercera rebaja de previsión del año, con un 2027 de «reinicio». Además, unos 1,43 $ del BPA de 2026 son devoluciones de aranceles que no se repiten. Diez votan a la espera: la calidad pasada les gusta, pero no ven margen hasta unos 76-81 $. Burry la compraría por barata y odiada; Wood y Druckenmiller la descartan porque no crece y el beneficio se frena.",
+    "a_favor": [
+     "Flujo libre de unos 1.000 M $ (8,9 % de la capitalización) y EV/EBIT de 6,6.",
+     "ROE del 27-42 % en los últimos 4 años y ROIC del 25,7 %.",
+     "Caja de 1.160 M $ sin deuda bancaria relevante; recompras del 10,4 % al año y 1.300 M $ aún autorizados."
+    ],
+    "en_contra": [
+     "Ventas del 3T −9 % y comparables de América −19 %; la CEO admite que los productos estrella quedaron anticuados.",
+     "Beneficio operativo del 3T −39 % y previsión del 4T con BPA un 35 % menor que hace un año.",
+     "El beneficio de 2026 lleva unos 1,43 $ por acción de devoluciones de aranceles que no se repetirán."
+    ],
+    "riesgos": [
+     "Que la marca siga perdiendo la moda frente a Alo, Vuori y Nike, y haya que liquidar inventario (1.990 M $) con descuentos.",
+     "Que el «año de reinicio» de 2027 se alargue con la nueva dirección.",
+     "Aranceles en sus costes de fabricación.",
+     "Volatilidad del 43 % anual y caída del 81,5 % desde el máximo de 2023."
+    ],
+    "que_cambiaria": [
+     "Un precio de unos 76-81 $: Graham, Buffett, Paramés y Damodaran verían margen.",
+     "Dos trimestres seguidos con las ventas comparables de América menos negativas y el inventario bajando.",
+     "Un plan a tres años (previsto en abril de 2027) con márgenes estables."
+    ],
+    "precio_orientativo": "Graham pagaría unos 81 $, Buffett 80 $, Paramés y Damodaran 76 $ y Pabrai 54 $. Según el análisis, la mayoría vería margen por debajo de unos 76-81 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "finales de 03-2027",
+      "que": "Resultados del 4T y del año 2026 y previsión de 2027 (fecha por confirmar)"
+     },
+     {
+      "fecha": "04-2027",
+      "que": "Plan a tres años de la nueva dirección (según analistas; por confirmar)"
+     },
+     {
+      "fecha": "1S 2027",
+      "que": "Salida del calzado"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -53.3,
+    "rentabilidad_5a_anual_pct": null,
+    "volatilidad_anual_pct": 43.3,
+    "peor_caida_5a_pct": -81.5,
+    "max_52": 225.98,
+    "min_52": 90.38
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: LULU (11-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/LULU/"
+  },
+  {
+   "nombre": "SEC: 8-K de resultados del 3T del ejercicio 2026 (8-12-2026)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001397187/000139718726000149/lulu-20261101xex991.htm"
+  },
+  {
+   "nombre": "StockAnalysis: resultados del 3T y salida del calzado",
+   "enlace": "https://stockanalysis.com/news/lulu-q3-fy2026-earnings-footwear-exit/"
+  },
+  {
+   "nombre": "FashionUnited: las ventas caen un 9 %",
+   "enlace": "https://fashionunited.com/news/business/lululemon-exits-footwear-as-third-quarter-revenue-falls-9-percent/2026120976220"
+  },
+  {
+   "nombre": "Earnings Whispers: caja e inventario del 3T",
+   "enlace": "https://www.earningswhispers.com/article/LULU/r3162"
+  },
+  {
+   "nombre": "24/7 Wall St: el peso de las devoluciones de aranceles",
+   "enlace": "https://247wallst.com/cards/lululemon-q3-2026-earnings-lulu-01m9br4kg18sa7c3qwb3ys12hp"
+  },
+  {
+   "nombre": "Stocktwits: analistas y el reinicio de 2027",
+   "enlace": "https://stocktwits.com/news-articles/markets/equity/lulu-stock-dips-overnight-analysts-see-more-pressure-ahead-as-lululemon-prepares-for-a-2027-reset/cN5ZMRKR9Dr"
+  },
+  {
+   "nombre": "Bloomberg: Heidi O'Neill, nueva CEO (22-04-2026)",
+   "enlace": "https://www.bloomberg.com/news/articles/2026-04-22/lululemon-names-former-nike-executive-o-neill-its-next-ceo"
+  },
+  {
+   "nombre": "Yahoo Finance: pacto con Chip Wilson",
+   "enlace": "https://finance.yahoo.com/markets/stocks/articles/lululemon-settles-proxy-fight-founder-121112658.html"
+  },
+  {
+   "nombre": "Trefis: múltiplos frente a rivales (29-10-2026)",
+   "enlace": "https://www.trefis.com/stock/lulu/articles2/621273/is-lululemon-stock-worth-more-than-its-competitors/2026-10-29"
+  },
+  {
+   "nombre": "Retail TouchPoints: Lululemon frente a Alo y Vuori",
+   "enlace": "https://www.retailtouchpoints.com/topics/market-news/athleisure-faceoff-how-lululemon-vuori-alo-and-fabletics-are-making-their-case-to-consumers"
+  }
+ ]
+}
