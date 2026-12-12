@@ -1,0 +1,388 @@
+{
+ "fecha": "12-12-2026",
+ "titulo": "Booking Holdings ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "BKNG",
+   "nombre": "Booking Holdings Inc.",
+   "bolsa": "Nasdaq",
+   "sector": "Consumo: viajes en internet",
+   "que_hace": "La mayor agencia de viajes en internet del mundo (Booking.com, Priceline, Agoda, Kayak, OpenTable): cobra una comisión por cada reserva de hotel, apartamento, vuelo o coche.",
+   "precio": 155.47,
+   "moneda": "USD",
+   "fecha_precio": "11-12-2026",
+   "veredicto": "EL CONSEJO SE DIVIDE",
+   "conviccion": "MEDIA",
+   "frase": "Negocio excelente a un precio que descuenta casi cero crecimiento; la duda es si los agentes de IA le recortan la comisión.",
+   "marcador": {
+    "a_favor": 4,
+    "a_la_espera": 7,
+    "en_contra": 2,
+    "nota": 56
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 70,
+     "frase": "PER de 17,3 frente a su tope de 15, liquidez de 1,33 frente a 2 y patrimonio negativo: no pasa el filtro.",
+     "razones": [
+      "PER 17,3 con BPA contable de 9,00 $ (incluye el ajuste de la FTC).",
+      "Liquidez corriente 1,33 y patrimonio de -5.578 M $: P/VC y número de Graham no valen.",
+      "A favor: beneficio los 4 años (3.058 → 5.404 M $), pero dividendo solo desde 2024."
+     ],
+     "cambiaria": "Un precio por debajo de unos 135 $ (15 veces el beneficio) y un balance más líquido.",
+     "precio_que_pagaria": 135
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Foso y dueño",
+     "voto": "A FAVOR",
+     "confianza": 60,
+     "frase": "Foso de marca y tráfico directo (≈65 %), ROIC del 55 % y flujo libre de 9.237 M $; el precio descuenta crecer un 0,8 %.",
+     "razones": [
+      "ROIC del 55,4 % y flujo libre creciente cada año (6.186 → 9.087 M $ en 2022-2025).",
+      "Tráfico directo ≈65 % según la empresa: depende menos de Google.",
+      "Valor base de 219-233 $ frente a 155,47 $; ≈6,3 % de retorno al accionista entre dividendo y recompras."
+     ],
+     "cambiaria": "EN CONTRA con pruebas de que los agentes de IA desvían reservas o recortan la comisión, o una sanción de la FTC muy superior a 1.000 M $.",
+     "precio_que_pagaria": 163
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Calidad a precio justo y evitar tonterías",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Calidad evidente (ROIC 55 %, EV/EBIT 13,7), pero no sabe predecir qué harán los agentes de IA con la comisión.",
+     "razones": [
+      "1) Agentes de IA: Google AI Mode reserva hoteles en EE. UU. desde el 27-08-2026; Bernstein avisa de presión en comisiones.",
+      "2) Regulación: ajuste de ≈900 M $ y 100 M $ provisionados por la FTC; DMA europea; eTraveli bloqueada.",
+      "3) Deuda de 19.293 M $ y viaje cíclico, con recompras de 6.440 M $ al año."
+     ],
+     "cambiaria": "A FAVOR si 2027 muestra comisión estable con más reservas desde agentes de IA; EN CONTRA si el tráfico directo baja del 60 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Contrario y flujo de caja",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Odiada sí (-29,6 % desde máximos), pero el flujo libre rinde un 7,5 % y el EV/EBIT es 13,7: aún no es ganga.",
+     "razones": [
+      "Rentabilidad del flujo libre del 7,5 %, por debajo del 10 % que busca.",
+      "Deuda manejable: intereses de 1.617 M $ frente a 9.282 M $ de beneficio operativo; recompras del 5,2 %.",
+      "Hay miedo, pero los directivos solo venden (57,5 M $ en 12 meses, agregador no oficial)."
+     ],
+     "cambiaria": "A FAVOR hacia 115 $ (flujo libre cerca del 10 %) o con compras de directivos.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Sobrevive al peor caso (caja de 17.203 M $), pero el descuento es del 17 % frente al valor prudente, no del 50 %.",
+     "razones": [
+      "Peor caso aguantable: caja de 17.203 M $ frente a deuda de 19.293 M $; el patrimonio negativo viene de recompras, no de pérdidas.",
+      "Negocio ligero: 322 M $ de inversiones frente a 9.087 M $ de flujo libre.",
+      "Pide pagar la mitad del valor base: ≈117 $."
+     ],
+     "cambiaria": "Un precio de ≈117 $ o dos trimestres seguidos con comisión estable pese a la IA.",
+     "precio_que_pagaria": 117
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor con paciencia",
+     "voto": "A FAVOR",
+     "confianza": 50,
+     "frase": "Castigada por el miedo a la IA y descontando un crecimiento del 0,8 % anual, cotiza un 17 % por debajo de su valor prudente.",
+     "razones": [
+      "155,47 $ frente a un valor prudente de 175-186 $.",
+      "Fuera de moda: -26,7 % en un año, múltiplo cerca del mínimo de cinco años; Bank of America ve exagerado el miedo a la IA.",
+      "Duda a 10 años: los agentes de IA; los directivos venden."
+     ],
+     "cambiaria": "A LA ESPERA o EN CONTRA si en 2027 caen las noches reservadas o la comisión media.",
+     "precio_que_pagaria": 160
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Robusta que dejó de ser rápida: PEG de 0,69 con el pasado, pero ≈1,7-2,2 con un 8-10 % realista.",
+     "razones": [
+      "Categoría robusta: BPA +28 % al año en 2022-2025, pero el 4T prevé reservas +2-4 %.",
+      "PER 17,3: ni barato ni caro con un crecimiento del 8-10 %.",
+      "Caja y deuda sanas; acciones -15,8 % desde 2022 por recompras."
+     ],
+     "cambiaria": "A FAVOR si el BPA vuelve a crecer más del 12 %; EN CONTRA si las reservas crecen menos del 3 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Los 15 puntos y el rumor",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Cumple 8 de 15 puntos y 7 quedan abiertos: empresa excelente, pero el recorrido frente a la IA no está probado.",
+     "razones": [
+      "Cumple: recorrido, productos nuevos (viaje conectado +20 %), márgenes al alza, plantilla satisfecha (Glassdoor 4,0-4,1), control de costes, recompras.",
+      "Abiertos: gasto en I+D sin dato, FTC y eTraveli pesan en integridad y visión.",
+      "Menos del 1 % de las noches llegan desde modelos de IA (PYMNTS)."
+     ],
+     "cambiaria": "A FAVOR si la IA propia mantiene el tráfico directo cerca del 65 % y la FTC se cierra sin más ajustes.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "Booking usa la IA, no la lidera: crece ≈8-10 % y puede quedar intermediada por agentes ajenos.",
+     "razones": [
+      "Reservas +10 % en el 3T 2026 y +2-4 % previsto en el 4T: lejos del 15 %.",
+      "Mercado de viajes en internet que crece un 6-9 % al año.",
+      "La IA, por ahora, juega en contra: Google AI Mode y Meta Muse."
+     ],
+     "cambiaria": "A LA ESPERA si el viaje conectado y los pagos llevan el crecimiento por encima del 15 %; A FAVOR si Booking controla el agente de viaje.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Liquidez y momento",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Las noches pasan de +7 % a +1-3 % previsto en el 4T, pero el precio ya descuenta un 0,8 % de crecimiento.",
+     "razones": [
+      "Noches +5 % (2T), +7 % (3T) y +1-3 % previsto (4T), con EBITDA ajustado plano en el 4T.",
+      "BPA ajustado del 3T 4,66 $ (+17 %), por encima de lo esperado.",
+      "Cerca del mínimo de 52 semanas (143,55 $), pero sin cambio de tendencia."
+     ],
+     "cambiaria": "A FAVOR si el 4T supera +3 % en noches y 2027 vuelve a +6-8 %; EN CONTRA si el 1T de 2027 baja de +1 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "Negocio dominante: ROIC del 55 %, 7,5 % de rentabilidad del flujo libre y 6,3 % de retorno total al accionista.",
+     "razones": [
+      "Sencilla y con caja: inversión de 322 M $ y flujo libre por encima del beneficio cada año.",
+      "Palanca: quedan 12.400 M $ de un programa de recompra de 20.000 M $ (10-Q del 3T 2026); con el precio hundido, cada dólar recompra más.",
+      "PER ≈16 frente a ≈12 de Expedia: prima moderada."
+     ],
+     "cambiaria": "EN CONTRA si la FTC o la UE limitan las comisiones o se confirma que la IA desvía tráfico.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Antifrágil y colas",
+     "voto": "A LA ESPERA",
+     "confianza": 58,
+     "frase": "Robusta, no antifrágil: la caja cubre casi toda la deuda, pero el patrimonio es -5.578 M $ y hay frentes regulatorios.",
+     "razones": [
+      "Caja de 17.203 M $ frente a deuda de 19.293 M $; flujo libre que cubre los intereses varias veces.",
+      "Volatilidad del 37 % y peor caída del 37,2 % en 2022.",
+      "Investigación de la UE (Ley de Servicios Digitales) desde el 21-10-2026, con multa posible de hasta el 6 % de la facturación; FTC; dependencia de Google."
+     ],
+     "cambiaria": "A FAVOR si la deuda baja con claridad bajo la caja y el tráfico directo aguanta sin multas grandes.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A FAVOR",
+     "confianza": 60,
+     "frase": "A 155,47 $ el mercado paga un crecimiento del 0,8-1,5 % anual; el flujo libre creció casi un 14 % anual en 2022-2025.",
+     "razones": [
+      "Valor de 175 / 219 / 274 $ tras restar ≈570 M $ al año de pago en acciones; margen del 29 % sobre el base.",
+      "El precio exige ≈1,5 % anual frente a un 13,7 % histórico.",
+      "El riesgo de la IA queda recogido en el caso prudente, que también supera el precio."
+     ],
+     "cambiaria": "A LA ESPERA o EN CONTRA si las reservas crecen por debajo del 2 % de forma sostenida o baja la comisión media.",
+     "precio_que_pagaria": 165
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (12 meses, contable)",
+     "valor": "17,3",
+     "explicacion": "años de beneficio que pagas",
+     "pide": "15 como mucho",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROIC",
+     "valor": "55,4 %",
+     "explicacion": "rentabilidad del capital invertido",
+     "pide": "más del 12 %",
+     "quien": "Munger",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "7,5 %",
+     "explicacion": "flujo libre frente a lo que pagas",
+     "pide": "8 % o más",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "EV/EBIT",
+     "valor": "13,7",
+     "explicacion": "precio de toda la empresa frente a su beneficio operativo",
+     "pide": "10 o menos",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Recompras + dividendo",
+     "valor": "5,2 % + 1,1 %",
+     "explicacion": "lo que devuelve al accionista cada año",
+     "pide": "alto",
+     "quien": "Ackman",
+     "cumple": true
+    },
+    {
+     "que": "Patrimonio",
+     "valor": "-5.578 M $",
+     "explicacion": "lo que es de los accionistas en libros",
+     "pide": "positivo",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Liquidez corriente",
+     "valor": "1,33",
+     "explicacion": "activo corriente frente a deudas a corto",
+     "pide": "2 o más",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento de reservas",
+     "valor": "+10 % (3T); +2-4 % previsto (4T)",
+     "explicacion": "cuánto crece el negocio",
+     "pide": "15 % o más",
+     "quien": "Wood",
+     "cumple": false
+    },
+    {
+     "que": "PEG",
+     "valor": "0,69 (≈1,7-2,2 con un 8-10 %)",
+     "explicacion": "PER frente al crecimiento",
+     "pide": "1 o menos",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "0,8-1,5 % al año",
+     "explicacion": "flujo libre que justifica el precio",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": true
+    },
+    {
+     "que": "Valor base (DCF)",
+     "valor": "219 $ (margen 29 %)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": true
+    }
+   ],
+   "valor": {
+    "prudente": 175,
+    "base": 219,
+    "optimista": 274,
+    "margen_pct": 29,
+    "supuestos": "Flujo libre de 12 meses de 9.237 M $ menos ≈570 M $ de pago en acciones (427 M $ en 9 meses de 2026, 10-Q) = ≈8.670 M $; crece un 4 / 8 / 12 % durante 5 años y luego un 2 %; descuento del 9 %. Sin restar el pago en acciones, el script da 186 / 233 / 292 $. El precio descuenta un crecimiento del 0,8 % anual (≈1,5 % tras el pago en acciones).",
+    "crecimiento_que_descuenta_pct": 1.5
+   },
+   "gestor": {
+    "razonado": "Nadie discute la calidad: ROIC del 55 %, flujo libre creciente cada año y un 6 % anual devuelto al accionista. Tras caer un 27 % por el miedo a los agentes de IA, el precio descuenta un crecimiento de apenas el 1 % anual frente al 14 % histórico del flujo libre: Buffett, Paramés, Ackman y Damodaran entrarían ya (hasta 160-165 $). Siete esperan porque el 4T se frena (noches +1-3 %), la FTC y la UE abren frentes y nadie sabe aún cuánto morderán los agentes de IA en la comisión; Graham y Wood la descartan por balance y por crecimiento.",
+    "a_favor": [
+     "Flujo libre de 9.237 M $ en 12 meses (7,5 % de la capitalización), creciendo cada año desde 2022.",
+     "ROIC del 55 % y tráfico directo cercano al 65 %.",
+     "Recompras del 5,2 % al año, con 12.400 M $ aún autorizados, más dividendo del 1,1 %."
+    ],
+    "en_contra": [
+     "Previsión del 4T 2026 de noches +1-3 % y reservas +2-4 %: se frena.",
+     "Patrimonio negativo y deuda de 19.293 M $.",
+     "Ajuste de ≈900 M $ por la FTC, investigación de la UE y compra de eTraveli bloqueada."
+    ],
+    "riesgos": [
+     "Agentes de IA (Google AI Mode, Meta Muse) que reserven sin pasar por Booking o rebajen la comisión.",
+     "Regulación: FTC en EE. UU.; DMA y Ley de Servicios Digitales en la UE (multa de hasta el 6 % de la facturación).",
+     "Un golpe al viaje (crisis, conflictos, pandemia) con el balance apalancado por las recompras.",
+     "Volatilidad del 37 % anual."
+    ],
+    "que_cambiaria": [
+     "Un precio por debajo de unos 135-140 $: casi todo el consejo vería margen.",
+     "Que el 4T supere la previsión y 2027 vuelva a crecer un 6-8 % en noches con la comisión estable.",
+     "Un acuerdo con la FTC sin pagos adicionales relevantes."
+    ],
+    "precio_orientativo": "Buffett, Paramés y Damodaran entrarían hasta 160-165 $; por debajo de unos 135-140 $ la mayoría del consejo vería margen de seguridad (dato del análisis, no un consejo).",
+    "hitos": [
+     {
+      "fecha": "02-2027",
+      "que": "Resultados del 4T y del año 2026 y previsión de 2027 (fecha por confirmar)"
+     },
+     {
+      "fecha": "2027",
+      "que": "Acuerdo o pleito con la FTC e investigación de la UE"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -26.7,
+    "rentabilidad_5a_anual_pct": null,
+    "volatilidad_anual_pct": 37.3,
+    "peor_caida_5a_pct": -37.2,
+    "max_52": 220.81,
+    "min_52": 143.55
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: BKNG (11-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/BKNG/"
+  },
+  {
+   "nombre": "Booking Holdings: resultados del 3T 2026 (03-11-2026)",
+   "enlace": "https://s25.q4cdn.com/383369491/files/content_files/BKNG-Q3-2026-Earnings-Release.pdf"
+  },
+  {
+   "nombre": "SEC: 10-Q del 3T 2026 (pago en acciones y recompras)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001075531/000107553126000045/bkng-20260930.htm"
+  },
+  {
+   "nombre": "CNBC: Guggenheim y la IA en los viajes (08-12-2026)",
+   "enlace": "https://www.cnbc.com/2026/12/08/booking-holdings-guggenheim-ai-travel.html"
+  },
+  {
+   "nombre": "Skift: el golpe de la FTC (03-11-2026)",
+   "enlace": "https://skift.com/2026/11/03/booking-takes-1-billion-hit-over-possible-ftc-settlement-sees-mixed-travel-market/"
+  },
+  {
+   "nombre": "Euronews: la UE investiga a Booking.com (21-10-2026)",
+   "enlace": "https://www.euronews.com/2026/10/21/eu-probes-whether-bookingcom-is-doing-enough-to-tackle-fake-listings-and-phishing-scams"
+  },
+  {
+   "nombre": "Investing.com: diapositivas del 3T 2026",
+   "enlace": "https://www.investing.com/news/company-news/booking-holdings-q3-2026-slides-room-night-growth-accelerates-to-7-93CH-4996849"
+  },
+  {
+   "nombre": "Benzinga: hoteles, agencias y agentes de IA",
+   "enlace": "https://www.benzinga.com/markets/equities/26/10/62510064/hotel-stocks-ai-agents-marriott-booking-expedia"
+  },
+  {
+   "nombre": "Bank of America: riesgos de IA exagerados (Investing.com)",
+   "enlace": "https://ng.investing.com/news/stock-market-news/booking-upgraded-at-bank-of-america-as-ai-risks-are-overdone-2224662"
+  }
+ ]
+}
