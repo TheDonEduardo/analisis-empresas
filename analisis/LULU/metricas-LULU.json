@@ -1,0 +1,119 @@
+{
+ "ticker": "LULU",
+ "nombre": "lululemon athletica inc.",
+ "precio": 95.68,
+ "moneda": "USD",
+ "fecha_precio": "11-12-2026 21:00",
+ "ultimo_ejercicio": "2026-01-31",
+ "banco": false,
+ "descuento_pct": 10.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Resultados del 3T del ejercicio 2026 (cerrado el 1-11-2026, publicados el 8-12-2026; stockanalysis.com, fashionunited.com, earningswhispers.com): ventas 2.343 M $ (-9 %), beneficio operativo 266,2 M $ (-39 %), BPA 1,74 $ con 0,56 $ de devoluciones de aranceles. Previsión del año 2026: ventas 10.260-10.360 M $ (-7/-8 %), BPA 9,34-9,59 $; 4T: ventas -14/-17 %, BPA 3,03-3,29 $. 2027 será un 'año de reinicio'; no esperan volver a crecer hasta después de 2027. Beneficio = previsión del año ≈9,4 $ × 118 M acciones ≈ 1.100 M $ (incluye devoluciones de aranceles, por eso redondeado a la baja). Acciones: 121,6 M al 31-1-2026 menos recompras (2,6 M en el 3T según una fuente); 118 M es una estimación sin dato exacto. Flujo libre: 12 meses a julio 1.354 M $, ejercicio 2025 922 M $; se usa 1.000 M $. EBIT 12m: 1.979 M $ a julio, cambiando el 3T (436 → 266) ≈ 1.810 M $. Deuda neta: deuda de Yahoo 1.798 M $ (casi todo arrendamientos de tiendas) menos caja de 1.160 M $ a 1-11-2026 ≈ 640 M $; sin deuda financiera relevante. Crecimiento 3 % por el año de reinicio. Descuento 10 % (marca de moda en caída)."
+ ],
+ "capitalizacion": 11290240000.0,
+ "per": 10.3,
+ "bpa": 9.322,
+ "p_vc": 2.28,
+ "vc_por_accion": 42.05,
+ "roe_pct": 34.0,
+ "roe_historico_pct": [
+  27.1,
+  36.6,
+  42.0,
+  31.8
+ ],
+ "roic_pct": 25.7,
+ "anos": [],
+ "crec_beneficio_anual_pct": 22.7,
+ "cambio_acciones_pct": -4.5,
+ "crec_bpa_anual_pct": 24.6,
+ "peg": 0.42,
+ "deuda_neta": 640000000,
+ "deuda_sobre_patrimonio": 0.36,
+ "liquidez_corriente": 2.26,
+ "ncav_por_accion": 6.51,
+ "rentab_fcf_pct": 8.9,
+ "ev_ebit": 6.6,
+ "fcf_sobre_beneficio_pct": [
+  38.3,
+  106.1,
+  87.3,
+  58.4
+ ],
+ "recompras_pct": 10.4,
+ "numero_graham": 93.91,
+ "margen_graham_pct": -1.9,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 3.0,
+   "optimista": 7.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 10.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 0.8,
+ "valor_por_accion": {
+  "prudente": 91.38,
+  "base": 108.72,
+  "optimista": 136.56
+ },
+ "margen_seguridad_pct": 12.0,
+ "precio_con_margen_30": 76.1,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -53.3,
+  "rentabilidad_3a_pct": -80.5,
+  "rentabilidad_3a_anual_pct": -42.0,
+  "volatilidad_anual_pct": 43.3,
+  "peor_caida_5a_pct": -81.5,
+  "peor_caida_5a_desde_hasta": "25-12-2023 → 28-09-2026"
+ },
+ "rango_52_semanas": [
+  90.38,
+  225.98
+ ],
+ "desde_maximo_52s_pct": -57.7,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-07-31",
+   "valor": 370905000.0
+  },
+  {
+   "fecha": "2025-10-31",
+   "valor": 306835000.0
+  },
+  {
+   "fecha": "2026-01-31",
+   "valor": 586871000.0
+  },
+  {
+   "fecha": "2026-04-30",
+   "valor": 195048000.0
+  },
+  {
+   "fecha": "2026-07-31",
+   "valor": 329223000.0
+  }
+ ]
+}
