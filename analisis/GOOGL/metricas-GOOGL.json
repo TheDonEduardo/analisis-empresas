@@ -1,0 +1,120 @@
+{
+ "ticker": "GOOGL",
+ "nombre": "Alphabet Inc.",
+ "precio": 268.85,
+ "moneda": "USD",
+ "fecha_precio": "11-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Beneficio contable de 12 meses a 30-09-2026: 235.310 M $ (Yahoo), inflado por plusvalías no realizadas de participadas (98.000 M $ de ganancia neta en acciones solo en el 2T 2026, nota de prensa). Se usa el beneficio operativo de 12 meses (156.976 M $) después de un impuesto del 17 % ≈ 130.300 M $. El flujo libre real de 12 meses es de solo 19.747 M $ porque la inversión en centros de datos se ha disparado (51.400 M $ en el 3T 2026); aquí se usa como flujo «de dueño» el beneficio normalizado (supone que la inversión acabará pareciéndose a la amortización): el DCF es optimista y hay que leerlo con eso en mente. Crecimiento del 10 %: ingresos +25 % en el 3T 2026 y Cloud +103 %, pero la búsqueda madura."
+ ],
+ "capitalizacion": 3249858800000.0,
+ "per": 24.9,
+ "bpa": 10.779,
+ "p_vc": 7.83,
+ "vc_por_accion": 34.35,
+ "roe_pct": 35.7,
+ "roe_historico_pct": [
+  23.4,
+  26.0,
+  30.8,
+  31.8
+ ],
+ "roic_pct": 28.3,
+ "anos": [],
+ "crec_beneficio_anual_pct": 30.1,
+ "cambio_acciones_pct": -5.9,
+ "crec_bpa_anual_pct": 32.8,
+ "peg": 1.0,
+ "deuda_neta": -67552000000.0,
+ "deuda_sobre_patrimonio": 0.14,
+ "liquidez_corriente": 2.01,
+ "rentab_fcf_pct": 4.0,
+ "ev_ebit": 20.3,
+ "fcf_sobre_beneficio_pct": [
+  100.1,
+  94.2,
+  72.7,
+  55.4
+ ],
+ "rentab_dividendo_pct": 0.3,
+ "pay_out_pct": 7.6,
+ "recompras_pct": 1.4,
+ "numero_graham": 91.28,
+ "margen_graham_pct": -194.5,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 6.0,
+   "base": 10.0,
+   "optimista": 14.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 11.3,
+ "valor_por_accion": {
+  "prudente": 202.12,
+  "base": 250.86,
+  "optimista": 310.77
+ },
+ "margen_seguridad_pct": -7.2,
+ "precio_con_margen_30": 175.6,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -13.1,
+  "rentabilidad_3a_pct": 102.8,
+  "rentabilidad_3a_anual_pct": 26.6,
+  "volatilidad_anual_pct": 36.4,
+  "peor_caida_5a_pct": -41.1,
+  "peor_caida_5a_desde_hasta": "20-12-2021 → 31-10-2022"
+ },
+ "rango_52_semanas": [
+  262.07,
+  408.61
+ ],
+ "desde_maximo_52s_pct": -34.2,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 34979000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 34455000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 62578000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 112107000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 26170000000.0
+  }
+ ]
+}
