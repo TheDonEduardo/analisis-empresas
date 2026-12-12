@@ -1,0 +1,400 @@
+{
+ "fecha": "12-12-2026",
+ "titulo": "Alphabet ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "GOOGL",
+   "nombre": "Alphabet Inc. (clase A)",
+   "bolsa": "Nasdaq",
+   "sector": "Comunicación: buscador, publicidad digital, nube e IA",
+   "que_hace": "Dueña de Google (buscador, YouTube, Android, Chrome), Google Cloud y los chips TPU, el modelo de IA Gemini y Waymo (coches sin conductor). Gana casi todo su dinero con publicidad.",
+   "precio": 268.85,
+   "moneda": "USD",
+   "fecha_precio": "11-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "MEDIA",
+   "frase": "Negocio dominante con caja neta, pero la inversión en IA se come el flujo libre y el precio ya cuenta con que rinda.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 9,
+    "en_contra": 3,
+    "nota": 41
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 90,
+     "frase": "Paga 268,85 $ por algo que su número de Graham valora en 91,28 $: precio de esperanza, no de resultados.",
+     "razones": [
+      "PER (precio entre beneficio) de 24,9 frente al máximo de 15, y P/VC (precio entre valor contable) de 7,83 frente a 1,5; el producto es 195, y el tope de Graham es 22,5 (metricas-GOOGL.json, 11-12-2026).",
+      "Número de Graham (máximo que pagaría) de 91,28 $: el precio está un 194 % por encima. Solo sale 24,9 usando el beneficio operativo, porque el contable de 235.310 M $ está inflado por plusvalías no realizadas (ficha, 8-K 2T 2026).",
+      "Lo que sí cumple: beneficio los 4 años, liquidez de 2,01 y deuda/patrimonio de 0,14. Lo que no: el dividendo es de solo 0,3 % y el flujo libre de 12 meses es de 19.747 M $ (0,6 % del precio), con -9.100 M $ en el 3T 2026."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA por debajo de unos 175 $ (valor base del DCF con margen del 30 %), y a A FAVOR solo cerca de su número de Graham. Para eso tendrían que bajar el PER y el P/VC, o subir mucho el beneficio demostrado.",
+     "precio_que_pagaria": 91.28
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Foso y precio frente a valor",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Negocio magnífico (ROE 35,7 %, caja neta de 67.500 M $) a 268,85 $, pero con flujo libre de solo 0,6 %.",
+     "razones": [
+      "Foso y rentabilidad: el ROE (beneficio entre patrimonio) fue 23,4, 26,0, 30,8 y 31,8 % en 2022-2025, y 35,7 % en el último dato. El ROIC (rentabilidad del capital invertido) es del 28,3 %. Es la rentabilidad estable y creciente que busca este método (metricas-GOOGL.json). Los datos oficiales no dan cuota de mercado exacta. El buscador sigue creciendo: ingresos de búsqueda +12 % a 63.300 M $ y consultas en máximo de 5 años según Pichai (resumen del 3T 2026 de 9to5google.com, sin verificar en el 8-K).",
+      "Disciplina con el capital: el flujo libre cayó de 73.266 M $ en 2025 a 19.747 M $ en 12 meses. La inversión (capex) fue de 91.447 M $ en 2025 y la previsión de 2026 es de 195.000-205.000 M $ (previsión ratificada en el 3T, según prensa; la ficha cita 175-185.000 M $ en febrero, sin confirmar en nota oficial). Crear valor depende de que Cloud (+103 %, 30.700 M $ en el 3T, 8-K de la SEC) rinda lo que cuesta. Aún no se ve en el flujo libre. Las recompras, de 45.700 M $ en 2025, habrían caído a 0 $ en 9 meses de 2026 (un solo rastreador, sin confirmar); además hay un 1,4 % de recompras según la ficha. La dirección (Pichai de consejero delegado, Ashkenazi de directora financiera, según la prensa de resultados) reparte menos caja a los dueños.",
+      "Precio frente a valor: el DCF (flujos descontados) con flujo «de dueño» da 202-311 $ (base 250,9 $, margen -7,2 %). Con el flujo libre prudente da 148-211 $. Para justificar el precio hacen falta 90.000 M $ creciendo un 18,5 % al año. Una empresa maravillosa a precio justo, no con margen; hoy está algo cara."
+     ],
+     "cambiaria": "Entraría si el precio bajara a unos 200-210 $ (cerca del valor prudente del DCF), o si el flujo libre se recuperara hacia 90.000 M $ con la inversión ya rindiendo. Saldría de A LA ESPERA hacia EN CONTRA si el buscador pierde ingresos por la IA.",
+     "precio_que_pagaria": 205
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Calidad que salta a la vista (ROIC 28,3 %), pero el flujo libre de 19.747 M $ obliga a ver antes cómo se hunde.",
+     "razones": [
+      "Cosa 1 que la hundiría: la IA erosiona el buscador. Hay datos cruzados: BrightEdge cifra los AI Overviews en ~48 % de las consultas y los clics caen cerca de un 30 %, mientras que la cuota de EE. UU. de Google bajó de 87,3 % a 84,2 % (WebFX), y Fast Company, citando BrightEdge, ve una cuota estable. Búsqueda +12 % y consultas en máximo de 5 años (resumen del 3T). Fuentes de calidad desigual: sin confirmar.",
+      "Cosa 2: la apuesta gigante en IA no rinde. Capex de 51.400 M $ solo en el 3T 2026, flujo libre de -9.100 M $ y, según la prensa, previsión de subir mucho más en 2027 (cifra superior a 300.000 M $ solo en un medio: sin confirmar). La deuda total subió de 22.574 a 59.291 M $ entre 2024 y 2025 (metricas-GOOGL.json).",
+      "Cosa 3: regulación. La sentencia de remedios de Mehta (2-9-2025) prohibió acuerdos de exclusividad y obliga a compartir datos, pero no a vender Chrome; Brinkema rechazó la venta de AdX. El Departamento de Justicia sigue recurriendo (resumen de prensa; remedios de 2026 sin dato verificado). Con esto, el negocio es excelente pero el precio exige creer en el retorno de la IA: a este precio, al montón de «demasiado difícil» hasta ver el flujo libre."
+     ],
+     "cambiaria": "Votaría A FAVOR si el flujo libre vuelve a superar los 70.000 M $ con Cloud creciendo, o si el precio cae a un nivel que no exija creer en ello. Pasaría a EN CONTRA si el buscador pierde ingresos reales (no solo clics) o la deuda sigue subiendo para sostener la inversión.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Flujo libre barato",
+     "voto": "EN CONTRA",
+     "confianza": 70,
+     "frase": "El flujo libre real rinde un 0,6 % y el EV/EBIT es 20,3: esto no es una ganga, aunque la acción haya caído un 34 %.",
+     "razones": [
+      "Flujo libre real de 12 meses: 19.747 M $ sobre 3,25 billones de capitalización = 0,6 %. Su listón de «muy atractivo» es más del 10 % (metricas-GOOGL.json, Yahoo, 11-12-2026).",
+      "EV/EBIT (valor de empresa entre beneficio operativo) de 20,3 frente a menos de 8, que sería territorio de ganga. Incluso con el flujo «de dueño» normalizado (supone que la inversión se parecerá a la amortización) rinde solo un 4,0 % (ficha, metricas.py).",
+      "Burbuja de IA: capex de 91.447 M $ en 2025 (Yahoo) y 51.400 M $ solo en el 3T 2026, con flujo libre del trimestre de unos -9.070 M $ (aiweekly.co, 28-10-2026). La previsión de 195.000-205.000 M $ para 2026 y el «aumento significativo» en 2027 salen de un medio secundario; sin confirmar en la nota oficial de la SEC, así que no cuenta para el voto. Lo que sí cuenta: la ficha cifra la previsión oficial de febrero en 175.000-185.000 M $. Con capex así, el flujo libre no sale."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA o A FAVOR si el flujo libre real de 12 meses superara el 5-6 % de la capitalización (precio mucho más bajo o capex menor), o si el EV/EBIT bajara de 12.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "Sobrevive al peor caso, con 67.500 M $ de caja neta, pero cotiza un 33 % por encima de su valor prudente de 202 $.",
+     "razones": [
+      "Peor caso: aunque la IA hunda el buscador, hay caja e inversiones a corto de 126.843 M $ frente a 59.291 M $ de deuda (caja neta ≈67.500 M $), deuda/patrimonio de 0,14 y ROIC (rentabilidad del capital invertido) del 28,3 % (ficha, Yahoo a 31-12-2025). Aguanta, pero Cloud (+103 %, 8-K 3T 2026, SEC) y TPU no cubren por sí solos un buscador herido.",
+      "Margen de seguridad: valor base 250,9 $ y prudente 202,1 $ frente a un precio de 268,85 $; margen de -7,2 % sobre el base (metricas.py). Ese DCF usa el flujo «de dueño», que es optimista. Con el flujo libre más prudente de la ficha (60.000-90.000 M $ creciendo un 10-15 %) el valor baja a 148-211 $.",
+      "Sencillez y capital: ya no es un negocio que crezca sin invertir. El capex pasó de 32.251 M $ (2023) a 91.447 M $ (2025) y el flujo libre cayó a 19.747 M $ en 12 meses. Piper Sandler mantiene sobreponderar con objetivo de 342 $ (GuruFocus), pero él pide el descuento, no el consenso."
+     ],
+     "cambiaria": "Entraría si el precio bajara hacia 150 $ (un 60 % del valor base), o si el flujo libre real volviera a superar los 70.000 M $ con el capex estabilizado. Pasaría a EN CONTRA si el capex de 2027 supera los 300.000 M $ sin ingresos que lo respalden.",
+     "precio_que_pagaria": 150
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente a 10 años",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Negocio sano y castigado (-34 % desde máximos), pero el precio de 268,85 $ queda por encima del valor prudente de 202 $.",
+     "razones": [
+      "Valor frente a precio: valor prudente de 202,1 $ y base de 250,9 $ contra 268,85 $ (metricas-GOOGL.json). Hoy se paga más que el escenario prudente, así que no hay descuento.",
+      "Negocio y balance: ROE (rentabilidad sobre el patrimonio) del 35,7 % y subiendo cada año (23,4, 26,0, 30,8, 31,8 %), caja neta ≈67.500 M $ y ventaja de escala en buscador, nube y chips propios (ficha, Yahoo). Se compra más del 1 % anual en recompras (-5,9 % de acciones desde 2022), aunque con un rendimiento por dividendo de solo el 0,3 %.",
+      "Moda y 10 años: ya no es la favorita (1 año -13,1 %; 262-408 $ en 52 semanas), lo que le gusta. Pero el desenlace a 10 años depende de si la IA erosiona el buscador y de si una inversión de unos 200.000 M $ al año rinde; eso no se puede dar por hecho hoy. La acción subió un 26,6 % anual en 3 años, así que tampoco está en mínimos de verdad."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si el precio bajara hacia 185-200 $ (por debajo de su valor prudente) con el buscador creciendo. Pasaría a EN CONTRA si los ingresos del buscador cayeran de forma sostenida.",
+     "precio_que_pagaria": 185
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A LA ESPERA",
+     "confianza": 58,
+     "frase": "Crecimiento rápido con activos escondidos, pero con PER 24,9 y flujo libre de 19.747 M $ el precio no es una ganga.",
+     "razones": [
+      "Categoría: crecimiento rápido en Cloud (+103 %, 30.700 M $ en el 3T 2026) y robusta en el buscador (+12 %). Waymo se valoró en 126.000 M $ en febrero de 2026 (Yahoo Finance, aviso de la web) y hay participadas que la ficha cifra en una ganancia de 98.000 M $ en el 2T 2026 (8-K de la SEC). El crecimiento es de verdad.",
+      "PEG 1,0 según metricas-GOOGL.json, pero con el crecimiento recortado al 25 %. Con un 12-15 % realista, la ficha lo deja en 1,7-2,1: justo, no barato. El PER de 24,9 usa el beneficio operativo; con el contable saldría 13,8, pero está inflado por plusvalías.",
+      "Poca deuda (caja neta ≈67.500 M $, deuda/patrimonio 0,14), pero el flujo libre real de 12 meses es de solo 19.747 M $ (0,6 % de rentabilidad) y fue de -9.100 M $ en el 3T por una inversión de 51.400 M $ (datastudios.org, tercero)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si el flujo libre se recupera con el capex estable (PEG real por debajo de 1,5), o si cae a unos 200 $ (el escenario prudente del DCF). Pasaría a EN CONTRA si Cloud se frena por debajo del 40 % con la inversión al alza.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Los 15 puntos de calidad",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Cumple con claridad 6 de 15 puntos; el margen de Cloud pasó del 23,7 % al 36,2 %, pero faltan datos de dirección.",
+     "razones": [
+      "Cumplen: mercado con recorrido (Gemini app con 1.000 M de usuarios; Cloud +103 %), productos nuevos (Gemini, TPU, Waymo), I+D de 61.087 M $ en 2025 (+23,8 % frente a 2024; metricas/empresa JSON), márgenes altos y al alza (beneficio operativo del 3T 2026 de 40.576 M $, +30 %; margen de Cloud 36,2 % frente a 23,7 %, según resultados del 3T citados por 9to5google), y sin dilución (acciones -5,9 % desde 2022). A medias: plantilla (Glassdoor 4,4 sobre 5 con 48.462 opiniones, pero con quejas de despidos, reorganizaciones y carga de trabajo; reseñas de abril-junio de 2026), visión a largo plazo (inversión de 175.000-205.000 M $ en 2026, con cifra por confirmar) y sinceridad de la dirección (polémica del 11-12-2026 sobre IA y armas, aún sin confirmar).",
+      "Sin dato suficiente: red comercial, relaciones con directivos, profundidad de la dirección, control de costes, ventajas específicas del sector y honradez. No se encontró información de clientes de Cloud ni de Gemini Enterprise. Con 6 puntos claros no llega a los 10 de 15 que exige para votar A FAVOR.",
+      "Fisher no regatea el precio por una empresa extraordinaria, y este se acerca al mínimo de 52 semanas (268,85 $ frente a 262,07 $, -34 % desde el máximo). Lo que le frena es la información incompleta y que el flujo libre (19.747 M $ en 12 meses) dependa de que la inversión en IA rinda."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si, tras estudiar a clientes de Cloud y a la dirección, se confirman 10 puntos o más. Pasaría a EN CONTRA si la polémica de IA y armas se confirma como fallo de gobierno o si hay fuga de ingenieros clave.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A FAVOR",
+     "confianza": 68,
+     "frase": "Cloud crece un 103 % y Gemini llega a 1.000 M de usuarios: la IA juega a favor, con el buscador como riesgo.",
+     "razones": [
+      "A favor: Google Cloud ingresó 30.700 M $ en el 3T 2026 (+103 %, con ventas de TPU; 8-K de la SEC). Los ingresos totales subieron un 25 %. La cartera de pedidos de Cloud sería de 561.000 M $ (solo fuentes secundarias, sin confirmar con la empresa). Gemini tiene 1.000 M de usuarios (9to5google).",
+      "Waymo es una apuesta de plataforma: unos 500.000 viajes de pago a la semana en marzo, con objetivo de más de 1 millón a finales de 2026, y 126.000 M $ de valoración en la ronda de febrero (TechCrunch, Bloomberg, Yahoo Finance). No se confirma si se ha alcanzado el millón.",
+      "En contra: el buscador (la mayor parte del beneficio) crece un 12 % pero puede perder frente a chatbots y agentes, la inversión se come el flujo libre (capex de 51.400 M $ en el 3T) y el tamaño del mercado de IA a futuro queda sin dato verificado: no se contrastó ninguna cifra de analistas."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si el crecimiento de Cloud baja del 50 % o si el buscador empieza a perder ingresos. Pasaría a A FAVOR con más confianza si Waymo supera el millón de viajes semanales y los TPU se venden fuera con margen.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Hacia dónde va el beneficio",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Ingresos +25 % y Cloud +103 %, pero el beneficio operativo se frena (40.770 a 40.576 M $) y el flujo libre del 3T fue negativo.",
+     "razones": [
+      "Tendencia mixta: el beneficio operativo (de explotación) pasó de 31.228 M $ (3T 2025) a 40.576 M $ (3T 2026), +30 %, pero lleva dos trimestres planos (40.770 y 40.576 M $). Los ingresos suben un 25 % y Cloud un 103 % hasta 30.700 M $ (8-K del 3T 2026; empresa-GOOGL.json). La aceleración está en ventas, no aún en beneficio ni en caja.",
+      "El entorno empeora el flujo de caja: la empresa dijo que el capex 'aumentará significativamente' en 2027 y detallará más en el 4T. La guía de 2026 de 195.000-205.000 M $ y la cifra de más de 300.000 M $ para 2027 salen de medios secundarios: sin confirmar (aiweekly.co, quartr.com). Tras los resultados la acción cayó entre un 3 % y un 6 % (ny1.com). Tipos de interés y gasto en IA del sector: sin dato verificado aquí.",
+      "Precio frente a tendencia: está un 34 % bajo el máximo (268,85 $ frente a 408,61 $) y descuenta un 11,3 % anual de crecimiento (DCF al revés, metricas-GOOGL.json). Hay recorrido si la IA rinde, pero Piper Sandler rebajó el objetivo a 342 $ (+27 %) y el DCF base da 250,9 $, por debajo del precio: la asimetría no es clara."
+     ],
+     "cambiaria": "A FAVOR si el beneficio operativo volviera a acelerarse, el flujo libre del 4T fuera positivo y la guía de capex de 2027 (que aún no consta oficialmente) fuera asumible. EN CONTRA si el beneficio operativo cayera por debajo de 40.000 M $, o el capex subiera mucho sin que Cloud mantuviera su ritmo.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, dominante y con caja",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Dominante y con caja neta de 67.500 M $, pero ya no es predecible: el flujo libre cayó a 19.747 M $ en 12 meses.",
+     "razones": [
+      "Dominio y balance: ROIC del 28,3 %, caja neta de unos 67.500 M $ y deuda/patrimonio de 0,14 (metricas-GOOGL.json). Es dominante, pero ya no es sencilla (buscador, nube, chips, IA, coches sin conductor) ni predecible por la IA y las sentencias antimonopolio.",
+      "La caja desapareció: el flujo libre sobre beneficio bajó del 100,1 % al 55,4 % en cuatro años y el trimestre de septiembre de 2026 fue de unos -9.100 M $ (ficha; datastudios.org). Las recompras bajaron de 62.222 M $ (2024) a 45.709 M $ (2025).",
+      "Palancas posibles: disciplina de inversión (la más importante), recompras y dividendo (solo 0,3 %), y mostrar el valor de Waymo (126.000 M $ en la ronda de febrero de 2026, según Waymo y Bloomberg) y de Cloud. Sin dato de que la dirección vaya a separar nada."
+     ],
+     "cambiaria": "Una señal clara de tope a la inversión y flujo libre recuperándose, o un precio claramente más bajo con la caja volviendo. Pasaría a A FAVOR si hay plan de separar Cloud o Waymo.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Lo que no se rompe",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Balance robusto (caja neta ≈67.500 M $), pero el flujo libre real cayó a 19.747 M $ por una inversión gigante: robusta, no antifrágil.",
+     "razones": [
+      "Balance sólido: caja neta ≈67.500 M $, deuda/patrimonio 0,14, liquidez 2,01 y 'efecto Lindy' (sobrevivir décadas) a favor. Pero la deuda subió de 22.574 a 59.291 M $ en 2025 (metricas-GOOGL.json, empresa-GOOGL.json).",
+      "Fragilidad por apuesta: el capex (inversión en centros de datos) fue 91.447 M $ en 2025 y 51.400 M $ solo en el 3T 2026. Con ese gasto, el flujo libre de 12 meses es 19.747 M $ (0,6 % de la capitalización) y el 3T fue de ≈-9.100 M $ (8-K del 3T 2026 y datastudios.org). Si la IA no rinde, ese gasto no se recupera.",
+      "Historial de golpes: volatilidad del 36,4 % anual, peor caída del -41,1 % (2021-2022) y hoy -34 % desde el máximo de 52 semanas (metricas-GOOGL.json). Los 98.000 M $ de plusvalías en participadas (2T 2026) pueden revertirse: un medio cita una pérdida de 8.700 M $ en inversiones de capital en el 3T (9to5google, sin confirmar en la nota oficial)."
+     ],
+     "cambiaria": "Lo pasaría a A FAVOR si la inversión se financiara con flujo libre positivo de forma sostenida y la dependencia de la publicidad del buscador bajara; lo pasaría a EN CONTRA si la deuda siguiera subiendo para pagar centros de datos o la IA recortara los ingresos del buscador. A este precio no entraría aún: solo el balance es robusto, y el resto de la lista de fragilidades sigue abierta.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "Historia: buscador rentable más nube e IA. Con flujo libre de 90.000 M $, el precio exige crecer un 18,5 % anual cinco años.",
+     "razones": [
+      "Historia en dos frases: el buscador sigue dando caja pero la IA puede erosionarlo; Cloud (+103 %, 30.700 M $ en el 3T 2026) y los chips TPU son la apuesta que debe pagar 175.000-185.000 M $ de inversión en 2026 (8-K de la SEC; ficha).",
+      "Qué descuenta el precio (flujo libre = caja tras invertir): 90.000 M $ creciendo un 18,5 %/año, o 60.000 M $ creciendo un 26 %/año. El flujo libre real de 12 meses es 19.747 M $ (0,6 % de rentabilidad), frente a un máximo de 73.266 M $ en 2025 (metricas-GOOGL.json).",
+      "El DCF del JSON (202/251/311 $) parte de 130.300 M $ y supone que la inversión bajará hasta parecerse a la amortización; con la inversión actual (51.400 M $ solo en el 3T) ese flujo no existe hoy. Los escenarios prudentes dan 148-211 $ (ficha)."
+     ],
+     "cambiaria": "Que el flujo libre vuelva por encima de 90.000 M $ con la inversión estable, o que Cloud demuestre márgenes altos con ese gasto. También un precio cerca de 150 $.",
+     "precio_que_pagaria": 150
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER sobre beneficio operativo",
+     "valor": "24,9",
+     "explicacion": "años de beneficio normalizado que pagas (sin plusvalías)",
+     "pide": "15 como mucho",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "91,28 $",
+     "explicacion": "precio máximo según beneficio y valor contable",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROE / ROIC",
+     "valor": "35,7 % / 28,3 %",
+     "explicacion": "rentabilidad del patrimonio y del capital invertido",
+     "pide": "más del 15 % / 12 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "Caja neta",
+     "valor": "≈67.500 M $",
+     "explicacion": "caja menos deuda",
+     "pide": "positiva",
+     "quien": "Taleb",
+     "cumple": true
+    },
+    {
+     "que": "Flujo libre real (12 meses)",
+     "valor": "19.747 M $ (0,6 %)",
+     "explicacion": "caja que sobra tras invertir, frente a lo que pagas",
+     "pide": "8 % o más",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "EV/EBIT",
+     "valor": "20,3",
+     "explicacion": "precio de toda la empresa frente a su beneficio operativo",
+     "pide": "10 o menos",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "PEG",
+     "valor": "1,0",
+     "explicacion": "PER frente al crecimiento",
+     "pide": "1 o menos",
+     "quien": "Lynch",
+     "cumple": true
+    },
+    {
+     "que": "Crecimiento de Cloud",
+     "valor": "+103 % (3T 2026)",
+     "explicacion": "cuánto crece la nube",
+     "pide": "15 % o más",
+     "quien": "Wood",
+     "cumple": true
+    },
+    {
+     "que": "Recompras + dividendo",
+     "valor": "0 $ en 9 meses de 2026 + 0,3 %",
+     "explicacion": "lo que devuelve al accionista",
+     "pide": "alto",
+     "quien": "Ackman",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "18,5 % al año (con flujo de 90.000 M $)",
+     "explicacion": "flujo libre que justifica el precio",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Valor base",
+     "valor": "205 $ (margen -31 %)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 145,
+    "base": 205,
+    "optimista": 290,
+    "margen_pct": -31.1,
+    "supuestos": "Damodaran. Prudente: flujo libre de 60.000 M $ creciendo un 15 %. Base: 90.000 M $ creciendo un 12 % (≈190 $) + ≈22 $ por acción de caja y participadas (SpaceX, Anthropic, Waymo, con fuerte descuento) − ≈7 $ por pago en acciones. Optimista: el DCF del script (251-311 $), que supone que la inversión baja hasta parecerse a la amortización. Descuento del 9 %. El beneficio usado excluye plusvalías: beneficio operativo 156.976 M $ × (1−17 %) ≈ 130.300 M $. El flujo libre real de 12 meses es solo 19.747 M $.",
+    "crecimiento_que_descuenta_pct": 18.5
+   },
+   "gestor": {
+    "razonado": "Nadie discute la calidad: ROE del 36 %, ROIC del 28 %, caja neta de unos 67.500 M $ y Cloud creciendo un 103 %. El problema es la caja: la inversión en IA (51.400 M $ solo en el 3T 2026) ha dejado el flujo libre de 12 meses en 19.747 M $, un 0,6 % de lo que vale en bolsa, y las recompras se han parado en 2026. A 268,85 $ el precio pide que el flujo libre vuelva a unos 90.000 M $ y crezca un 18,5 % al año. Nueve votan a la espera: la empresa les gusta, el precio no. Solo Wood la compraría por la IA. Graham, Burry y Damodaran votan en contra por precio.",
+    "a_favor": [
+     "Negocio dominante: ROE del 35,7 %, ROIC del 28,3 % y caja neta de ≈67.500 M $.",
+     "Ingresos del 3T 2026 de 127.600 M $ (+25 %), con Cloud en 30.700 M $ (+103 %) y su margen subiendo.",
+     "Activos escondidos: Waymo (valorada en 126.000 M $ en febrero de 2026) y participaciones en SpaceX y Anthropic."
+    ],
+    "en_contra": [
+     "Flujo libre real de 12 meses de 19.747 M $ (0,6 %) y de unos −9.100 M $ en el 3T 2026.",
+     "Beneficio contable inflado por plusvalías no realizadas (98.000 M $ en el 2T 2026); el operativo lleva dos trimestres plano (40.770 → 40.576 M $).",
+     "Recompras en 0 $ en los 9 primeros meses de 2026, frente a 39.800 M $ un año antes (fuentes secundarias)."
+    ],
+    "riesgos": [
+     "Que la inversión en IA (175.000-185.000 M $ previstos para 2026, más en 2027) no rinda.",
+     "Que los chatbots y agentes de IA quiten publicidad al buscador.",
+     "Antimonopolio en EE. UU. (publicidad, recursos en búsqueda) y en Europa.",
+     "Que las plusvalías de SpaceX y Anthropic se den la vuelta; polémica del 11-12-2026 por IA y armas. Volatilidad del 36 % anual."
+    ],
+    "que_cambiaria": [
+     "Que el flujo libre vuelva por encima de 70.000-90.000 M $ con la inversión estabilizada.",
+     "Un precio cerca de 185-205 $ (Paramés y Buffett) o de 150 $ (Pabrai y Damodaran).",
+     "Separar o poner en valor Waymo o Cloud (Ackman pasaría a favor)."
+    ],
+    "precio_orientativo": "Buffett entraría hacia 205 $ y Paramés hacia 185 $; Pabrai y Damodaran, hacia 150 $. Según el análisis, la mayoría vería margen por debajo de unos 185-205 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "finales de 01-2027 o 02-2027",
+      "que": "Resultados del 4T 2026 y previsión de inversión de 2027 (fecha por confirmar)"
+     },
+     {
+      "fecha": "2027",
+      "que": "Remedios antimonopolio de publicidad en EE. UU. y procesos en la UE"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -13.1,
+    "rentabilidad_5a_anual_pct": null,
+    "volatilidad_anual_pct": 36.4,
+    "peor_caida_5a_pct": -41.1,
+    "max_52": 408.61,
+    "min_52": 262.07
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: GOOGL (11-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/GOOGL/"
+  },
+  {
+   "nombre": "SEC: 8-K de resultados del 3T 2026",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm"
+  },
+  {
+   "nombre": "SEC: 8-K de resultados del 2T 2026",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000066/googexhibit991q22026.htm"
+  },
+  {
+   "nombre": "Alphabet: 10-Q del 3T 2026",
+   "enlace": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/GOOG-10-Q-Q3-2026.pdf"
+  },
+  {
+   "nombre": "SEC: 10-Q del 1T 2026 (programa de recompras)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000048/goog-20260331.htm"
+  },
+  {
+   "nombre": "FourWeekMBA: recompras en 0 $ en 2026",
+   "enlace": "https://fourweekmba.com/ai-google-parents-buybacks-hit-0-in-2026-as-capex-hits-51-4b/"
+  },
+  {
+   "nombre": "Datastudios: inversión y flujo libre del 3T 2026",
+   "enlace": "https://www.datastudios.org/post/alphabet-q3-2026-results-google-cloud-doubles-30-7-billion-capex-51-billion"
+  },
+  {
+   "nombre": "Waymo: ronda de 16.000 M $ (02-2026)",
+   "enlace": "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round"
+  },
+  {
+   "nombre": "Motley Fool: participación en SpaceX y Anthropic (27-07-2026)",
+   "enlace": "https://www.fool.com/investing/2026/07/27/googl-stake-spacex-941-billion-anthropic-even-more/"
+  },
+  {
+   "nombre": "Trefis: múltiplos frente a rivales (18-11-2026)",
+   "enlace": "https://www.trefis.com/stock/googl/articles/626730/are-you-overpaying-for-alphabet-stock-versus-its-tech-rivals/2026-11-19"
+  },
+  {
+   "nombre": "Benzinga: caída por la polémica de IA y armas (12-2026)",
+   "enlace": "https://www.benzinga.com/trading-ideas/movers/26/12/64077996/alphabet-stock-falls-as-ai-safety-backlash-puts-weapons-policy-under-scrutiny"
+  },
+  {
+   "nombre": "GuruFocus: objetivo de Piper Sandler (12-2026)",
+   "enlace": "https://www.gurufocus.com/news/9253026/why-is-alphabet-googl-stock-down-today-ai-safety-backlash-target-cut"
+  }
+ ]
+}
