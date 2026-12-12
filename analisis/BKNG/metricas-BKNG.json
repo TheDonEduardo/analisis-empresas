@@ -1,0 +1,119 @@
+{
+ "ticker": "BKNG",
+ "nombre": "Booking Holdings Inc.",
+ "precio": 155.47,
+ "moneda": "USD",
+ "fecha_precio": "11-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Beneficio contable de 12 meses a 30-09-2026: 7.178 M $ (Yahoo; incluye un ajuste de ingresos de ≈900 M $ relacionado con la FTC en el 3T 2026, que lo rebaja; BPA ajustado del 3T 4,66 $ frente a 3,61 $ contable). Flujo libre de 12 meses 9.237 M $. Precio y acciones ya ajustados al split de 25 por 1 de 2026. Crecimiento del 8 %: reservas +10 % en el 3T 2026, pero previsión del 4T de +2-4 % (+4-6 % a tipo constante) y noches +1-3 %. Patrimonio negativo por las recompras: P/VC y ROE no valen."
+ ],
+ "capitalizacion": 123964439816.0,
+ "per": 17.3,
+ "bpa": 9.002,
+ "p_vc": null,
+ "vc_por_accion": -7.0,
+ "roe_pct": -112.6,
+ "roe_historico_pct": [
+  109.9,
+  -156.3,
+  -146.3,
+  -96.9
+ ],
+ "roic_pct": 55.4,
+ "anos": [],
+ "crec_beneficio_anual_pct": 20.9,
+ "cambio_acciones_pct": -15.8,
+ "crec_bpa_anual_pct": 28.0,
+ "peg": 0.69,
+ "deuda_neta": 2090000000.0,
+ "deuda_sobre_patrimonio": -3.46,
+ "liquidez_corriente": 1.33,
+ "ncav_por_accion": -15.77,
+ "rentab_fcf_pct": 7.5,
+ "ev_ebit": 13.7,
+ "fcf_sobre_beneficio_pct": [
+  202.3,
+  163.2,
+  134.2,
+  168.2
+ ],
+ "rentab_dividendo_pct": 1.1,
+ "pay_out_pct": 23.1,
+ "recompras_pct": 5.2,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 4.0,
+   "base": 8.0,
+   "optimista": 12.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 0.8,
+ "valor_por_accion": {
+  "prudente": 186.25,
+  "base": 233.41,
+  "optimista": 291.52
+ },
+ "margen_seguridad_pct": 33.4,
+ "precio_con_margen_30": 163.39,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -26.7,
+  "rentabilidad_3a_pct": 11.7,
+  "rentabilidad_3a_anual_pct": 3.8,
+  "volatilidad_anual_pct": 37.3,
+  "peor_caida_5a_pct": -37.2,
+  "peor_caida_5a_desde_hasta": "14-02-2022 → 26-09-2022"
+ },
+ "rango_52_semanas": [
+  143.55,
+  220.806
+ ],
+ "desde_maximo_52s_pct": -29.6,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2748000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1428000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1083000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1950000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2717000000.0
+  }
+ ]
+}
