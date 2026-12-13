@@ -1,0 +1,385 @@
+{
+ "fecha": "13-12-2026",
+ "titulo": "TSMC ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "TSM",
+   "nombre": "Taiwan Semiconductor Manufacturing Company Limited (ADR)",
+   "bolsa": "NYSE",
+   "sector": "Tecnología: fabricación de semiconductores",
+   "que_hace": "Fabrica por encargo los chips más avanzados del mundo (Nvidia, Apple, AMD, Google…). Tiene en torno al 75 % del mercado de fabricación por encargo. Cada ADR equivale a 5 acciones de Taiwán.",
+   "precio": 330.97,
+   "moneda": "USD",
+   "fecha_precio": "11-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "MEDIA",
+   "frase": "Negocio casi único que crece un 45 % en 2026, pero el precio ya pide un 21 % anual de crecimiento del flujo libre y la geopolítica no se puede medir.",
+   "marcador": {
+    "a_favor": 4,
+    "a_la_espera": 6,
+    "en_contra": 3,
+    "nota": 52
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 88,
+     "frase": "El número de Graham da 105,82 $ y la acción vale 330,97 $: 3,1 veces más. Aquí se paga esperanza, no resultados demostrados.",
+     "razones": [
+      "PER (años de beneficio que pagas) de 21,6 y P/VC (precio sobre valor en libros) de 10,2, frente a los topes de 15 y 1,5. El producto es unos 220, no 22,5 (metricas-TSM.json, 11-12-2026).",
+      "El balance sí pasa: liquidez corriente 2,51 (pide 2), caja neta ≈ 64.900 M $ y beneficio en los 4 años analizados (metricas-TSM.json; ficha, cifras corregidas de moneda).",
+      "El «net-net» del script (246,89) mezcla monedas y no vale. Con el precio a 3,1 veces el número de Graham no hay margen de seguridad (ficha-TSM.md). El P/VC usa el patrimonio de 2025, ya desfasado, pero no cambia la conclusión."
+     ],
+     "cambiaria": "Que el precio bajara hacia 105 $ (número de Graham), o que los beneficios se multiplicaran varias veces sin que subiera la cotización. Ni siquiera el DCF base (278,86 $) alcanza para pasar su filtro.",
+     "precio_que_pagaria": 105.82
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 66,
+     "frase": "Foso enorme: 75 % del mercado de fabricación por encargo y ROE del 35,4 %. Pero a 331 $ queda un 18,7 % por encima del valor base.",
+     "razones": [
+      "Foso: según Counterpoint, TSMC tiene el 75 % de la fabricación pura por encargo en el 3T 2026 (73 % en los dos trimestres anteriores). Samsung, la segunda, baja al 6,4 % (counterpointresearch.com). Sobre Intel Foundry no he encontrado dato.",
+      "Calidad de cuentas: ROE de 34,2 / 24,8 / 27,3 / 31,7 % en los últimos ejercicios y 35,4 % ahora. La deuda sobre patrimonio real es ≈ 0,20 (1.065.000 ÷ 5.355.000 M TWD), no el 6,32 del script, y hay caja neta ≈ 64.900 M $ (ficha-TSM.md).",
+      "Precio: valor base DCF (flujos descontados) 278,86 $ (prudente 228,11 / optimista 340,54) frente a 330,97 $, margen de seguridad −18,7 %. El flujo libre es el 52 / 34 / 74 / 58 % del beneficio, lejos del 100 %, por la inversión en fábricas (metricas-TSM.json)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR por debajo de ≈ 280 $ (valor base) si el flujo libre sube hacia 60.000-70.000 M $. La ficha da 266 y 360 $ para esos escenarios. Las tres cifras son estimaciones.",
+     "precio_que_pagaria": 279
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Calidad excepcional, ROIC cercano al 35-38 %. Pero la geopolítica es un riesgo que no puedo medir, y a 21,6 veces beneficio no regalo nada.",
+     "razones": [
+      "Qué la hundiría, primero: (1) conflicto o bloqueo entre China y Taiwán, donde está la producción; (2) fin del ciclo de la IA, con pocos clientes (Nvidia, Apple) que recortan pedidos; (3) aranceles y controles de exportación de EE. UU. Todos vienen de los avisos de la ficha y ninguno se puede cuantificar con fiabilidad.",
+      "Calidad: el ROIC del script (1,2 %) está mal por mezclar monedas. El cálculo propio de la ficha da ≈ 35-38 %, y los beneficios trimestrales suben de 452.000 a 763.000 M TWD en cinco trimestres. Es una estimación, no un dato del script.",
+      "Inversión: capex de ≈ 40.000 M $ en 2025 y una guía 2026 de 60.000-64.000 M $ (fuentes de prensa tras la guía de julio; sin confirmar en la web de TSMC). Eso exige que la demanda no falle."
+     ],
+     "cambiaria": "Un precio cerca de 280 $ o inferior, o una señal clara de que la concentración de clientes y el riesgo Taiwán se reducen (por ejemplo, más producción en EE. UU. o Japón en marcha).",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata y mercado de espaldas",
+     "voto": "EN CONTRA",
+     "confianza": 72,
+     "frase": "Un 2,7 % de caja libre y 18,3 veces el beneficio operativo no son una ganga, aunque haya caído un 32 %.",
+     "razones": [
+      "Rentabilidad del flujo de caja libre (caja que sobra tras invertir): 2,7 %, muy lejos del 10 % que busca (metricas-TSM.json, 11-12-2026).",
+      "EV/EBIT (valor de empresa entre beneficio operativo): 18,3 frente a menos de 8 de territorio ganga (metricas-TSM.json). Sin recompras: las acciones no han cambiado (0,0 %).",
+      "Hay caída (-32,1 % desde 487,47 $) pero no abandono: ventas de noviembre +63,5 % anual (nota de TSMC) y se comenta como proxy de la IA. El balance sí es sano: caja neta de unos 64.900 M $ (ficha, ajustes-TSM.json)."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA o A FAVOR si el flujo libre superara los 70.000 M $ (rentabilidad cercana al 4 % a este precio) o si la acción bajara de unos 200 $ (EV/EBIT en torno a 11).",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Sobrevive al peor caso, pero a 331 $ el descuento es negativo: el valor base es 278,86 $ y yo pido un 30 % de margen.",
+     "razones": [
+      "Peor caso: balance sin riesgo, con caja neta de unos 64.900 M $, liquidez corriente de 2,51 y deuda/patrimonio real de 0,20 (ficha; el 6,32 del script está mal por mezclar monedas). Aun así, un bloqueo en Taiwán no se aguanta con caja, y esa es la cruz que no puede medir.",
+      "Margen de seguridad: -18,7 % sobre el valor base de 278,86 $ (DCF de 228,11 / 278,86 / 340,54 $). Con un 30 % de margen, el precio de entrada sería 195,2 $ (metricas-TSM.json).",
+      "No es un negocio de poco capital: la inversión fue de unos 40.000 M $ en 2025 y la previsión de 2026 es de 60.000-64.000 M $ (llamada del 3T 2026, 15-10-2026, vía crnasia.com; sin contrastar con la nota oficial)."
+     ],
+     "cambiaria": "Entraría cerca de 195 $ (margen del 30 % sobre 278,86 $), o antes si el flujo libre real de 12 meses pasara de 70.000 M $ y el valor base subiera a unos 360 $.",
+     "precio_que_pagaria": 195.2
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente a largo plazo",
+     "voto": "EN CONTRA",
+     "confianza": 66,
+     "frase": "El valor prudente es 228,11 $ y el precio es 331 $: pagarías un 45 % más por una acción de moda.",
+     "razones": [
+      "Valor prudente (DCF con crecimiento del 14 %) de 228,11 $ frente a 330,97 $. El precio ya descuenta un 21,4 % anual de crecimiento del flujo libre (metricas-TSM.json).",
+      "Es un negocio dominante y casi único en los nodos más avanzados, con poca deuda (ficha). A diez años probablemente siga igual o mejor, pero depende del ciclo de la IA y de Taiwán, y la acción es hoy el favorito del mercado, no un castigado: +13,3 % en un año y +23,3 % anual en cinco.",
+      "El mercado no la rechaza. Según prensa, el ADR cayó un 9,48 % el 20-11-2026 hasta 318,71 $ y luego rebotó con su mayor subida diaria desde 2008 (247wallst.com, 24-11-2026). Eso es volatilidad (40 % anual), no el desprecio que él busca."
+     ],
+     "cambiaria": "Entraría con la acción por debajo de unos 228 $ (valor prudente), o si hubiera una caída mayor por miedo al ciclo con las cuentas intactas.",
+     "precio_que_pagaria": 228.11
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A FAVOR",
+     "confianza": 62,
+     "frase": "A la manera de Lynch: crecimiento rápido con PEG de 1,1 y caja neta. Está justo en el límite, pero crece de verdad.",
+     "razones": [
+      "Categoría: crecimiento rápido. El beneficio por acción sube un 19,6 % al año y las ventas de enero a noviembre de 2026 crecen un 45,3 % (ficha-TSM.md, nota de TSMC).",
+      "PEG (PER entre crecimiento) de 1,1 con un PER de 21,6 (metricas-TSM.json). Está algo por encima del 1 que él prefiere, pero lejos del 2, que sería caro. Con el crecimiento de 2026 el PEG real sería menor.",
+      "Balance sólido: caja neta de unos 64.900 M $ y deuda sobre patrimonio real de 0,20. El 6,32 del script está mal por mezclar monedas (ficha-TSM.md)."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si el beneficio trimestral se frenara por debajo del 15 % anual con el PER en 21 o más. Se reforzaría con un precio por debajo de 280 $, cerca del mínimo de 52 semanas (275,08 $).",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad a largo plazo (15 puntos)",
+     "voto": "A FAVOR",
+     "confianza": 70,
+     "frase": "A la manera de Fisher: cumple unos 11 de 15 puntos. Líder casi único en 2 nm, con ROE del 35 % y mucho recorrido.",
+     "razones": [
+      "Recorrido y productos nuevos: la capacidad de 2 nm más A16 crece cerca del 70 % anual de 2026 a 2028 y 2 nm ya es el 8 % de los ingresos de obleas en el 3T (TrendForce, 15-10-2026; DEV Community, fuente secundaria). Previsión de ingresos de 2026: +44 % en dólares (TrendForce).",
+      "Márgenes altos y estables: margen bruto del 66,4 % en el 3T 2026, con 1,3 puntos menos por el arranque de 2 nm, y previsión del 4T de 65-67 % (CRN Asia; Webull). ROE del 35,4 % (metricas-TSM.json).",
+      "Puntos sin información o dudosos: no encontré opiniones de empleados ni datos de rotación, así que dirección y plantilla quedan sin dato. La concentración en Nvidia, Apple y Google es un punto débil. La inversión en 2025 fue de 40.900 M $ y la de 2026 será de 60.000-64.000 M $ (Fool, TrendForce)."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si los márgenes brutos bajaran de forma sostenida de 62 %, o si se confirmaran problemas de plantilla o de cultura en las fábricas de EE. UU. (sin dato hoy).",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A FAVOR",
+     "confianza": 72,
+     "frase": "A la manera de Wood: la IA necesita chips que casi solo TSMC fabrica. Ventas +45 % en 2026 y capacidad que se duplica.",
+     "razones": [
+      "El sector cambia y el mercado se multiplica: TSMC prevé que los chips aceleradores de IA crezcan a un ritmo de mediados de los 50 % anual de 2024 a 2029, y sus ingresos totales, un 25 % (Yahoo Finance, enero 2026, anterior a las subidas posteriores).",
+      "Crecimiento muy por encima del 25 %: ventas de noviembre de 2026 +63,5 % en un año y beneficio neto trimestral de 452 a 763 mil millones TWD en cuatro trimestres (ficha-TSM.md).",
+      "Escala que refuerza la ventaja: la capacidad de 2 nm se más que duplica en 2027 (CRN Asia). El empaquetado CoWoS sigue siendo el cuello de botella y hay una alternativa competidora, sin dato de capacidad firme para 2027 (CRN Asia)."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si el empaquetado alternativo de un competidor le quitara pedidos de IA, o si las ventas mensuales crecieran por debajo del 25 % anual.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Dirección del beneficio frente a lo que descuenta el precio (a la manera de Druckenmiller)",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "A la manera de Druckenmiller: el beneficio trimestral pasó de 452.000 a 763.000 M TWD en un año y el precio cotiza un 32 % bajo su máximo.",
+     "razones": [
+      "Aceleración: beneficio neto trimestral 452 / 485 / 572 / 707 / 763 mil millones TWD (3T 2025 a 3T 2026), un +69 % en cuatro trimestres. Ventas de noviembre 2026: +63,5 % interanual y +45,3 % de enero a noviembre (nota de TSMC). Fuente: metricas-TSM.json y ficha-TSM.md.",
+      "Lo que paga el precio: PER (años de beneficio) 21,6 sobre 12 meses. Con el 3T 2026 anualizado (763.000 M × 4 ≈ 96.000 M $ a 31,8 TWD/$, cálculo propio) sería ≈ 17,9. El precio descuenta un 21,4 % anual de crecimiento del flujo libre, y cotiza un 32 % bajo el máximo. Fuente: metricas-TSM.json.",
+      "Entorno de ciclo: la empresa subió el crecimiento de 2026 a ≈ 44 % en dólares. Para el 4T 2026 prevé 52.300-54.300 M $ de ventas y margen bruto del 65-67 %. Dice que la demanda de IA supera a la oferta, pero se muestra prudente con 2027 y no dio gasto en inversión para 2027 (gasto 2026: 60.000-64.000 M $). Fuente: TrendForce, 15-10-2026, y The Next Web. Tipos de interés: sin dato."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA o EN CONTRA si el 4T 2026 (resultados hacia mediados de enero de 2027) queda por debajo de lo previsto. Una fuente lo ve un 2 % por debajo, sin confirmar. También si la guía de 2027 o el gasto de los hiperescaladores (grandes nubes) se frenan. Las ventas de noviembre ya cayeron un 4,3 % frente a octubre.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Negocio dominante y con balance de caja neta (64.900 M $), pero rinde un 2,7 % de caja libre: gran empresa a precio completo.",
+     "razones": [
+      "Dominante y sencilla de explicar (chips por encargo, casi única en 3 y 2 nm). Pero la caja libre se la come la inversión: 45.800 M $ de flujo libre frente a 79.500 M $ de beneficio, y la previsión de inversión de 2026 sube a 60.000-64.000 M $ (Nasdaq/Zacks); para 2027 no hay cifra (llamada del 3T).",
+      "Balance sólido: caja neta de unos 64.900 M $, deuda sobre patrimonio de unos 0,20 (cuenta corregida de la ficha) y ROE del 35,4 %. Predecibilidad media: depende del ciclo de la IA y de pocos clientes (Nvidia, Apple).",
+      "Palanca débil: no hay recompras a la vista. Prevé un dividendo de 24 NT$ por acción en 2026 (+33 %; llamada del 2T 2026, Motley Fool), unos 3,8 $ por ADR, un 1,2 % de rentabilidad, y la dirección se compromete a subirlo. Riesgo que no controla: China y Taiwán."
+     ],
+     "cambiaria": "Pasaría a A FAVOR con una caída hacia 250-280 $ (caja libre cerca del 3,5 %), o si la inversión dejara de crecer y el flujo libre se acercara a 80.000 M $ (351 $ de valor en la ficha).",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Fragilidad y cisnes negros (a la manera de Taleb)",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Taleb: balance robusto (deuda/patrimonio 0,20), pero casi todo el negocio depende de una isla y dos clientes. Cola gorda.",
+     "razones": [
+      "Balance robusto: caja neta ≈ 64.900 M $ y deuda/patrimonio real ≈ 0,20 (1.065.000 M ÷ 5.355.000 M TWD). El 6,32 del script mezcla monedas y no vale. Fuente: ficha-TSM.md, ajustes-TSM.json, 31-12-2025.",
+      "Fragilidad que no se ve en las cuentas: la fabricación avanzada está concentrada en Taiwán (riesgo China-Taiwán), con pocos clientes grandes (Nvidia, Apple) y exposición a aranceles y controles de exportación de EE. UU. El golpe sería de cola, no medible. Fuente: ficha-TSM.md, apartado «Avisos».",
+      "Historial de golpes: volatilidad anual 40,3 %, peor caída −55,9 % (10-01-2022 a 24-10-2022) y hoy −32,1 % desde el máximo de 52 semanas (487,47 $). Efecto Lindy a favor: negocio de décadas, cuatro años seguidos con beneficio. Fuente: metricas-TSM.json."
+     ],
+     "cambiaria": "Pasaría a A FAVOR con una caída de precio que dejara margen frente al riesgo de cola (el DCF base da 278,86 $, el precio es 330,97 $) o con una diversificación real de fábricas avanzadas fuera de Taiwán. Pasaría a EN CONTRA si el flujo libre sigue frenado por la inversión y se endeudara.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "El precio de 330,97 $ exige que la caja libre crezca un 21,4 % anual cinco años; es posible, pero no deja margen.",
+     "razones": [
+      "El DCF (flujos de caja descontados) da 228,11 / 278,86 / 340,54 $ por ADR (prudente / base / optimista): el precio queda un 18,7 % por encima del valor base y casi en el optimista (metricas-TSM.json; descuento del 10 %).",
+      "El crecimiento que descuenta el precio, 21,4 % anual, es creíble a corto plazo: el beneficio neto trimestral pasó de 452.000 a 763.000 M TWD en cuatro trimestres y las ventas de enero a noviembre de 2026 suben un 45,3 % (ficha-TSM.md, nota de TSMC). Mantenerlo cinco años es otra cosa: el BPA creció un 19,6 % anual en el histórico.",
+      "Comprobación con múltiplos: PER 21,6 y EV/EBIT 18,3 (ficha). Rivales según XTB (9-12-2026): Broadcom 27,0 veces beneficio previsto, Nvidia 13,4, Samsung 3,9. EV/EBITDA de TSMC: sin dato; el de Samsung (2,4 veces, multiples.vc) y el de ASML (39,6, fuente sin fecha) no son comparables entre sí."
+     ],
+     "cambiaria": "Pasaría a A FAVOR por debajo de unos 280 $ (valor base), o si el flujo libre llegara a 70.000 M $ con un 15 % de crecimiento (360 $ en el escenario de la ficha).",
+     "precio_que_pagaria": 278.86
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "21,6",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "1,1 (BPA +19,6 % al año)",
+     "explicacion": "precio frente a crecimiento",
+     "pide": "1 o menos",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "ROE (rentabilidad del capital)",
+     "valor": "35,4 %",
+     "explicacion": "lo que gana con el dinero de los accionistas",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "≈35-38 % (cálculo propio; el 1,2 % del script mezcla monedas)",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": true
+    },
+    {
+     "que": "Deuda sobre patrimonio",
+     "valor": "≈0,20 y caja neta de 64.900 M $",
+     "explicacion": "cuánto depende de la deuda",
+     "pide": "menos de 0,5",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "2,7 %",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 6 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "EV/EBIT",
+     "valor": "18,3",
+     "explicacion": "precio de toda la empresa frente al beneficio operativo",
+     "pide": "menos de 10",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "105,82 $",
+     "explicacion": "precio máximo a su manera",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "21,4 % al año en cinco años",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "278,86 $ (margen −18,7 %)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 228.11,
+    "base": 278.86,
+    "optimista": 340.54,
+    "margen_pct": -18.7,
+    "supuestos": "Damodaran, con el DCF del script: flujo libre de 12 meses de 45.800 M $ (cuentas en TWD pasadas a 31,8 TWD/$), crecimiento de cinco años del 12 / 18 / 24 % según el caso, 2 % después, descuento del 10 % y caja neta de 64.900 M $. 5.187 M de ADR equivalentes. El flujo está frenado por una inversión récord (60.000-64.000 M $ en 2026); con 60.000 M $ de flujo y un descuento del 12 % el valor sería de unos 266 $.",
+    "crecimiento_que_descuenta_pct": 21.4
+   },
+   "gestor": {
+    "razonado": "Cuatro a favor, seis a la espera y tres en contra. Los del crecimiento (Lynch, Fisher, Wood) y Druckenmiller ven un líder casi único: ventas +45 % de enero a noviembre de 2026, beneficio trimestral +69 % en un año, margen bruto del 66 % y ROE del 35 %, con caja neta de 64.900 M $. Los que ponen precio frenan: el DCF base da 278,86 $ frente a 330,97 $, el flujo libre rinde un 2,7 % y el precio da por hecho un crecimiento del 21 % anual durante cinco años. Encima está el riesgo de Taiwán, que ningún método sabe medir. Buena empresa, precio exigente: la mayoría vería margen por debajo de unos 280 $, cerca del mínimo de 52 semanas (275 $).",
+    "a_favor": [
+     "Cerca del 75 % del mercado de fabricación por encargo (Counterpoint, 3T 2026) y liderazgo en 2 nm.",
+     "Ventas de enero a noviembre de 2026 +45,3 %; noviembre +63,5 % interanual (TSMC).",
+     "Margen bruto del 66,4 % en el 3T 2026 y ROE del 35,4 %, con caja neta de unos 64.900 M $."
+    ],
+    "en_contra": [
+     "El flujo libre rinde solo un 2,7 % por la inversión récord de 60.000-64.000 M $ en 2026.",
+     "El precio descuenta un 21,4 % de crecimiento anual del flujo libre durante cinco años.",
+     "Prudencia de la propia empresa con 2027 y ventas de noviembre un 4,3 % por debajo de octubre."
+    ],
+    "riesgos": [
+     "Geopolítica China-Taiwán: la producción avanzada está concentrada en la isla.",
+     "Aranceles y controles de exportación de EE. UU.",
+     "Pocos clientes grandes (Nvidia, Apple) y dependencia del ciclo de inversión en IA.",
+     "Volatilidad del 40 % anual; cayó un 56 % en 2022 y hoy está un 32 % bajo su máximo."
+    ],
+    "que_cambiaria": [
+     "Un precio por debajo de unos 280 $: ahí verían margen Buffett y Damodaran; Paramés pide 228 $ y Pabrai 195 $.",
+     "Una previsión de 2027 que confirme crecimiento por encima del 25 % con márgenes del 65 % o más.",
+     "Que el flujo libre suba con fuerza cuando la inversión deje de crecer.",
+     "Diversificación real de la fabricación avanzada fuera de Taiwán."
+    ],
+    "precio_orientativo": "Buffett entraría hacia 279 $, Damodaran por debajo de unos 280 $, Paramés hacia 228 $, Pabrai 195 $ y Graham 106 $. Según el análisis, la mayoría vería margen por debajo de unos 280 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "mediados de 01-2027",
+      "que": "Resultados del 4T 2026 y previsión de 2027, con la inversión prevista (fecha por confirmar)"
+     },
+     {
+      "fecha": "10-01-2027 aprox.",
+      "que": "Ventas de diciembre de 2026 (nota mensual de TSMC)"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": 13.3,
+    "rentabilidad_5a_anual_pct": 23.3,
+    "volatilidad_anual_pct": 40.3,
+    "peor_caida_5a_pct": -55.9,
+    "max_52": 487.47,
+    "min_52": 275.08
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: TSM (11-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/TSM/"
+  },
+  {
+   "nombre": "TSMC: ventas de noviembre de 2026",
+   "enlace": "https://pr.tsmc.com/english/news/3361"
+  },
+  {
+   "nombre": "TrendForce: TSMC eleva al 44 % el crecimiento de 2026 (15-10-2026)",
+   "enlace": "https://www.trendforce.com/news/2026/10/15/news-tsmc-lifts-2026-growth-forecast-to-44-eyes-record-4q-revenue-of-up-to-us54-3b-up-14-qoq/"
+  },
+  {
+   "nombre": "CRN Asia: resultados del 3T 2026",
+   "enlace": "https://www.crnasia.com/news/2026/components-and-peripherals/tsmc-third-quarter-revenue-tops-guidance-as-ceo-says-ai-dema"
+  },
+  {
+   "nombre": "The Next Web: beneficio récord y cautela con 2027",
+   "enlace": "https://thenextweb.com/news/tsmc-q3-2026-record-profit-prudent-2027"
+  },
+  {
+   "nombre": "The Motley Fool: inversión de 64.000 M $ en 2026",
+   "enlace": "https://fool.com/investing/2026/10/18/tsmc-spending-64-billion-this-year-great-news"
+  },
+  {
+   "nombre": "Cryptobriefing: el 4T podría quedar por debajo de la guía (tipo TWD/$)",
+   "enlace": "https://cryptobriefing.com/tsmc-q4-revenue-may-miss-guidance/"
+  },
+  {
+   "nombre": "Benzinga: ventas de noviembre",
+   "enlace": "https://www.benzinga.com/node/64024115"
+  },
+  {
+   "nombre": "Stocktwits: ventas de noviembre +64 % y la acción baja",
+   "enlace": "https://stocktwits.com/news-articles/markets/equity/tsmc-november-sales-jumps-64-but-stock-keeps-sliding/cN5ZH3OR9Du"
+  },
+  {
+   "nombre": "MIT Technology Review: el escudo de silicio de Taiwán (15-08-2025)",
+   "enlace": "https://www.technologyreview.com/2025/08/15/1121358/taiwan-silicon-shield-tsmc-china-chip-manufacturing/amp/"
+  }
+ ]
+}
