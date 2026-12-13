@@ -1,0 +1,394 @@
+{
+ "fecha": "13-12-2026",
+ "titulo": "Circle ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "CRCL",
+   "nombre": "Circle Internet Group, Inc.",
+   "bolsa": "NYSE",
+   "sector": "Finanzas y cripto: stablecoins",
+   "que_hace": "Emite USDC, un dólar digital respaldado 1:1 con efectivo y letras del Tesoro de EE. UU. Gana sobre todo con el interés de esas reservas, del que reparte una gran parte a sus distribuidores (Coinbase, sobre todo).",
+   "precio": 44.08,
+   "moneda": "USD",
+   "fecha_precio": "11-12-2026",
+   "veredicto": "NO PASA EL FILTRO",
+   "conviccion": "MEDIA",
+   "frase": "El beneficio del 3T lo infló una venta única de tokens (182 M $); sin ella, el precio pide un 28 % anual de crecimiento.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 6,
+    "en_contra": 6,
+    "nota": 27
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "A la manera de Graham: el precio es 44,08 $ y el número de Graham, 24,31 $. Se paga esperanza, no resultados demostrados.",
+     "razones": [
+      "PER (años de beneficio que pagas) de 23,1 y P/VC (precio sobre valor en libros) de 3,21 frente a topes de 15 y 1,5; el producto es unas 74, muy por encima de 22,5 (metricas-CRCL.json).",
+      "Beneficios en solo 2 de 4 años (anos_con_beneficio) y liquidez corriente de 1,03 frente a 2, aunque el balance incluye reservas y deudas con los tenedores de USDC (ficha, metricas-CRCL.json).",
+      "Net-net (activo corriente menos todas las deudas, por acción) de 9,99 $, muy por debajo de los 44,08 $ del precio. El número de Graham da un margen de -81,3 % (metricas-CRCL.json)."
+     ],
+     "cambiaria": "Un precio cercano a 24 $ (número de Graham) con varios años seguidos de beneficio y un balance más claro.",
+     "precio_que_pagaria": 24.31
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Buffett: hay un foso de cumplimiento, pero el Coinbase se lleva más de la mitad del interés y los tipos mandan.",
+     "razones": [
+      "Foso en la confianza regulatoria: USDC es la stablecoin que las contrapartes institucionales pueden tener sin problemas de cumplimiento, y la red mueve 13,9 billones $ en cadena (+49 %). Fuentes: Coinbase Paprika y la ficha del 3T 2026. Tether sigue líder en oferta, con unos 186.700 M $ frente a unos 74.200 M $ de USDC (Sacra/CryptoSlate; cifras de medios cripto sin verificar).",
+      "El reparto con Coinbase (100 % del interés de USDC en su plataforma y 50 % del resto) consume cerca del 51-56 % de los ingresos. Circle dice que se queda unos 7 centavos por dólar de ingreso (The Block, 16-10-2026; Spark; CryptoSlate). El foso lo disfruta en buena parte el distribuidor.",
+      "Rentabilidad sobre el patrimonio (ROE) histórica de 100 / 13 / 3 / -2 % y caja libre de 699 M $ en 12 meses, con deuda de 37 M $ (metricas-CRCL.json, Yahoo). No hay la estabilidad que pide Buffett y los ingresos dependen de los tipos de interés."
+     ],
+     "cambiaria": "Que el valor base (38,30 $) quede por encima del precio con un 25-30 % de margen (unos 27 $ o menos), o que el reparto con Coinbase mejore. Habría que ver también un ROE estable por encima del 15 %.",
+     "precio_que_pagaria": 27
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "A la manera de Munger: tres cosas la hunden (tipos, Coinbase, Tether/bancos) y el precio de 44,08 $ ya descuenta un 11,1 % anual.",
+     "razones": [
+      "Lo que la hundiría 1: bajan los tipos. La rentabilidad de las reservas cayó a 3,5 % (-61 pb) y el USDC de fin de trimestre, 73.900 M $, está plano en un año (ficha 3T 2026). Circle estima que 100 pb de subida sumarían 756 M $ de ingreso y 369 M $ de coste (CryptoSlate, de Circle).",
+      "Lo que la hundiría 2: Coinbase renueva hasta 2029 y se lleva el 51-56 % del ingreso (Spark, KuCoin, The Block), y 2026 trae competencia de bancos y de Tether (USAT lanzada en enero de 2026, pero con menos de 20 M $ emitidos). JPMorgan la ve como un juego de suma cero.",
+      "Lo que la hundiría 3: dirección y reparto del dinero. Allaire vende por planes 10b5-1 (62.264 acciones el 7-12, unos 2,9 M $; conserva 494.140 directas), su pago de 16,3 M $ sube con la empresa en pérdidas (Simply Wall St) y las acciones han subido un 8,9 % sin recompras. Las cifras de insiders son de agregadores sin confirmar. El salto del beneficio operativo del 3T (206 M $ frente a 34-46 M $) sigue sin explicar."
+     ],
+     "cambiaria": "Que se explique el salto del beneficio del 3T, que el reparto con Coinbase baje o que haya recompras, y un precio con margen (unos 27 $ o menos).",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Flujo de caja barato y mercado de espaldas",
+     "voto": "A LA ESPERA",
+     "confianza": 45,
+     "frase": "El miedo está, pero la caja no: un 6,5 % de flujo libre no llega al 10 % que exijo, y la acción se diluye.",
+     "razones": [
+      "Rentabilidad del flujo libre (caja que sobra tras invertir) del 6,5 %, por debajo del 10 % que marca una ganga (metricas-CRCL.json, precio del 11-12-2026). EV/EBIT: sin dato, porque el balance mezcla las reservas del USDC.",
+      "Hay miedo: −68,5 % desde el máximo de 52 semanas (140 $), peor caída −81,7 % y rebaja de Seaport a neutral el 3-12-2026 (ficha). Pero los directivos no compran: sin compras abiertas y solo ventas en 2026, hasta 204,5 M $ en 12 meses según un rastreador (Quiver; EarningsWhispers). Las cifras varían entre fuentes.",
+      "Balance sano (caja neta ≈ 1.490 M $, deuda/patrimonio 0,01), pero sin recompras: las acciones subieron un 8,9 % (de 223 M a 242 M) y el beneficio de 12 meses (463 M $) incluye un 3T disparado por una partida sin confirmar."
+     ],
+     "cambiaria": "Entraría con el precio cerca de 30 $ (flujo libre sobre el 10 %), si hay compras abiertas de directivos o recompras, y si se aclara que el beneficio del 3T es recurrente.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Peor caso primero, descuento grande",
+     "voto": "EN CONTRA",
+     "confianza": 65,
+     "frase": "Sobrevive al peor caso con 1.490 M $ de caja neta, pero pagar 44 $ por algo que vale 32 $ no es cara-gano-cruz-pierdo-poco.",
+     "razones": [
+      "Peor caso: tipos a la baja (la rentabilidad de reservas ya cayó 61 pb hasta el 3,5 %) y Coinbase se lleva gran parte del interés. Sobrevive (deuda 37 M $ frente a caja de 1.527 M $), pero el beneficio puede caer mucho (ficha, 3T 2026).",
+      "Descuento negativo: valor prudente 32,14 $ y base 38,30 $ frente a 44,08 $ (margen −15,1 %, metricas-CRCL.json). Con flujo de 400 M $ sin crecer, 23 $ (escenarios de la ficha).",
+      "No es un negocio simple de dueño: depende de la regulación (GENIUS, MiCA), de Tether y de un distribuidor. El USDC a fin de trimestre (73.900 M $) está plano en un año y la cuota de mercado bajó al 27 %, −183 pb (CoinDesk vía búsqueda)."
+     ],
+     "cambiaria": "Entraría por debajo de unos 19-22 $ (50-60 % del valor prudente), o con evidencia de un flujo libre estable de 700 M $ o más sin depender de los tipos.",
+     "precio_que_pagaria": 19.0
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente frente a precio, a diez años",
+     "voto": "A LA ESPERA",
+     "confianza": 40,
+     "frase": "Castigada sí, barata todavía no: 44 $ frente a un valor prudente de 32 $, y no sé cuánto ganará con tipos más bajos.",
+     "razones": [
+      "Valor prudente 32,14 $ frente a 44,08 $ (−27 % de recorrido). Con el margen del 30 % saldrían 26,81 $ (metricas-CRCL.json). Solo el escenario de 700 M $ creciendo un 15 % (71,4 $) da un descuento claro, y exige creer en el 40 % anual de USDC que busca la empresa.",
+      "Ya no está de moda: −47,2 % en un año y −68,5 % desde el máximo, con 3 de 22 analistas en venta (Nasdaq/MarketBeat) y rebajas recientes (Seaport, TD Cowen). Ese pesimismo es lo que le gusta, pero el negocio solo tiene 18 meses de historia y 2 de 4 años con beneficio.",
+      "A diez años: ¿igual o mejor? Sin dato fiable. Depende de los tipos y del reparto con Coinbase, y la cuota del USDC baja. El beneficio del 3T incluye una partida única sin confirmar (ARC, 182 M $ según CoinDesk, una sola fuente)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR por debajo de unos 27 $ (valor prudente con margen) o con una caja que no dependa de tipos y un USDC creciendo de verdad, no plano.",
+     "precio_que_pagaria": 26.81
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A LA ESPERA",
+     "confianza": 45,
+     "frase": "Su categoría es cíclica ligada a los tipos: con PER 23,1 y un beneficio que sube solo un 5 %, el PEG sale caro.",
+     "razones": [
+      "Categoría: más cíclica que rápida, porque el 75 % de los ingresos son intereses de reservas y la rentabilidad bajó 61 pb hasta el 3,5 % (ficha, nota 3T 2026).",
+      "PEG (PER entre crecimiento): 23,1 ÷ 8 % de USDC medio = 2,9; con ingresos +17 % sale 1,4; con beneficio +5 % sale 4,6. No baja de 1 con ningún dato (metricas-CRCL.json, ficha).",
+      "El beneficio operativo del 3T (206 M $ frente a 34-46 M $) no está explicado en las fuentes leídas. Sin entender esa causa no puede dar la historia por buena (ficha). El historial es corto: 2 de 4 años con beneficio y salida a bolsa en 2025."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si se explica que el salto del beneficio del 3T es recurrente y el USDC final de trimestre (73.900 M $, plano en un año) vuelve a crecer a doble dígito, con PEG por debajo de 1,5.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad y los 15 puntos",
+     "voto": "A LA ESPERA",
+     "confianza": 40,
+     "frase": "Veo recorrido, con USDC en 73.300 M $ y Arc recién lanzada, pero no cumplo ni 10 de 15 puntos con la información que tengo.",
+     "razones": [
+      "Puntos que cumple con apoyo en los datos (unos 6 de 15): recorrido del mercado (stablecoins en unos 315-320.000 M $ en 2026), productos nuevos (Arc, CPN), poca deuda (0,01 de deuda/patrimonio), caja neta ≈1.490 M $ y buena opinión interna (Glassdoor: 4,3 sobre 5 y 94 % de aprobación del CEO, 188 valoraciones, muestra pequeña).",
+      "Puntos sin dato o en contra: gasto en I+D sobre ventas (sin dato), márgenes sin tendencia clara (ROE de 100/13/3/-2 % en cuatro años, ROIC -2 %, metricas-CRCL.json) y una parte grande del interés se la lleva Coinbase (ficha).",
+      "Puntos de dirección sin confirmar: el director financiero cambia a final de año y la directora de contabilidad vendió unos 369.000 $ (ficha, Unusual Whales, KoalaGains). Es una venta pequeña y sola, no cuenta como señal."
+     ],
+     "cambiaria": "A FAVOR si el gasto en I+D y los márgenes por producto muestran mejora sostenida y las referencias de clientes (bancos, empresas de pagos) confirman la adopción de CPN y Arc.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "Dólares digitales que se liquidan en menos de un segundo: ingresos +17 % y una cadena propia con Visa y BlackRock como validadores.",
+     "razones": [
+      "Mercado: las stablecoins sumaban unos 315.000 M $ en el primer trimestre de 2026 y unos 320.000 M $ en junio (Yahoo Finance, DEXTools). USDC tenía unos 73.000-75.600 M $, cerca del 24 % de la oferta, frente al 60 % de Tether (varias fuentes; difieren en las cifras exactas).",
+      "Plataforma y efectos de red: Arc abrió su red principal el 16-9-2026 con 11 validadores (BlackRock, DTCC, Visa, Mastercard, Galaxy), USDC como gas y conexión con más de 20 cadenas (The Block, Circle). Volumen en cadena de 13,9 billones $ (+49 %) y USDC en su plataforma de 13.900 M $ (+36 %) (ficha, 3T 2026).",
+      "Crecimiento: ingresos +17 % (por encima del 15 % que pide), pero el objetivo de la empresa es +40 % anual de USDC y el último trimestre cerró plano interanual en 73.900 M $. El margen no mejora con la escala porque Coinbase se queda con gran parte del interés (ficha)."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si el USDC sigue plano interanual otros dos trimestres, o si Tempo (Stripe y Paradigm) y los bancos le quitan cuota de pagos. Subiría la confianza con datos de volumen de CPN.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "A su manera: el USDC final está plano en un año y las reservas rinden menos; el precio aún descuenta un 11,1 % anual de crecimiento.",
+     "razones": [
+      "La tendencia no se acelera en lo que importa: USDC a final del 3T de 73.900 M $, plano en un año (+8 % de media); ingresos por reservas de 658 M $, −8 %; cuota de las stablecoins del 27 % y a la baja (Business Wire/Finviz, The Block, 4-11-2026).",
+      "El beneficio del 3T (226 M $ frente a 48 M $ y 55 M $ de los dos trimestres anteriores) no marca aceleración del negocio: viene sobre todo de la venta de tokens ARC (≈182 M $, The Block; sin confirmar con la nota oficial). El BPA de 0,84 $ frente a 0,42 $ esperado tampoco cambia la tendencia de fondo.",
+      "Entorno y asimetría: la única fuente fechada tras el 9-12-2026 (Vanguard, 10-12-2026) habla de una subida de tipos al 4-4,25 % y más subidas en 2027, lo que ayudaría a las reservas pero sin segunda fuente (sin confirmar, no cuenta para el voto). Las rebajas de Seaport y TD Cowen (3-4-12) pesan, y el precio exige un 11,1 % anual (metricas-CRCL.json). A 44,08 $ y con el valor base del script en 38,30 $, el margen es −15 %."
+     ],
+     "cambiaria": "Que el USDC a final de trimestre creciera con claridad por encima del +8 % medio, o que el Q4 (finales de febrero de 2027, con la primera previsión para 2027) mostrara beneficio recurrente sin partidas puntuales. Con el precio cerca de 30 $ la asimetría cambiaría.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "EN CONTRA",
+     "confianza": 55,
+     "frase": "Es sencilla de explicar, pero no predecible: el 75 % de los ingresos depende de los tipos y Coinbase se lleva buena parte del interés.",
+     "razones": [
+      "Sencilla, sí (emite USDC y cobra el interés de las reservas), pero no predecible. Las reservas son unas tres cuartas partes de los ingresos (658 M $ en el 3T, -8 % interanual) y el 3T se infló con 182 M $ no recurrentes (The Block, CoinDesk, 4-11-2026). Peor caída: -81,7 %; volatilidad: 85 % (metricas-CRCL.json).",
+      "Posición dominante a medias y sin poder de precios: USDC es el segundo stablecoin y su plataforma crece (13.900 M $, +36 %), pero la distribución cuesta caro y los distribuidores (Coinbase) negocian el reparto. Compite con Tether, PayPal y los bancos, y la regulación (GENIUS, MiCA) puede cambiar las reglas. Sensibilidad de los tipos (cálculo propio): 25 pb menos sobre 73.300 M $ son unos 180 M $ menos de ingresos brutos por reservas al año, antes del reparto con distribuidores.",
+      "Caja y balance sólidos, pero la palanca es débil. Caja neta de unos 1.490 M $ (31-12-2025) y deuda/patrimonio de 0,01. Las acciones subieron un 8,9 % (223 M a 242 M), no hay recompras en las fuentes leídas («sin dato») y los directivos han vendido algo (369.000 $ de la directora de contabilidad). Lo que sí hay: recorte del 5 % de plantilla (restructuración de 9,1 M $) y cambio de director financiero a final de año."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si anunciase una recompra relevante financiada con caja, o si el reparto con Coinbase bajase. A FAVOR, con precio por debajo de unos 25 $ y un USDC creciendo de forma sostenida con tipos estables.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Que el golpe no te mate",
+     "voto": "EN CONTRA",
+     "confianza": 70,
+     "frase": "A su manera: sin deuda, pero el negocio cuelga de los tipos, de Coinbase y de la ley; una caída del 81,7 % ya lo demostró.",
+     "razones": [
+      "Balance sólido, pero no basta: deuda/patrimonio 0,01 y caja neta ≈1.490 M $ a 31-12-2025 (metricas-CRCL.json). La fragilidad está fuera del balance, en el modelo de negocio.",
+      "Historia de golpes: volatilidad del 85 % anual y peor caída del −81,7 % (16-6-2025 → 7-12-2026); cotiza a 44,08 $, un 68,5 % por debajo del máximo de 52 semanas (metricas-CRCL.json).",
+      "Dependencias únicas: las reservas rinden un 3,5 % (−61 pb) y bajan con los tipos; un distribuidor grande (Coinbase) se lleva buena parte del interés (ficha). Además, el beneficio del 3T lo infló una venta puntual de tokens ARC de unos 182 M $ (The Block y CoinDesk; la nota de CoinDesk es de redacción automática, sin confirmar con la nota oficial). Los ingresos por reservas cayeron un 8 %."
+     ],
+     "cambiaria": "Que el beneficio se sostuviera sin partidas puntuales, que el reparto con distribuidores bajara y que la acción se acercara al valor de la caja (unos 6 $ por acción con la caja neta de 2025; es un cálculo aproximado, no un dato de la ficha). Sería otro negocio con menos fragilidad.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "EN CONTRA",
+     "confianza": 66,
+     "frase": "A 44,08 $ el precio exige que el flujo crezca cerca de un 28 % anual cinco años; con un 8 % el valor ronda 24 $.",
+     "razones": [
+      "Historia en dos frases: Circle cobra el interés de las reservas del USDC (3,5 % sobre 73.300 M $ de media) y reparte buena parte a Coinbase. El USDC a final de trimestre (73.900 M $) está plano en un año y el rendimiento de las reservas cae 61 pb (nota del 3T 2026, 4-11-2026).",
+      "El salto del beneficio del 3T tiene explicación: 182 M $ de ingresos únicos por la preventa del token ARC (The Block, CoinDesk, CryptoSlate y American Banker, 4-11-2026). Sin ello, los ingresos caen un 8 % y el EBITDA ajustado queda en unos 135 M $ (-21 %), según CoinDesk (estimación suya, no cifra de la empresa). El beneficio de 12 meses de 463 M $ baja a unos 300 M $, y el PER (años de beneficio que pagas) pasa de 23,1 a unos 36.",
+      "Cuenta con cifras: el DCF del script (flujo de 486 M $, valor base 38,30 $) pide un 11,1 % anual. Con un flujo normalizado de 300 M $, 11 % de descuento, crecimiento final del 2 % y caja neta de 1.490 M $, el precio pide un 28 % anual (cálculo propio). El objetivo de la empresa es +40 % en USDC, pero el USDC en circulación no crece en 12 meses y cada bajada de tipos recorta el margen.",
+      "Múltiplos (fuentes que no coinciden entre sí en fecha y definición): PayPal, PER futuro de 9-11x y EV/EBITDA de unas 7x (Multiples.vc, 2-12-2026; Webull). Coinbase, PER futuro de 28 a 55x (Multiples.vc, 8-11-2026; Webull) y EV/EBITDA futuro de unas 18x. Circle, con EV de unos 9.200 M $ y EBITDA ex-preventa de unos 540 M $ al año (cálculo propio con la estimación de CoinDesk), ronda las 17x: caro frente a PayPal y en línea con Coinbase, que tiene un negocio más diversificado."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA por debajo de unos 26 $ (valor base con margen del 8 %) o si el USDC volviera a crecer más de un 25 % interanual con el rendimiento de las reservas estable. A FAVOR, si el flujo libre recurrente sin preventa superase los 500 M $.",
+     "precio_que_pagaria": 19
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (12 meses)",
+     "valor": "23,1 (≈36 sin la venta de tokens ARC)",
+     "explicacion": "años de beneficio que pagas",
+     "pide": "15 como mucho",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "24,31 $",
+     "explicacion": "precio máximo según beneficio y valor contable",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "P/VC",
+     "valor": "3,21",
+     "explicacion": "precio frente al valor en libros",
+     "pide": "1,5 como mucho",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Caja neta",
+     "valor": "≈1.490 M $ (31-12-2025)",
+     "explicacion": "caja menos deuda",
+     "pide": "positiva",
+     "quien": "Taleb",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "6,5 %",
+     "explicacion": "caja que sobra tras invertir, frente a lo que pagas",
+     "pide": "8 % o más",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "USDC a final del 3T",
+     "valor": "73.900 M $ (plano en un año)",
+     "explicacion": "dólares digitales en circulación",
+     "pide": "creciendo",
+     "quien": "Wood",
+     "cumple": false
+    },
+    {
+     "que": "Rentabilidad de las reservas",
+     "valor": "3,5 % (−61 pb)",
+     "explicacion": "interés que cobra por las reservas",
+     "pide": "estable",
+     "quien": "Druckenmiller",
+     "cumple": false
+    },
+    {
+     "que": "Ingresos (3T)",
+     "valor": "+17 % (−8 % sin ARC)",
+     "explicacion": "cuánto crece el negocio",
+     "pide": "15 % o más",
+     "quien": "Wood",
+     "cumple": false
+    },
+    {
+     "que": "Reparto con distribuidores",
+     "valor": "≈51-56 % de los ingresos",
+     "explicacion": "lo que se lleva sobre todo Coinbase",
+     "pide": "bajo",
+     "quien": "Buffett",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "≈28 % al año (flujo normalizado de 300 M $)",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "24,1 $ (margen −83 %)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 18.9,
+    "base": 24.1,
+    "optimista": 37.7,
+    "margen_pct": -82.9,
+    "supuestos": "Damodaran. Flujo normalizado sin los 182 M $ de la preventa del token ARC: prudente 250 M $ creciendo un 4 %; base 300 M $ creciendo un 8 %; optimista 400 M $ creciendo un 15 %. Cinco años de crecimiento, 2 % después, descuento del 11 %, caja neta de 1.490 M $ (31-12-2025) y 242 M de acciones (dato de 2025). El DCF del script, con el flujo de 2025 (486 M $), da 32 / 38 / 46 $.",
+    "crecimiento_que_descuenta_pct": 28
+   },
+   "gestor": {
+    "razonado": "Seis en contra, seis a la espera y solo Wood a favor. El tercer trimestre parecía brillante (BPA de 0,84 $ frente a 0,42 $ esperado), pero 182 M $ vinieron de la preventa del token ARC, un ingreso único (The Block, CryptoSlate, American Banker). Sin ella, los ingresos caen un 8 %, el USDC está plano en un año y las reservas rinden un 3,5 % (−61 pb). Coinbase se queda con más de la mitad de los ingresos. Con un flujo normalizado de unos 300 M $, el precio de 44 $ exige crecer cerca de un 28 % al año. Hay caja (≈1.490 M $) y una red con futuro (Arc), pero los que dan precio no entrarían por encima de 19-27 $.",
+    "a_favor": [
+     "Segunda stablecoin del mundo, con 73.900 M $ en circulación y 13,9 billones $ movidos en cadena en el trimestre (+49 %).",
+     "Caja neta de unos 1.490 M $ y casi sin deuda.",
+     "Red Arc lanzada el 16-9-2026, con Visa, Mastercard y BlackRock como validadores."
+    ],
+    "en_contra": [
+     "El beneficio del 3T incluye 182 M $ únicos de la preventa del token ARC; sin ellos, los ingresos caen un 8 %.",
+     "USDC plano en un año (pese al objetivo del +40 % anual) y cuota de mercado a la baja (≈27 %).",
+     "Coinbase y otros distribuidores se llevan en torno al 51-56 % de los ingresos."
+    ],
+    "riesgos": [
+     "Bajadas de tipos: 25 pb menos son unos 180 M $ menos de ingresos brutos por reservas al año.",
+     "Competencia de Tether (≈60 % del mercado), PayPal, Stripe y los bancos.",
+     "Regulación (GENIUS en EE. UU., MiCA en la UE) y dependencia de Coinbase hasta 2029.",
+     "Volatilidad del 85 % anual y caída del 82 % desde la salida a bolsa."
+    ],
+    "que_cambiaria": [
+     "Un precio de unos 19-27 $: ahí verían margen Pabrai, Damodaran, Graham, Buffett y Paramés.",
+     "Que el USDC vuelva a crecer más de un 25 % al año con las reservas rindiendo de forma estable.",
+     "Un flujo libre recurrente (sin ventas de tokens) por encima de 500 M $.",
+     "Recompras con la caja o un reparto mejor con Coinbase."
+    ],
+    "precio_orientativo": "Paramés entraría hacia 27 $, Buffett 27 $, Graham 24 $, y Pabrai y Damodaran 19 $. Según el análisis, la mayoría vería margen por debajo de unos 19-27 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "finales de 02-2027",
+      "que": "Resultados del 4T 2026 y primera previsión de 2027 (fecha por confirmar)"
+     },
+     {
+      "fecha": "2027",
+      "que": "Decisiones de tipos de la Reserva Federal y regulación de las stablecoins"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -47.2,
+    "rentabilidad_5a_anual_pct": null,
+    "volatilidad_anual_pct": 84.9,
+    "peor_caida_5a_pct": -81.7,
+    "max_52": 140.0,
+    "min_52": 43.11
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: CRCL (11-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/CRCL/"
+  },
+  {
+   "nombre": "Circle: resultados del 3T 2026 (Business Wire en Morningstar)",
+   "enlace": "https://www.morningstar.com/news/business-wire/20261104960710/circle-reports-third-quarter-2026-results"
+  },
+  {
+   "nombre": "The Block: 3T 2026, preventa ARC y recorte de plantilla",
+   "enlace": "https://theblock.co/news/business/2026-11-04-circle-reports-865-million-in-q3-revenue-and-reserve-income-discloses-5-workforce-reduction-432671"
+  },
+  {
+   "nombre": "CryptoSlate: la venta de tokens oculta la caída de ingresos",
+   "enlace": "https://cryptoslate.com/circles-182-million-crypto-token-sale-masks-revenue-decline-as-usdc-business-weakens/"
+  },
+  {
+   "nombre": "American Banker: la preventa de ARC impulsa el 3T",
+   "enlace": "https://www.americanbanker.com/news/arc-token-presale-boosts-circle-revenue-for-q3"
+  },
+  {
+   "nombre": "The Block: reparto de ingresos con los socios",
+   "enlace": "https://theblock.co/news/business/2026-10-16-circle-usdc-revenue-split-partners-418826"
+  },
+  {
+   "nombre": "Circle: lanzamiento de la red Arc (16-9-2026)",
+   "enlace": "https://www.circle.com/pressroom/circle-launches-arc-mainnet-an-economic-operating-system-for-the-internet"
+  },
+  {
+   "nombre": "Unusual Whales: caída del 3-12-2026",
+   "enlace": "https://unusualwhales.com/news/circle-internet-group-stock-falls-steepest-drop-2026-12-03"
+  },
+  {
+   "nombre": "Multiples.vc: múltiplos de Coinbase",
+   "enlace": "https://multiples.vc/public-comps/coinbase-valuation-multiples"
+  },
+  {
+   "nombre": "Multiples.vc: múltiplos de PayPal",
+   "enlace": "https://multiples.vc/public-comps/paypal-valuation-multiples"
+  }
+ ]
+}
