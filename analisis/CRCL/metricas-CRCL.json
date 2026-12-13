@@ -1,0 +1,111 @@
+{
+ "ticker": "CRCL",
+ "nombre": "Circle Internet Group",
+ "precio": 44.08,
+ "moneda": "USD",
+ "fecha_precio": "11-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 11.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Resultados del 3T 2026 (4-11-2026; nota de Business Wire vía Morningstar y Finviz, Yahoo Finance, Blockonomi): ingresos totales e ingresos por reservas 865 M $ (+17 %), USDC medio en circulación 73.300 M $ (+8 %), USDC a final de trimestre 73.900 M $ (plano en un año), rentabilidad de las reservas 3,5 % (−61 pb), beneficio neto de operaciones continuadas 226 M $ (+5 %), BPA 0,84 $ (consenso 0,42 $), EBITDA ajustado 317 M $ (+85 %, nueva definición). Objetivo de crecimiento del USDC: 40 % anual a varios años. Beneficio de 12 meses 463 M $ y flujo libre 699 M $ (Yahoo); el salto del beneficio operativo del 3T (206 M $ frente a 34-46 M $) está sin explicar en las fuentes leídas. Deuda neta: caja de 1.527 M $ menos deuda de 37 M $ a 31-12-2025 (Yahoo) ≈ −1.490 M $; dato de cierre de 2025, sin el del 3T. Crecimiento 8 % (USDC medio). Descuento 11 % (cripto, dependencia de los tipos de interés). Bajada del 3-12-2026 por rebaja de Seaport a neutral y recortes de precio objetivo (TD Cowen)."
+ ],
+ "capitalizacion": 10678776720.0,
+ "per": 23.1,
+ "bpa": 1.911,
+ "p_vc": 3.21,
+ "vc_por_accion": 13.74,
+ "roe_pct": -3.6,
+ "roe_historico_pct": [
+  100.1,
+  13.2,
+  3.2,
+  -2.1
+ ],
+ "roic_pct": -2.0,
+ "anos": [],
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 8.9,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": -1490000000,
+ "deuda_sobre_patrimonio": 0.01,
+ "liquidez_corriente": 1.03,
+ "ncav_por_accion": 9.99,
+ "rentab_fcf_pct": 6.5,
+ "fcf_sobre_beneficio_pct": [
+  11.8,
+  237.6,
+  1686.9,
+  -699.1
+ ],
+ "numero_graham": 24.31,
+ "margen_graham_pct": -81.3,
+ "anos_con_beneficio": "2 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 4.0,
+   "base": 8.0,
+   "optimista": 12.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 11.0,
+  "punto_de_partida": "media del flujo libre de los 3 últimos años y de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 11.1,
+ "valor_por_accion": {
+  "prudente": 32.14,
+  "base": 38.3,
+  "optimista": 45.86
+ },
+ "margen_seguridad_pct": -15.1,
+ "precio_con_margen_30": 26.81,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -47.2,
+  "volatilidad_anual_pct": 84.9,
+  "peor_caida_5a_pct": -81.7,
+  "peor_caida_5a_desde_hasta": "16-06-2025 → 07-12-2026"
+ },
+ "rango_52_semanas": [
+  43.11,
+  140.0
+ ],
+ "desde_maximo_52s_pct": -68.5,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 214385000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 133416000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 55253000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 48221000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 226024000.0
+  }
+ ]
+}
