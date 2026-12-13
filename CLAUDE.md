@@ -2,15 +2,17 @@
 
 Análisis fundamental y técnico de empresas, lista de observación y niveles para operarlas.
 
-## Ahorro de límite: skill `enrutador`
+## Reparto entre modelos: skill `enrutador`
+- Tareas pesadas (mucho material o mucho análisis): aplica `enrutador` (`.claude/skills/enrutador/SKILL.md`). Las cortas, directas y sin ayudantes.
+- Si una skill ya fija el modelo de sus agentes (`inversores-legendarios`: 5 agentes con `sonnet`), no la envuelvas con el enrutador; aplícalo solo a lo que la skill no decide. Vale también para skills futuras.
 
-Las tareas de este repositorio suelen ser pesadas. Por defecto, antes de empezar una tarea que lea mucho material o que requiera mucho análisis, aplica la skill `enrutador` (`.claude/skills/enrutador/SKILL.md`): reparte el trabajo entre Haiku, Sonnet y Opus para gastar menos sin perder calidad.
+## Contexto y gasto
+- A los agentes se les pasan **rutas** (ficha, `.json`, `referencias/`), no el contenido: que lo lean ellos y devuelvan solo su bloque JSON.
+- De los scripts y los `.json`, saca a la conversación solo las líneas que hagan falta (resúmenes, `head`, campos concretos), nunca volcados enteros.
+- No cambies de modelo ni de esfuerzo a mitad de sesión sin motivo (rompe la caché).
+- Si un resultado falla por falta de conocimiento, sube el modelo; si es por poco esfuerzo, sube el esfuerzo.
+- Cada empresa es una tarea independiente: entre análisis conviene `/clear`, o `/compact` si el contexto crece.
 
-- Las tareas cortas o sencillas, hazlas directamente, sin ayudantes (camino A del enrutador).
-- Si una skill ya dice qué modelo usar para sus agentes (por ejemplo, `inversores-legendarios` lanza sus 5 agentes con `sonnet`), sigue lo que dice esa skill y no la envuelvas otra vez con el enrutador. Aplícalo solo a lo que la skill no decide: el material extra, los resúmenes o las tareas que no la usan.
-- Cualquier skill que se añada en el futuro sigue la misma regla.
-
-## Skills del repositorio
-
-- `inversores-legendarios`: analiza una acción con los métodos de 13 inversores y genera un informe PDF. Uso: `/inversores-legendarios Inditex` o `/inversores-legendarios Santander vs BBVA`.
-- `enrutador`: reparto de tareas entre modelos. Se aplica solo según lo de arriba, o a mano con `/enrutador <tarea>`.
+## Convenciones de `analisis/TICKER/`
+- `empresa-`, `ajustes-`, `metricas-` y `ficha-TICKER.md`, `datos.json` e `informe-inversores-TICKER.pdf/.html`.
+- Antes de cada commit, borra `.claude/skills/inversores-legendarios/scripts/__pycache__` (lo crea importar `metricas.py`).
