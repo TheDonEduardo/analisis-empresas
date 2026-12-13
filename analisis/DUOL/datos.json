@@ -1,0 +1,389 @@
+{
+ "fecha": "13-12-2026",
+ "titulo": "Duolingo ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "DUOL",
+   "nombre": "Duolingo, Inc.",
+   "bolsa": "Nasdaq",
+   "sector": "Tecnología de consumo: educación digital",
+   "que_hace": "Aplicación para aprender idiomas, matemáticas, música y ajedrez. Es gratis con anuncios y cobra suscripciones (Super y funciones con IA).",
+   "precio": 166.38,
+   "moneda": "USD",
+   "fecha_precio": "11-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "MEDIA",
+   "frase": "Usuarios +29 % y 1.306 M $ de caja neta, pero a 53 veces beneficio y restando el pago en acciones no queda margen.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 9,
+    "en_contra": 3,
+    "nota": 39
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 92,
+     "frase": "A 166,38 $ pagas 53 veces el beneficio y 5,8 veces el valor contable; el número de Graham es 45,11 $. Es esperanza, no resultados.",
+     "razones": [
+      "PER (años de beneficio que pagas) de 53,1 y P/VC (precio frente al valor en libros) de 5,76: el producto es unas 306 veces, frente al máximo de 22,5 (metricas-DUOL.json, 11-12-2026).",
+      "Número de Graham de 45,11 $, o sea un 73 % por debajo del precio. El net-net (activo corriente menos todo el pasivo) es 16,97 $ por acción, un 10 % del precio (metricas-DUOL.json).",
+      "El balance sí pasa: liquidez corriente de 2,61, deuda/patrimonio de 0,07 y caja neta de unos 1.306 M $. Los beneficios son de 3 años de 4, y el de 2025 (414 M $) lo infló un crédito fiscal puntual de 292 M $. Con 146 M $ de beneficio de 12 meses el PER real ronda 53 (ficha, 8-K de la SEC del 3T 2026)."
+     ],
+     "cambiaria": "Un precio cercano a 45 $ (número de Graham), o beneficios por acción varias veces mayores que los 3,13 $ actuales, estables durante varios años y sin tirón fiscal.",
+     "precio_que_pagaria": 45.11
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Un hábito diario de 64,9 millones de usuarios es un foso real, pero un ROIC del 8,1 % y el pago en acciones piden un precio más bajo.",
+     "razones": [
+      "Foso de marca y hábito: 64,9 M de usuarios diarios (+29 %) y 13,1 M de suscriptores de pago (+14 %) en el 3T 2026 (8-K de la SEC, 3-11-2026). Los análisis de prensa sitúan el foso en el hábito y la progresión, no en el contenido de IA, que un chatbot puede copiar. La victoria no está decidida (Motley Fool/Nasdaq, 2026; fuentes secundarias).",
+      "Rentabilidad menos sólida de lo que parece: el ROE del 38,1 % está inflado por el crédito fiscal de 2025. Con 146 M $ ronda el 11 %, y el ROIC es del 8,1 %. Está lejos del 15 % estable que pide este método (metricas-DUOL.json). Sin deuda financiera y con 1.400 M $ de caja.",
+      "Reparto del dinero: las acciones suben un 15,5 % desde 2022. El pago en acciones fue de unos 137 M $ en 2025, un 13 % de las ventas y alrededor de un 35 % del flujo libre de 395 M $ (dato de un agregador, sin confirmar en el 10-K). Las recompras son de 6,4 M $ en el 3T dentro de un programa de 400 M $ (8-K del 4T 2025). Con flujo de partida de 280 M $ y 10 % de crecimiento, el DCF da 146 $ (ficha)."
+     ],
+     "cambiaria": "Un precio de unos 115-120 $ (descuento del 20 % sobre los 146 $ del escenario con pago en acciones), o recompras que compensen de verdad la dilución y un ROIC estable por encima del 15 %.",
+     "precio_que_pagaria": 117
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 52,
+     "frase": "Lo que la hundiría: chatbots gratis, márgenes a la baja y pagar con acciones. Con el beneficio operativo cayendo 45 a 24 M $, esto va al montón de demasiado difícil.",
+     "razones": [
+      "Primera, la IA sustituye a la app. Segunda, el beneficio operativo baja tres trimestres seguidos (45 → 34 → 24 M $ en 2026) con los usuarios al alza. Tercera, la dilución: +15,5 % de acciones desde 2022 (ficha; 8-K del 3T 2026). La primera ya provocó una caída del 83 % entre 12-5-2025 y 6-4-2026.",
+      "La empresa renuncia a ventas a propósito: según un post secundario (sin verificar), cedió más de 50 M $ de ventas esperadas para mejorar la versión gratis. El propio Luis von Ahn dijo que prioriza usuarios en 2026, con menor crecimiento de reservas y menor rentabilidad a corto plazo (resultados 4T 2025, 26-2-2026). La calidad se ve en 75,3 M $ de flujo libre trimestral, pero el rumbo de los márgenes no está claro.",
+      "Precio: EV/EBIT de 44,2 y rentabilidad del flujo libre del 5,1 %. El precio descuenta un crecimiento del 6,5 % anual del flujo libre durante 5 años, no una locura (metricas-DUOL.json), pero deja poco margen si la IA muerde. No he hallado datos del voto y las participaciones de Von Ahn (sin dato)."
+     ],
+     "cambiaria": "Beneficio operativo trimestral que vuelva a subir con los usuarios creciendo por encima del 20 %, o un precio sensiblemente menor (por debajo de unos 120 $) con las reservas aguantando el 12 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Flujo de caja barato y mercado de espaldas",
+     "voto": "EN CONTRA",
+     "confianza": 78,
+     "frase": "Con un flujo libre del 5,1 % y 44,2 veces el beneficio operativo, esto no es una ganga. Y el miedo ya se ha ido.",
+     "razones": [
+      "Rentabilidad del flujo de caja libre (caja que queda tras invertir) del 5,1 %, lejos del 10 % que pide su método (metricas-DUOL.json).",
+      "EV/EBIT (valor de la empresa entre beneficio operativo) de 44,2 frente a un umbral de 8. Se paga cara la esperanza (metricas-DUOL.json).",
+      "El miedo ha bajado: tras la caída del 83 % (12-5-2025 a 6-4-2026) la acción casi se ha duplicado y cotiza solo un 15,9 % bajo su máximo de 52 semanas. Los directivos venden y casi no compran (ver riesgos), y la recompra es de 6,4 M $ en el 3T, frente a un programa de 400 M $ (ficha)."
+     ],
+     "cambiaria": "Un precio cercano a 90 $ (el mínimo de 52 semanas es 87,89 $), con flujo libre por encima del 10 % y compras claras de directivos.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "El peor caso se aguanta: 1.306 M $ de caja neta y casi sin deuda. Pero un 6,5 % de descuento no es el 50 % que pido.",
+     "razones": [
+      "El peor caso es aguantable: caja e inversiones de unos 1.400 M $, deuda de 94 M $ (arrendamientos), deuda/patrimonio de 0,07 y liquidez corriente de 2,61 (ficha y metricas-DUOL.json).",
+      "Descuento escaso: el valor prudente del DCF (flujos descontados) es 177,85 $ frente a 166,38 $, un margen de 6,5 %. Si el pago en acciones resta un 30 % al flujo, el valor baja a 146 $ con un crecimiento del 10 % (ficha).",
+      "Riesgo de negocio real: que los chatbots de IA sustituyan a la app fue la causa de la caída del 83 %. El negocio es sencillo, pero eso no se puede descartar (ficha y Finviz)."
+     ],
+     "cambiaria": "Un precio de 89 $ o menos (el 50 % del valor prudente) o pruebas de que el uso de chatbots complementa a la app en lugar de sustituirla.",
+     "precio_que_pagaria": 89
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente a diez años",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Buen negocio sin deuda, pero a 166 $ el valor prudente de 177,85 $ apenas deja margen y la dilución es del 15,5 %.",
+     "razones": [
+      "Valor prudente de 177,85 $ frente a un precio de 166,38 $: margen del 6,5 %. El margen de seguridad base es del 22,2 % y el precio descuenta un crecimiento del 6,5 % anual (metricas-DUOL.json).",
+      "Negocio sano: sin deuda financiera y 13,1 M de suscriptores de pago (+14 %) con 64,9 M de usuarios diarios (+29 %), según la nota de resultados del 3-11-2026 (SEC). Pero el beneficio operativo trimestral baja (45, 34, 24 M $ en 2026) y las acciones han subido un 15,5 % desde 2022 por el pago en acciones.",
+      "Ya no está castigada del todo: ha rebotado desde el mínimo de abril. Jefferies subió el objetivo a 220 $ con recomendación de mantener el 11-12-2026 (resumen de búsqueda, sin abrir la fuente). Y no se sabe si dentro de 10 años la IA habrá erosionado el producto."
+     ],
+     "cambiaria": "Una caída hacia 125 $ (valor prudente con un 30 % de margen), o beneficio operativo estabilizado y sin dilución.",
+     "precio_que_pagaria": 125
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "A su manera: los usuarios vuelan (+29 %), pero las reservas crecen un 12 % y se pagan 53 años de beneficio. El PEG sale por encima de 4.",
+     "razones": [
+      "Categoría: crecimiento rápido en usuarios (64,9 M diarios, +29 %), pero en dinero va más cerca de «robusta»: reservas +12 % y ventas +14 % en el 3T 2026 (carta a accionistas, SEC).",
+      "PEG (PER entre crecimiento): PER de 53,1 sobre beneficio de 146 M $ sin el efecto fiscal de 2025 (metricas-DUOL.json). Con crecimiento del 12 % da 4,4; con el 18 % de ventas previsto para 2026 da 2,9. Ambos superan 2, que es caro. Con el beneficio de 414 M $ el PER saldría falsamente bajo, así que no se usa. El crecimiento del beneficio por acción no es calculable: el archivo no lo trae («sin dato»).",
+      "El beneficio operativo baja tres trimestres seguidos (45, 34 y 24 M $ en 2026, ficha) mientras los usuarios suben. La historia no se ve aún en los márgenes. La caja neta de 1.306 M $ y la deuda casi nula sí gustan."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si el beneficio operativo vuelve a crecer y el PEG baja de 2 (precio en torno a 90-100 $ con el beneficio actual), o si las reservas se aceleran por encima del 20 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad y 15 puntos",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "A su manera: recorrido enorme (chess ya tiene 10 M de usuarios diarios) y mucha inversión, pero faltan datos sobre dirección y plantilla.",
+     "razones": [
+      "Puntos que cumple con evidencia (unos 8 de 15): producto con recorrido (ajedrez en 10 M de usuarios diarios, matemáticas y música), inversión fuerte en desarrollo (+25 % interanual a 92,2 M $ en el 2T 2026, 10-Q de la SEC), usuarios diarios +29 % y caja de unos 1.400 M $ sin deuda financiera.",
+      "Puntos dudosos: los márgenes empeoran (beneficio operativo de 45 a 24 M $ en 2026), la monetización va por detrás de los usuarios (reservas +12 % frente a usuarios +29 %), y la dilución por pago en acciones es del 15,5 % desde 2022.",
+      "Opinión de empleados y clientes: no hay dato. La tercera búsqueda se cortó por límite de uso y en las dos primeras no salió nada. Sin ese «rumor» (scuttlebutt) Fisher no cierra el voto. El bonus de dirección ligado a crecer un 25 % o más en usuarios (11,4 M $ en el 3T) también pide cuidado."
+     ],
+     "cambiaria": "A FAVOR si opiniones de empleados y clientes confirman buena dirección y los márgenes dejan de caer en 2027. EN CONTRA si la monetización del ajedrez y de Super falla y las reservas siguen en el 12 % o menos.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "A su manera: una plataforma con 64,9 M de usuarios diarios (+29 %) que usa IA para enseñar, con ajedrez y matemáticas como nuevos mercados.",
+     "razones": [
+      "Escala y efecto de red: 64,9 M de usuarios diarios (+29 %) y 13,1 M de suscriptores de pago (+14 %) en el 3T 2026 (carta a accionistas, SEC). Ventas previstas para 2026: +18 %.",
+      "Mercados nuevos: el ajedrez ya tiene 10 M de usuarios diarios y la empresa dice que lo monetizará (pruebas gratuitas más largas, compras dentro de la app, cursos). Matemáticas crece como los idiomas y música se está rediseñando (Finviz, 247wallst, indmoney).",
+      "Pegas: las ventas crecen un 14 % y las reservas un 12 %, por debajo del 15 % que ella pide. La integración de Max en Super (Max lleva IA) puede restar ingresos. La IA generalista es a la vez palanca y amenaza: causó la caída del 83 % entre mayo de 2025 y abril de 2026."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si las reservas siguen por debajo del 15 % durante 2027 sin que se monetice el ajedrez. Subiría su confianza con reservas por encima del 20 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A su manera: los usuarios aceleran un 29 %, pero el beneficio operativo cae tres trimestres seguidos (45, 34, 24 M $) y el precio ya rebotó.",
+     "razones": [
+      "Tendencia mixta: usuarios diarios 64,9 M (+29 %), pero reservas (lo cobrado en el trimestre) solo +12 % y suscriptores de pago +14 %; guía de 4T con reservas +13 % y EBITDA ajustado de ≈84 M $, plano interanual (ficha-DUOL.md; 247wallst y Finviz, 3-11-2026).",
+      "Sin previsión para 2027: la empresa no la ha dado y el consenso de analistas espera un crecimiento de ingresos de ≈12,1 % en los próximos 12 meses (247wallst, 3-11-2026; cifra aproximada, las fuentes difieren). El precio descuenta un 6,5 % anual de flujo libre (metricas-DUOL.json), por debajo de lo previsto: no es una expectativa exigente, pero la tendencia de márgenes es a la baja.",
+      "Asimetría poco clara: el DCF base da 213,89 $ frente a 166,38 $ (margen del 22,2 %), pero la acción ya casi se duplicó desde el mínimo del 6-4-2026 y la dirección advierte de gastos que crecen más que los ingresos en el 4T (StockStory/247wallst). El EBITDA del 3T incluye 11,4 M $ de un bonus ligado a usuarios."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si el beneficio operativo deja de bajar y las reservas se aceleran por encima del 15 % en 2027 (previsión de febrero), o con un precio de ≈150 $ (cerca del valor con margen del 30 %, 149,72 $). Pasaría a EN CONTRA si las reservas bajan del 10 % o el beneficio operativo cae de nuevo en el 4T.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Negocio sencillo, 1.306 M $ de caja neta y 75 M $ de flujo libre en el trimestre. Pero con la IA como riesgo y a 53 veces beneficio, esperaría.",
+     "razones": [
+      "Es sencilla y genera caja: 395 M $ de flujo libre de 12 meses (rentabilidad del 5,1 %), sin deuda financiera y con ≈1.400 M $ de caja e inversiones (3T 2026, SEC). Predecible a medias: el riesgo de que los chatbots de IA sustituyan a la app tumbó la acción un 83 % entre mayo de 2025 y abril de 2026.",
+      "Palanca de recompra: el programa es de 400 M $ (feb-2026) y solo se han gastado 6,4 M $ en el 3T. Es el 5 % de la capitalización de 7.758 M $, pero casi sin ejecutar. Lo gastado hasta ahora no compensa el pago en acciones (sin dato del importe: no se pudo buscar). No hay ninguna palanca de dirección ni de venta de divisiones confirmada.",
+      "Poder de precios: los suscriptores de pago crecen un 14 %, bastante menos que los usuarios diarios (+29 %). Eso sugiere que monetizar a los nuevos usuarios cuesta más. El margen operativo baja mientras se invierte en IA y marketing, y se paga un bonus ligado al +25 % de usuarios diarios (11,4 M $ en el EBITDA del 3T)."
+     ],
+     "cambiaria": "A FAVOR si la empresa usa buena parte de los 1.400 M $ de caja en recompras netas de la dilución, y el precio baja a niveles de 120-130 $. EN CONTRA si los suscriptores de pago crecen por debajo del 10 % o el beneficio operativo sigue cayendo.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Que el golpe no te mate",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A su manera: el balance resiste (1.306 M $ de caja neta), pero una acción que cayó un 83 % vive de una sola narrativa.",
+     "razones": [
+      "Balance robusto: caja e inversiones ≈1.400 M $, deuda de solo 94 M $ (arrendamientos), liquidez corriente 2,61 (ficha-DUOL.md, 3T 2026, nota 8-K de la SEC).",
+      "Historial de golpes: volatilidad anual del 50,2 % y peor caída del −83 % entre el 12-5-2025 y el 6-4-2026 (metricas-DUOL.json). El mercado ha mostrado que puede desplomar la acción por una idea, la IA, sin que el negocio se hunda.",
+      "Fragilidad del precio: PER (años de beneficio que pagas) de 53,1 y EV/EBIT de 44,2 exigen que nada salga mal. Además, las acciones suben un 15,5 % desde 2022 por el pago en acciones, lo que diluye a los dueños (metricas-DUOL.json). Compromiso de los directivos con su propio dinero (skin in the game): sin dato en el archivo, sin confirmar."
+     ],
+     "cambiaria": "Pasaría a A FAVOR con un precio cerca de 100-120 $ (donde ya hubo dudas: mínimo de 52 semanas 87,89 $) o con pruebas de que los chatbots no frenan a los suscriptores de pago. Pasaría a EN CONTRA si vuelve el pánico con deuda o con caída de usuarios.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Con el pago en acciones restado, el valor base ronda 161 $ y el precio de 166,38 $ ya paga ese crecimiento: no hay margen.",
+     "razones": [
+      "El DCF del archivo (flujo libre de 395 M $, sin restar el pago en acciones) da 178 / 214 / 258 $ y descuenta un 6,5 % anual. Pero el flujo de «dueño» es menor: las acciones suben un 15,5 % desde 2022 (metricas-DUOL.json).",
+      "Con el pago en acciones en torno al 30 % del flujo (hipótesis de la ficha, no un dato), el flujo de partida es de 280 M $. Entonces el escenario del 10 % da 146 $ y el del 15 % da 183 $. El precio actual exige un 12-13 % anual durante 5 años (interpolación mía). Es posible, pero ajustado: las reservas crecen un 12 % y el 4T se prevé al +13 % (3T 2026, SEC).",
+      "Múltiplos: PER 53,1 y EV/EBIT 44,2 de Duolingo. Spotify tiene PER 44,4 y EV/EBITDA 33,7 (nov-2026); Match Group, PER 14,7 y EV/EBITDA 9,7 (sep-2026) (multiples.vc, con FactSet y Morningstar). Duolingo cotiza por encima de Spotify, y el beneficio operativo baja desde hace tres trimestres: 45, 34 y 24 M $."
+     ],
+     "cambiaria": "Pasaría a A FAVOR por debajo de unos 115 $ (30 % menos que el valor base ajustado), o si el beneficio operativo vuelve a subir con usuarios al +25 % o más. Pasaría a EN CONTRA si las reservas crecen menos del 10 % y los usuarios de pago se frenan.",
+     "precio_que_pagaria": 115
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (12 meses, sin efecto fiscal)",
+     "valor": "53,1",
+     "explicacion": "años de beneficio que pagas",
+     "pide": "15 como mucho",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "45,11 $",
+     "explicacion": "precio máximo según beneficio y valor contable",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROIC",
+     "valor": "8,1 %",
+     "explicacion": "rentabilidad del capital invertido",
+     "pide": "más del 12 %",
+     "quien": "Munger",
+     "cumple": false
+    },
+    {
+     "que": "Caja neta",
+     "valor": "≈1.306 M $",
+     "explicacion": "caja menos deuda",
+     "pide": "positiva",
+     "quien": "Taleb",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "5,1 % (antes del pago en acciones)",
+     "explicacion": "caja que sobra tras invertir, frente a lo que pagas",
+     "pide": "8 % o más",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "EV/EBIT",
+     "valor": "44,2",
+     "explicacion": "precio de toda la empresa frente a su beneficio operativo",
+     "pide": "10 o menos",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Usuarios diarios",
+     "valor": "64,9 M (+29 %)",
+     "explicacion": "cuánta gente la usa cada día",
+     "pide": "creciendo rápido",
+     "quien": "Wood",
+     "cumple": true
+    },
+    {
+     "que": "Reservas",
+     "valor": "+12 %",
+     "explicacion": "lo que cobra en el trimestre",
+     "pide": "15 % o más",
+     "quien": "Wood",
+     "cumple": false
+    },
+    {
+     "que": "PEG",
+     "valor": "2,9-4,4",
+     "explicacion": "PER frente al crecimiento",
+     "pide": "1 o menos",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Dilución desde 2022",
+     "valor": "+15,5 % de acciones",
+     "explicacion": "pago en acciones a la plantilla",
+     "pide": "acciones a la baja",
+     "quien": "Ackman",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "161 $ (margen −3 %)",
+     "explicacion": "lo que vale restando el pago en acciones",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 131,
+    "base": 161,
+    "optimista": 183,
+    "margen_pct": -3.3,
+    "supuestos": "Damodaran. DCF con descuento del 10 %, crecimiento final del 2 % y caja neta de 1.306 M $ sumada. Flujo de partida de 280 M $: los 395 M $ de flujo libre de 12 meses menos un 30 % por el pago en acciones (un agregador lo sitúa en unos 137 M $ en 2025, sin confirmar en el 10-K). Prudente: crecimiento del 8 %; base: 12 %; optimista: 15 %. Sin restar el pago en acciones, el DCF del script da 178 / 214 / 258 $.",
+    "crecimiento_que_descuenta_pct": 12.7
+   },
+   "gestor": {
+    "razonado": "La calidad del producto no se discute: 64,9 M de usuarios diarios (+29 %), 13,1 M de suscriptores de pago, 1.306 M $ de caja neta y 395 M $ de flujo libre. Pero el dinero va por detrás de los usuarios (reservas +12 %), el beneficio operativo baja tres trimestres seguidos (45 → 34 → 24 M $) y el pago en acciones diluye un 15,5 % desde 2022. Restando ese pago, el valor base ronda 161 $, casi el precio. Nueve esperan a un precio de 89-125 $ o a que los márgenes vuelvan a subir; Wood la compraría por la IA y los nuevos mercados; Graham, Burry y Lynch la ven cara.",
+    "a_favor": [
+     "64,9 M de usuarios diarios (+29 %) y 13,1 M de suscriptores de pago (+14 %) en el 3T 2026.",
+     "Caja neta de unos 1.306 M $ sin deuda financiera; flujo libre de 395 M $ en 12 meses.",
+     "Nuevos mercados: ajedrez con 10 M de usuarios diarios, matemáticas y música."
+    ],
+    "en_contra": [
+     "PER de 53 y EV/EBIT de 44 con el beneficio operativo cayendo tres trimestres seguidos.",
+     "Reservas +12 %, muy por debajo del +29 % de usuarios: monetizar cuesta más.",
+     "Dilución del 15,5 % desde 2022 por pago en acciones; recompras de solo 6,4 M $ en el 3T."
+    ],
+    "riesgos": [
+     "Que los chatbots de IA sustituyan a una app de idiomas (la causa de la caída del 83 % en 2025-2026).",
+     "Que los márgenes sigan bajando por la inversión en IA y marketing.",
+     "Sin previsión para 2027 todavía.",
+     "Volatilidad del 50 % anual."
+    ],
+    "que_cambiaria": [
+     "Un precio de unos 115-125 $: Buffett, Paramés y Damodaran verían margen (Pabrai pide 89 $).",
+     "Que el beneficio operativo vuelva a subir con los usuarios por encima del 25 %.",
+     "Recompras grandes con la caja que compensen la dilución.",
+     "Una previsión de 2027 con reservas por encima del 15 %."
+    ],
+    "precio_orientativo": "Paramés entraría hacia 125 $, Buffett 117 $, Damodaran 115 $ y Pabrai 89 $. Según el análisis, la mayoría vería margen por debajo de unos 115-125 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "finales de 02-2027",
+      "que": "Resultados del 4T y del año 2026 y primera previsión de 2027 (fecha por confirmar)"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -15.2,
+    "rentabilidad_5a_anual_pct": 9.7,
+    "volatilidad_anual_pct": 50.2,
+    "peor_caida_5a_pct": -83.0,
+    "max_52": 197.75,
+    "min_52": 87.89
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: DUOL (11-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/DUOL/"
+  },
+  {
+   "nombre": "SEC: nota de resultados del 3T 2026 (8-K)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001562088/000162828026069474/q3fy26duolingo9-30x26xpres.htm"
+  },
+  {
+   "nombre": "SEC: carta a accionistas del 3T 2026",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001562088/000162828026069474/q3fy26duolingo9-30x26share.htm"
+  },
+  {
+   "nombre": "Duolingo: resultados del 4T 2025 (recompra de 400 M $)",
+   "enlace": "https://investors.duolingo.com/news-releases/news-release-details/duolingo-reports-fourth-quarter-and-full-year-2025-results"
+  },
+  {
+   "nombre": "Quartr: resumen del 3T 2026",
+   "enlace": "https://quartr.com/events/duolingo-inc-duol-q3-2026_3P0xhxPR"
+  },
+  {
+   "nombre": "247wallst: Duolingo 3T 2026",
+   "enlace": "https://247wallst.com/cards/duolingo-q3-2026-earnings-duol-01m6hkzaqtk5596n48x4pxv0q5"
+  },
+  {
+   "nombre": "Finviz: usuarios frente a suscriptores y beneficio del 4T",
+   "enlace": "https://finviz.com/news/415042/duolingos-user-surge-clears-the-whisper-but-paid-subscribers-and-q4-profits-still-trail-the-dau-story"
+  },
+  {
+   "nombre": "Motley Fool: 3 riesgos de Duolingo en 2026",
+   "enlace": "https://www.fool.com/investing/2026/02/17/3-risks-duolingo-investors-should-watch-in-2026/"
+  },
+  {
+   "nombre": "Tickerleague: pago en acciones (sin confirmar)",
+   "enlace": "https://tickerleague.com/companies/DUOL/financials/sbc-expense"
+  },
+  {
+   "nombre": "multiples.vc: múltiplos de Spotify",
+   "enlace": "https://multiples.vc/public-comps/spotify-valuation-multiples"
+  }
+ ]
+}
