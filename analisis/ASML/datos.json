@@ -1,0 +1,377 @@
+{
+ "fecha": "14-12-2026",
+ "titulo": "ASML ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "ASML",
+   "nombre": "ASML Holding N.V.",
+   "bolsa": "Nasdaq",
+   "sector": "Tecnología: equipos para fabricar semiconductores",
+   "que_hace": "Fabrica las máquinas de litografía que imprimen los chips. Es el único fabricante del mundo de máquinas EUV (ultravioleta extremo), imprescindibles para los chips más avanzados. Clientes: TSMC, Samsung, Intel, SK Hynix… Sede en Países Bajos; cuentas en euros.",
+   "precio": 1313.11,
+   "moneda": "USD",
+   "fecha_precio": "11-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "MEDIA",
+   "frase": "Monopolio de las máquinas EUV con demanda mayor que la oferta hasta 2028, pero a 36 veces beneficio el precio ya pide un 18 % de crecimiento anual.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 10,
+    "en_contra": 2,
+    "nota": 42
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 95,
+     "frase": "A la manera de Graham: pagar 1.313 $ cuando el número de Graham marca 213 $ es comprar esperanza, no resultados demostrados.",
+     "razones": [
+      "PER (precio entre beneficio por acción) de 36,0 frente al máximo de 15, y P/VC (precio entre valor contable) de 23,8 frente a 1,5. El producto de ambos es unos 856, frente a un tope de 22,5 (metricas-ASML.json).",
+      "El número de Graham (lo máximo que pagaría) es 212,96 $, un 516 % por debajo del precio. El «net-net» (activo corriente menos todas las deudas, por acción) es −0,88 $, así que no aplica (metricas-ASML.json).",
+      "Liquidez corriente de 1,26 frente al mínimo de 2. En parte se debe a los anticipos de clientes, que son pasivo. Sí cumple 4 de 4 años con beneficio y tiene caja neta de unos 9.050 M $ (ficha-ASML.md)."
+     ],
+     "cambiaria": "Solo con un precio cercano a 213 $ (un 84 % menos que hoy) o con un PER por debajo de 15. En la práctica no entraría con este tipo de negocio.",
+     "precio_que_pagaria": 212.96
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 70,
+     "frase": "A la manera de Buffett: un foso único en máquinas EUV y un ROE del 50 %, pero a 1.313 $ el precio ya no deja margen.",
+     "razones": [
+      "Foso: es el único fabricante de máquinas EUV, imprescindibles para los chips más avanzados. El ROE (rentabilidad sobre el patrimonio) fue 63,8 / 58,3 / 41,0 / 49,0 % en cuatro años y el ROIC (sobre el capital invertido) es 56,6 % (ficha-ASML.md, metricas-ASML.json).",
+      "Cuentas limpias: deuda sobre patrimonio de 0,21, con caja neta de unos 9.050 M $. La caja real es de 1,15 veces el beneficio de media (127 / 41 / 120 / 115 %), con el año 2023 flojo por el ciclo. Las recompras suben de 500 M € en 2024 a 5.950 M € en 2025.",
+      "Precio frente a valor: el DCF (flujos de caja descontados al 9 %) da 901 / 1.115 / 1.375 $ en los casos prudente, base y optimista. El margen de seguridad es −17,8 % y el precio descuenta un 18,1 % anual de crecimiento del flujo libre, por encima del 15 % del caso base (metricas-ASML.json)."
+     ],
+     "cambiaria": "Entraría con la acción cerca de 1.000-1.100 $, por debajo o en torno al valor base de 1.115 $. También si el flujo libre normalizado se confirma muy por encima de los 14.070 M $ supuestos.",
+     "precio_que_pagaria": 1115
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "A la manera de Munger: calidad enorme, pero un ciclo de chips, tres clientes y un 36 de PER pueden hundir a quien pague el precio completo.",
+     "razones": [
+      "Lo que la hundiría, primero: (1) controles de exportación a China, con un 42 % de ventas en 2025 y sin dato fiable de 2026; (2) concentración en TSMC, Samsung e Intel y dependencia del gasto en IA; (3) un solo proveedor clave de ópticas (Zeiss) (ficha-ASML.md).",
+      "El negocio es cíclico: en 2023-2024 el beneficio se estancó (7.839 y 7.572 M €) y en 2022 la acción cayó un 52,7 %. Este historial pesa más con un PER de 36 (metricas-ASML.json).",
+      "La calidad es clara: ROIC de 56,6 %, el patrimonio crece de 8.811 M € en 2022 a 19.612 M € en 2025 y el 3T 2026 marca ventas récord de 11.662 M €. Pero el flujo de caja de 12 meses incluye anticipos de clientes y el precio exige que nada falle (ficha-ASML.md)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR con la acción en torno a 900-1.000 $, por debajo del valor prudente de 901 $ más un pequeño colchón. También si China y la concentración de clientes dejan de ser un riesgo visible.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata donde nadie quiere mirar",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "La caja libre rinde un 2,8 % y EV/EBIT es 30,1: no es una ganga, es una acción cara que ha caído un 34 %.",
+     "razones": [
+      "Rentabilidad del flujo libre (caja que queda tras inversiones) de 2,8 % con el flujo normalizado, frente al 10 % que pide este método (metricas-ASML.json). Con el flujo real de 12 meses, inflado por anticipos, subiría a ~4,5 %, y aun así sería pobre.",
+      "EV/EBIT (valor de empresa entre beneficio operativo) de 30,1 frente a un umbral de 8. Con deuda no hay problema (caja neta ≈9.050 M $, deuda/patrimonio 0,21), pero el precio no deja margen.",
+      "El mercado no la odia: cae un 34,3 % desde el máximo de 52 semanas, pero sube un 21,5 % en un año y sigue a 36 veces beneficio. Los directivos vendieron en enero y febrero de 2026 (Fouquet, Dassen y otros) y solo se registra una compra de consejera (Conix, 254 acciones, 13-2-2026). Recompras de solo el 1,2 % de la capitalización ( ficha)."
+     ],
+     "cambiaria": "Una caída hasta ~500-600 $ (flujo libre sobre el 5-6 %, EV/EBIT en torno a 15) con directivos comprando, o que el beneficio normalizado se duplicara sin que el precio se moviera.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 70,
+     "frase": "El peor caso se aguanta (caja neta de 9.050 M $), pero comprar a 1.313 $ con valor base de 1.115 $ es pagar de más.",
+     "razones": [
+      "Peor caso: sobrevive de sobra. Caja e inversiones de 12.735 M € frente a 4.391 M € de deuda, y beneficio positivo los 4 años. Pero el negocio es cíclico: el beneficio se estancó en 2023-2024 y la acción cayó un 52,7 % en 2021-22 (metricas-ASML.json).",
+      "Descuento: el valor base del DCF (flujos descontados) es 1.115 $ y el precio es un 17,8 % superior (margen de seguridad −17,8 %). Pabrai pide pagar el 50-70 % del valor, es decir, 557-780 $ (precio con margen del 30 %: 780 $).",
+      "Negocio sencillo en su fondo, con monopolio de EUV y ROIC (rentabilidad del capital invertido) del 56,6 %. Pero el capital no es el problema: el riesgo está en pocos clientes (TSMC, Samsung, Intel), los controles de exportación a China y la dependencia de Zeiss (ficha). Un posible veto a máquinas DUV (MATCH Act) mueve la acción, aunque no es ley y viene de medios sin confirmar oficialmente."
+     ],
+     "cambiaria": "Un precio por debajo de ~780 $ (30 % bajo el valor base) pasaría el voto a A FAVOR; sobre ~600 $ con confianza alta.",
+     "precio_que_pagaria": 780
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente frente a precio, a diez años",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "Dentro de diez años seguirá siendo imprescindible, pero 1.313 $ está un 46 % por encima de mi valor prudente de 901 $.",
+     "razones": [
+      "Valor prudente del DCF de 901 $ (crecimiento del 11 % durante 5 años, descuento del 9 %). El precio está un 46 % por encima; el precio actual descuenta un 18,1 % anual de crecimiento del flujo libre (metricas-ASML.json).",
+      "Calidad y deuda: ROE 50,5 % (historia 63,8/58,3/41,0/49,0 %), caja neta y 4 años de 4 con beneficio. Es un negocio entendible con ventaja única (único fabricante de EUV) y más fuerte probablemente en 2036. La cuenta de 2026 (ventas 44.000-45.000 M €, +35 %) no es la normal de un ciclo.",
+      "Moda: no está castigada de verdad. Es la acción de la inteligencia artificial, cotiza a PER 36 y a P/VC 23,8, y la caída del 34 % viene de ese pico de euforia, no de miedo (Nasdaq/TradingKey: ventas del sector por la ley MATCH, de la que no hay confirmación oficial)."
+     ],
+     "cambiaria": "Un precio cercano a 900 $, o un descenso del PER hacia 25, con la demanda de 2027-2028 todavía sin cubrir. Si el beneficio normalizado subiera de forma sostenida a ~16.000 M $, el valor prudente subiría.",
+     "precio_que_pagaria": 901
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Es una rápida con ciclo, y un PEG de 1,76 con PER 36 es buena tienda a precio justo, no una ganga.",
+     "razones": [
+      "Categoría: crecimiento rápido con ciclo de semiconductores. BPA +20,5 % al año en 2022-2025 y ventas previstas +35 % en 2026 (metricas-ASML.json; ficha, 6-K 3T 2026). En 2023-2024 el beneficio se estancó.",
+      "PEG 1,76 (PER 36,0 entre crecimiento del 20,5 %). Está por debajo de 2, pero muy lejos del PEG menor de 1 que busca Lynch (metricas-ASML.json).",
+      "Balance sano: caja neta de unos 9.050 M $ y deuda sobre patrimonio de 0,21. Margen operativo del 3T 2026 de ≈44 % (5.173 sobre 11.662 M €), frente a ≈37 % en el 2T (empresa-ASML.json y ficha). El PER de 36 ya paga buena parte de ese crecimiento."
+     ],
+     "cambiaria": "A FAVOR si el PEG bajara de 1,3, es decir con la acción cerca de 950 $ con el mismo crecimiento, o si el beneficio normalizado subiera por encima de 16.000 M $. EN CONTRA si el crecimiento se frena con el PER en 36.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "15 puntos de calidad",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "Único fabricante de máquinas EUV, ROIC del 56,6 % y la oferta de 2027-2028 no cubre la demanda: una empresa extraordinaria.",
+     "razones": [
+      "Puntos claros (≈9-10 de 15): producto sin rival (EUV, único del mundo), mercado con recorrido (la oferta prevista de 2027-2028 no cubre la demanda y los clientes quieren pedir para 2029-2030), margen bruto del 57,5 % en el 3T 2026 con tendencia al alza, ROE entre 41 y 64 % y ROIC del 56,6 % (ficha, metricas-ASML.json).",
+      "Ingresos por servicio y mantenimiento de las máquinas ya instaladas: 3.289 M € en el 3T 2026 (6-K del 14-10-2026). Eso da estabilidad y una relación larga con los clientes.",
+      "Sin dato por mi parte: gasto en I+D sobre ventas, opiniones de empleados y clientes, y calidad de la dirección. No hice búsqueda web, así que esos puntos no cuentan. Fisher acepta pagar un precio alto por una empresa excepcional, pero el PER de 36 deja poco margen si el ciclo gira."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si la búsqueda sobre dirección y plantilla muestra puntos flojos o si el I+D cae como porcentaje de las ventas. Pasaría a EN CONTRA si los pedidos se frenan sin que la oferta haya sido el límite.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Vende las palas de la fiebre de la IA: ventas +35 % en 2026, pero el precio ya descuenta un 18,1 % anual.",
+     "razones": [
+      "Crecimiento: ventas previstas de 44.000-45.000 M € en 2026 (+35 % sobre 32.700 M € de 2025) y 11.662 M € en el 3T frente a 9.326 M € en el 2T. Supera con holgura el 25 % que ella prefiere (ficha, 6-K 3T 2026).",
+      "Es el habilitador de los chips de IA, no el disruptor: su ventaja es la tecnología EUV, no un efecto de red ni una curva de coste que baje al escalar. Depende del gasto de pocos clientes (TSMC, Samsung, Intel) y de los controles de exportación a China (ficha).",
+      "El precio descuenta un crecimiento del flujo libre del 18,1 % anual en cinco años; el DCF base es 1.115 $ y el margen de seguridad es −17,8 % (metricas-ASML.json). El flujo libre normalizado de 14.070 M $ es una decisión propia, porque el de 12 meses (22.800 M $) lleva anticipos de clientes."
+     ],
+     "cambiaria": "A FAVOR si hay datos de pedidos (ya no publica la cartera) que confirmen una demanda de IA mayor y cayera hacia 1.000 $. EN CONTRA si el gasto en IA se enfría.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Dirección del cambio y asimetría",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Druckenmiller: la tendencia se acelera (ventas 9.326 a 11.662 M € en un trimestre), pero el precio ya descuenta un 18,1 % anual.",
+     "razones": [
+      "Aceleración clara: ventas del 2T 9.326 M €, 3T 11.662 M € y previsión del 4T de 14.200-15.200 M €. Año 2026 de 44.000-45.000 M € (+35 %). El beneficio normalizado sube de 2.918 M € (2T) a ~4.450-4.540 M € (3T, sin 510 M € de Mistral). Fuente: ficha y metricas-ASML.json (beneficio_trimestres). Los beneficios están en euros; la serie trimestral de ventas no viene en el json.",
+      "Asimetría poco favorable: el DCF da 901/1.115/1.375 $ (11/15/19 % de crecimiento) frente a 1.313 $, y el precio descuenta un 18,1 % anual del flujo libre. Con PER 36 y rentabilidad del flujo libre del 2,8 %, el alza exige que todo salga bien. Fuente: metricas-ASML.json.",
+      "Entorno: demanda mayor que la oferta en 2027-2028 y clientes que piden máquinas para 2029-2030 (a favor). En contra, ASML ya no publica la cartera de pedidos y no da previsión numérica para 2027; flujo de 12 meses (20.999 M €) inflado por anticipos. Tipos de interés y previsiones de analistas: sin dato, no he hecho búsqueda web."
+     ],
+     "cambiaria": "A FAVOR con una caída hacia 1.000-1.050 $ (mínimo de 52 semanas 1.010 $) manteniendo la aceleración, o con previsión 2027 que supere el 18 % anual descontado. EN CONTRA si el 4T queda por debajo de 14.200 M € o se frenan los pedidos.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Gran negocio, único fabricante de EUV y ROIC del 56,6 %, pero con 2,8 % de rentabilidad de caja a este precio no hay palanca que lo arregle.",
+     "razones": [
+      "Dominante y sencilla: única en máquinas EUV, con caja neta ≈9.050 M $ y deuda/patrimonio 0,21; ROIC 56,6 % y ROE 50,5 % (metricas-ASML.json). Predecible a medias: cíclica, beneficio estancado en 2023-2024 y caída de la acción del 53 % en 2022.",
+      "Caja: flujo libre/beneficio 127 / 41 / 120 / 115 % en 2022-2025; sobre el beneficio normalizado, rentabilidad del flujo libre 2,8 %. El flujo de 12 meses está inflado por anticipos.",
+      "Palanca limitada: recompras de ≈4.100 M € en el 3T dentro del programa 2026-2028 (tamaño no publicado), pero acciones solo −2,3 % desde 2022 y recompras del 1,2 %. Dirección y cambios de división: sin dato de palanca; el riesgo es de cliente (TSMC, Samsung, Intel), China y proveedor único (Zeiss)."
+     ],
+     "cambiaria": "A favor si cae hacia 1.000-1.100 $ (rentabilidad de caja cercana al 3,5-4 %) o si anuncia un programa de recompras mayor con el tamaño publicado y visibilidad de 2027-2028.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Fragilidad y cisnes negros",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Taleb: balance robusto, pero un negocio con un solo producto, pocos clientes y un 42 % de volatilidad no es antifrágil.",
+     "razones": [
+      "Balance sólido: caja e inversiones 12.735 M € frente a deuda 4.391 M € (deuda sobre patrimonio 0,21, caja neta ≈9.050 M $). Fuente: ficha, 6-K del 3T 2026 y metricas-ASML.json.",
+      "Fragilidades concentradas: pocos clientes (TSMC, Samsung, Intel), controles de exportación a China, dependencia del gasto en IA y un proveedor clave (Zeiss). El 42 % de ventas a China es de 2025; sin dato fiable para 2026. Fuente: ficha, avisos.",
+      "Golpes pasados: volatilidad del 42 % y peor caída de −52,7 % (20-12-2021 a 10-10-2022). Hoy cotiza a 36 veces beneficios y un 34 % bajo su máximo. Fuente: metricas-ASML.json y ficha. Con un precio así, una estabilidad aparente puede esconder el golpe (ciclo + IA)."
+     ],
+     "cambiaria": "A FAVOR si el precio cayera hacia ~900 $ (DCF bajo) o si apareciera dato de diversificación de clientes. EN CONTRA si se endurecen los controles de exportación o se recortan los pedidos de IA.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Historia: monopolio de la litografía EUV con demanda mayor que oferta. El precio exige un 18,1 % anual cinco años; es posible, pero no hay margen.",
+     "razones": [
+      "El DCF (flujo descontado) da 901 / 1.115 / 1.375 $ frente a 1.313 $: el precio solo queda cubierto en el escenario optimista (metricas-ASML.json, descuento 9 %).",
+      "El precio descuenta un 18,1 % anual de crecimiento del flujo libre. Con base de 14.070 M $, en cinco años serían unos 32.000 M $. Ventas de 2026 +35 % (previsión de la empresa, 6-K 3T 2026) y BPA +20,5 % anual 2022-2025 lo hacen plausible, pero partiendo de un valle cíclico.",
+      "Múltiplos exigentes: PER 36,0 y EV/EBIT 30,1. Rivales: sin dato. Con la base inflada por anticipos (22.800 M $) y descuento del 10 % saldría 1.370 $, pero no es recurrente."
+     ],
+     "cambiaria": "A favor por debajo de ≈1.000 $ (valor base con margen razonable), o si ASML publica previsión de 2027 y flujo libre sin anticipos que justifiquen la base de 16.000 M $ (1.264 $ al 15 %). En contra si la demanda de IA o el gasto de los clientes se frena.",
+     "precio_que_pagaria": 1000
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "36,0 (beneficio sin Mistral)",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "1,76 (BPA +20,5 % al año)",
+     "explicacion": "precio frente a crecimiento",
+     "pide": "1 o menos",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "ROE (rentabilidad del capital)",
+     "valor": "50,5 %",
+     "explicacion": "lo que gana con el dinero de los accionistas",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "56,6 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": true
+    },
+    {
+     "que": "Deuda sobre patrimonio",
+     "valor": "0,21 y caja neta de 9.050 M $",
+     "explicacion": "cuánto depende de la deuda",
+     "pide": "menos de 0,5",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "2,8 % (flujo normalizado)",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 6 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "EV/EBIT",
+     "valor": "30,1",
+     "explicacion": "precio de toda la empresa frente al beneficio operativo",
+     "pide": "menos de 10",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "212,96 $",
+     "explicacion": "precio máximo a su manera",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "18,1 % al año en cinco años",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "1.115 $ (margen −17,8 %)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 901.02,
+    "base": 1114.51,
+    "optimista": 1375.37,
+    "margen_pct": -17.8,
+    "supuestos": "Damodaran, con el DCF del script: flujo libre normalizado al beneficio de 12 meses sin la revalorización de Mistral (12.964 M € ≈ 14.070 M $ a 1,085 $/€), crecimiento de cinco años del 11 / 15 / 19 %, 2 % después, descuento del 9 % y caja neta de 9.050 M $. 385,4 M de acciones. El flujo real de 12 meses (22.800 M $) lleva anticipos de clientes; con él y un descuento del 10 % saldrían 1.370 $. Con el flujo de 2025 (11.960 M $) al 15 %, 951 $.",
+    "crecimiento_que_descuenta_pct": 18.1
+   },
+   "gestor": {
+    "razonado": "Diez a la espera, dos en contra y solo Fisher a favor. Nadie discute el negocio: es el único fabricante de máquinas EUV, gana un 50 % sobre su patrimonio, tiene caja neta y prevé vender un 35 % más en 2026 (44.000-45.000 M €), con una demanda que su oferta no cubrirá en 2027-2028. El problema es el precio: 36 veces el beneficio normalizado, un flujo libre del 2,8 % y un valor base de 1.115 $ frente a 1.313 $. El precio da por hecho un crecimiento del 18 % anual durante cinco años en un negocio cíclico (beneficio plano en 2023-2024, caída del 53 % en 2022) y con China como riesgo regulatorio. Buena empresa, precio exigente: el consejo entraría entre unos 780 y 1.115 $.",
+    "a_favor": [
+     "Único fabricante de máquinas EUV, imprescindibles para los chips más avanzados.",
+     "Ventas récord de 11.662 M € en el 3T 2026 (+25 % frente al 2T) y previsión de 44.000-45.000 M € en 2026 (+35 %).",
+     "ROE del 50,5 %, ROIC del 56,6 % y caja neta de unos 8.344 M € (9.050 M $), con recompras de 4.100 M € en el 3T."
+    ],
+    "en_contra": [
+     "PER de 36 y flujo libre del 2,8 %: el precio descuenta un 18,1 % de crecimiento anual en cinco años.",
+     "Negocio cíclico: beneficio estancado en 2023-2024 y caída de la acción del 53 % en 2022.",
+     "Menos visibilidad: desde 2026 no publica la cartera de pedidos y no da previsión numérica para 2027."
+    ],
+    "riesgos": [
+     "Controles de exportación a China (EE. UU. y Países Bajos); la propuesta MATCH Act sobre máquinas DUV hizo caer la acción el 4-12-2026 (aún no es ley).",
+     "Pocos clientes (TSMC, Samsung, Intel) y dependencia del gasto en IA.",
+     "Un solo proveedor clave de ópticas (Zeiss).",
+     "Volatilidad del 42 % anual; cotiza un 34 % bajo su máximo de 52 semanas."
+    ],
+    "que_cambiaria": [
+     "Un precio de unos 780-1.115 $: ahí verían margen Pabrai (780 $), Paramés (901 $), Damodaran (1.000 $) y Buffett (1.115 $).",
+     "Una previsión de 2027 que confirme crecimiento por encima del 18 % anual.",
+     "Un flujo libre recurrente, sin anticipos, por encima de 16.000 M $.",
+     "Que se aclare el riesgo de China (MATCH Act y peso de China en las ventas)."
+    ],
+    "precio_orientativo": "Buffett entraría hacia 1.115 $, Damodaran por debajo de unos 1.000 $, Paramés hacia 901 $, Pabrai 780 $ y Graham 213 $. Según el análisis, la mayoría vería margen entre unos 780 y 1.115 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "finales de 01-2027",
+      "que": "Resultados del 4T 2026 y primeras pistas de 2027 (fecha por confirmar)"
+     },
+     {
+      "fecha": "2027",
+      "que": "Tramitación de la MATCH Act y controles de exportación a China"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": 21.5,
+    "rentabilidad_5a_anual_pct": 11.9,
+    "volatilidad_anual_pct": 42.0,
+    "peor_caida_5a_pct": -52.7,
+    "max_52": 1999.96,
+    "min_52": 1010.01
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: ASML (11-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/ASML/"
+  },
+  {
+   "nombre": "ASML: resultados del 3T 2026 (6-K, SEC, 14-10-2026)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm"
+  },
+  {
+   "nombre": "finsee.ai: 3T 2026, revalorización de Mistral y recompras",
+   "enlace": "https://finsee.ai/earnings/asml/2026/q3/en/"
+  },
+  {
+   "nombre": "Taiwan News: resultados del 3T 2026",
+   "enlace": "https://www.taiwannews.com.tw/news/6457753"
+  },
+  {
+   "nombre": "Poundsterlinglive: euro-dólar en 2026 (datos del BCE)",
+   "enlace": "https://www.poundsterlinglive.com/data/currencies/eur-pairs/EURUSD-exchange-rate/history/2026"
+  },
+  {
+   "nombre": "TradingKey: ASML cae un 3,28 % el 4-12-2026",
+   "enlace": "https://www.tradingkey.com/news/market-movers/262335815-market-movers-asml-20261204"
+  },
+  {
+   "nombre": "TIKR: ASML y la MATCH Act",
+   "enlace": "https://www.tikr.com/blog/asml-sinks-6-in-chip-rout-as-dutch-lawmaker-warns-match-act-is-disastrous-for-asml"
+  },
+  {
+   "nombre": "Simply Wall St: operaciones de directivos",
+   "enlace": "https://www.simplywall.st/stocks/nl/semiconductors/ams-asml/asml-holding-shares/ownership"
+  }
+ ]
+}
