@@ -1,0 +1,126 @@
+{
+ "ticker": "ASML",
+ "nombre": "ASML Holding N.V.",
+ "precio": 1313.11,
+ "moneda": "USD",
+ "fecha_precio": "11-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "La acción cotiza en USD y los informes están en EUR: convierte antes de comparar precio y beneficios.",
+  "Moneda distinta entre cotización e informes: las ratios de precio no valen hasta convertir.",
+  "Ajustes comprobados: Cuentas en EUR pasadas a USD a 1,085 $/€ (media de diciembre de 2026 hasta el día 7, datos del BCE en poundsterlinglive). Beneficio de 12 meses a 30-9-2026: 13.474 M € menos 510 M € de revalorización de Mistral AI en el 3T (única) = 12.964 M € ≈ 14.070 M $. Flujo libre de 12 meses del script: 20.999 M €, inflado por anticipos de clientes; se normaliza al beneficio (≈13.000 M € ≈ 14.070 M $). EBIT de 12 meses 15.218 M € ≈ 16.510 M $. Patrimonio 19.612 M € (31-12-2025) ≈ 21.280 M $. Deuda 4.391 M € (31-12-2025) menos caja e inversiones a corto 12.735 M € (27-9-2026, 6-K) = caja neta 8.344 M € ≈ 9.050 M $. Crecimiento del 15 % anual (previsión 2026: ventas 44.000-45.000 M €, +35 % frente a 2025; la oferta no cubre la demanda en 2027-2028)."
+ ],
+ "capitalizacion": 506095790088.0,
+ "per": 36.0,
+ "bpa": 36.506,
+ "p_vc": 23.78,
+ "vc_por_accion": 55.21,
+ "roe_pct": 50.5,
+ "roe_historico_pct": [
+  63.8,
+  58.3,
+  41.0,
+  49.0
+ ],
+ "roic_pct": 56.6,
+ "anos": [],
+ "crec_beneficio_anual_pct": 19.5,
+ "cambio_acciones_pct": -2.3,
+ "crec_bpa_anual_pct": 20.5,
+ "peg": 1.76,
+ "deuda_neta": -9050000000,
+ "deuda_sobre_patrimonio": 0.21,
+ "liquidez_corriente": 1.26,
+ "ncav_por_accion": -0.88,
+ "rentab_fcf_pct": 2.8,
+ "ev_ebit": 30.1,
+ "fcf_sobre_beneficio_pct": [
+  127.4,
+  41.4,
+  120.0,
+  114.8
+ ],
+ "rentab_dividendo_pct": 0.7,
+ "pay_out_pct": 26.5,
+ "recompras_pct": 1.2,
+ "numero_graham": 212.96,
+ "margen_graham_pct": -516.6,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 18.1,
+ "valor_por_accion": {
+  "prudente": 901.02,
+  "base": 1114.51,
+  "optimista": 1375.37
+ },
+ "margen_seguridad_pct": -17.8,
+ "precio_con_margen_30": 780.16,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 21.5,
+  "rentabilidad_3a_pct": 74.4,
+  "rentabilidad_3a_anual_pct": 20.4,
+  "rentabilidad_5a_pct": 75.1,
+  "rentabilidad_5a_anual_pct": 11.9,
+  "volatilidad_anual_pct": 42.0,
+  "peor_caida_5a_pct": -52.7,
+  "peor_caida_5a_desde_hasta": "20-12-2021 → 10-10-2022"
+ },
+ "rango_52_semanas": [
+  1010.01,
+  1999.96
+ ],
+ "desde_maximo_52s_pct": -34.3,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2124500000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 2839600000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2756700000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 2917600000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 4960400000.0
+  }
+ ]
+}
