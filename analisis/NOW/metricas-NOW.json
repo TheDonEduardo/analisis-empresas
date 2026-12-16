@@ -1,0 +1,122 @@
+{
+ "ticker": "NOW",
+ "nombre": "ServiceNow, Inc.",
+ "precio": 77.27,
+ "moneda": "USD",
+ "fecha_precio": "15-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 10.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Beneficio contable de 12 meses a 30-9-2026 (1.445 M $, Yahoo), sin tocar. Incluye 367 M $ de ganancias por inversiones estratégicas en 2026 y resta 494 M $ de amortización de intangibles, 167 M $ de despidos y 153 M $ de costes de compras en nueve meses (8-K del 3T 2026). Flujo libre: 4.750 M $ en 12 meses (definición de la empresa), menos ≈2.450 M $ de pagos en acciones (633 M $ en el 3T) = ≈2.300 M $, criterio propio (igual que en DUOL). EBIT de 12 meses 1.493 M $. Patrimonio 13.096 M $, deuda 7.524 M $ y caja e inversiones 6.961 M $ a 30-9-2026: deuda neta 563 M $ tras pagar Armis (7.750 M $). Crecimiento del 20 % (suscripciones +21 % en el 3T 2026).",
+  "El beneficio por acción ha crecido un 73 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %."
+ ],
+ "capitalizacion": 80923171060.0,
+ "per": 56.0,
+ "bpa": 1.38,
+ "p_vc": 6.18,
+ "vc_por_accion": 12.5,
+ "roe_pct": 15.5,
+ "roe_historico_pct": [
+  6.5,
+  22.7,
+  14.8,
+  13.5
+ ],
+ "roic_pct": 8.0,
+ "anos": [],
+ "crec_beneficio_anual_pct": 75.2,
+ "cambio_acciones_pct": 3.2,
+ "crec_bpa_anual_pct": 73.4,
+ "peg": 2.24,
+ "deuda_neta": 563000000,
+ "deuda_sobre_patrimonio": 0.18,
+ "liquidez_corriente": 1.0,
+ "ncav_por_accion": -2.49,
+ "rentab_fcf_pct": 2.8,
+ "ev_ebit": 54.6,
+ "fcf_sobre_beneficio_pct": [
+  668.6,
+  156.0,
+  236.8,
+  259.3
+ ],
+ "recompras_pct": 2.3,
+ "numero_graham": 19.7,
+ "margen_graham_pct": -292.2,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 16.0,
+   "base": 20.0,
+   "optimista": 24.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 10.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 21.1,
+ "valor_por_accion": {
+  "prudente": 59.08,
+  "base": 73.0,
+  "optimista": 89.89
+ },
+ "margen_seguridad_pct": -5.8,
+ "precio_con_margen_30": 51.1,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -50.2,
+  "rentabilidad_3a_pct": -44.7,
+  "rentabilidad_3a_anual_pct": -17.9,
+  "rentabilidad_5a_pct": -37.2,
+  "rentabilidad_5a_anual_pct": -8.9,
+  "volatilidad_anual_pct": 73.5,
+  "peor_caida_5a_pct": -66.4,
+  "peor_caida_5a_desde_hasta": "20-01-2025 → 07-12-2026"
+ },
+ "rango_52_semanas": [
+  75.48,
+  161.932
+ ],
+ "desde_maximo_52s_pct": -52.3,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 502000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 401000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 469000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 298000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 277000000.0
+  }
+ ]
+}
