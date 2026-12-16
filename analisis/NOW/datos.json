@@ -1,0 +1,382 @@
+{
+ "fecha": "16-12-2026",
+ "titulo": "ServiceNow ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "NOW",
+   "nombre": "ServiceNow, Inc.",
+   "bolsa": "NYSE",
+   "sector": "Tecnología: software empresarial en la nube",
+   "que_hace": "Vende por suscripción una plataforma en la nube para gestionar los flujos de trabajo de las grandes empresas: soporte informático, atención al cliente, recursos humanos, seguridad (Armis, comprada en 2026) y agentes de IA.",
+   "precio": 77.27,
+   "moneda": "USD",
+   "fecha_precio": "15-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "BAJA",
+   "frase": "Ha caído un 52 % sin malas noticias propias, pero tras restar los pagos en acciones el precio aún iguala su valor base y pide un 21 % de crecimiento anual.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 11,
+    "en_contra": 1,
+    "nota": 47
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 92,
+     "frase": "Con un número de Graham de 19,70 $ frente a 77,27 $, se paga esperanza, no resultados demostrados: el margen de seguridad es negativo.",
+     "razones": [
+      "PER contable 56,0 (máximo 15) y P/VC 6,18 (máximo 1,5); su producto es unas 346 veces el tope de 22,5 (metricas-NOW.json). Con BPA ajustado, PER ≈19-20, aun así sobre el tope y sin base contable.",
+      "Número de Graham 19,70 $ frente a 77,27 $: margen de −292 %. Net-net −2,49 $ por acción, no aplica (metricas-NOW.json).",
+      "Balance flojo para su criterio: liquidez corriente 1,0 (pide 2) y deuda neta de 563 M $ tras comprar Armis (ficha, 8-K 3T 2026). Sí cumple 4 de 4 años con beneficio, pero sin dividendo."
+     ],
+     "cambiaria": "Un precio cercano a 20 $ (número de Graham), o un PER contable de 15 o menos con balance de liquidez 2. No ocurre con ningún escenario creíble del negocio actual.",
+     "precio_que_pagaria": 19.7
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Buen negocio con clientes atados (cRPO 13.650 M $), pero tras restar pagos en acciones el precio de 77 $ ya iguala el valor base de 73 $.",
+     "razones": [
+      "Foso visible: contratos firmados por facturar de 13.650 M $ a 12 meses (+20,5 %) y suscripciones +21 % en el 3T 2026 (8-K, SEC). Pero el ROE es irregular: 6,5/22,7/14,8/13,5 % y ROIC 8,0 % (metricas-NOW.json).",
+      "Ganancias reales de los dueños: el flujo libre de la empresa es 4.750 M $, pero restando 2.450 M $ de pagos en acciones queda ≈2.300 M $, un 2,8 % del precio de compra. Los pagos en acciones son un coste real para el dueño.",
+      "Valor base 73,00 $ (prudente 59,08, optimista 89,89) frente a 77,27 $: margen −5,8 %. El precio exige un 21,1 % anual de crecimiento del flujo; la deuda es baja (0,18 sobre patrimonio), pero las recompras no compensan la dilución (acciones +3,2 % desde 2022)."
+     ],
+     "cambiaria": "A FAVOR por debajo de ≈59 $ (valor prudente), o si en enero se confirma un flujo libre tras pagos en acciones de ≈3.400 M $ y las recompras reducen de verdad el número de acciones.",
+     "precio_que_pagaria": 59.08
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Invertir al revés",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Lo que la mata: agentes de IA que rompan el cobro por usuario, pagos en acciones del 15 % de ventas y una compra de 7.750 M $. Difícil de ver con claridad.",
+     "razones": [
+      "Primero lo que podría hundirla: (1) los agentes de IA reducen licencias por usuario, riesgo estructural señalado en la ficha; hoy el crecimiento sigue en el 20-21 %. (2) Pagos en acciones de 633 M $ en el 3T (≈15 % de ventas), la brecha entre beneficio contable y ajustado. (3) Armis: fondo de comercio de 3.578 a 10.012 M $ y fin de la caja neta.",
+      "Calidad contable mediocre: ROIC 8,0 % y beneficio operativo contable de 385 M $ (9,5 %) frente a 1.338 M $ ajustado (32,5 %). El beneficio contable incluye +367 M $ de ganancias por inversiones. El patrimonio sí crece cada año: 5.032 → 12.964 M $ (2022-2025).",
+      "Precio no tonto tras caer un 52 % desde el máximo (75,48-161,93 $), pero tampoco regalado: PER contable 56, EV/EBIT 54,6. Al no poder fijar con seguridad cómo cobrará en cinco años, va al montón de «demasiado difícil»."
+     ],
+     "cambiaria": "A FAVOR si el 4T 2026 confirma un flujo libre de unos 2.700-2.800 M $ y los clientes mantienen el cobro por usuario con agentes de IA, junto con un precio cerca de 60 $. EN CONTRA si el crecimiento de suscripciones baja del 15 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata y mercado de espaldas",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Burry: el miedo ya está (−52 %), pero la caja no es barata: 2,8 % de rentabilidad y EV/EBIT 54,6.",
+     "razones": [
+      "Rentabilidad del flujo libre (caja que queda tras gastos e inversión): 2,8 % restando los pagos en acciones (≈2.300 M $) y 5,9 % con el flujo de la empresa (4.750 M $); su listón es más del 10 %. Fuente: metricas-NOW.json y ficha.",
+      "EV/EBIT (valor de empresa entre beneficio operativo) de 54,6 con el EBIT contable (1.493 M $), frente a su listón de 8. Con el margen ajustado del 32,5 % se vería mucho más barata, pero ese margen no cuenta los pagos en acciones (633 M $ en el 3T, ≈15 % de las ventas). Fuente: 8-K 3T 2026.",
+      "Sentimiento y recompras: la acción cae un 52,3 % desde el máximo y está casi en el mínimo de 52 semanas (75,48 $), con venta de todo el software por miedo a la IA. Pero las acciones han subido un 3,2 % desde 2022 aunque se han recomprado 2.225 M $ en nueve meses (ninguna en el 3T), así que las recompras solo tapan la dilución. Compras o ventas de directivos este año: sin dato (no se han buscado)."
+     ],
+     "cambiaria": "A FAVOR si la rentabilidad del flujo libre tras pagos en acciones superara el 8-10 % (precio cerca de 30 $ con el flujo actual) o si los directivos compraran con dinero propio y las recompras redujeran de verdad el número de acciones.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "A la manera de Pabrai: el peor caso es aguantable, pero no hay descuento: valor base 73 $ frente a 77,27 $ de precio.",
+     "razones": [
+      "Peor caso: sobrevive. Deuda neta de 563 M $ (deuda 7.524 M $, caja 6.961 M $), patrimonio de 13.096 M $, deuda sobre patrimonio de 0,18 y 29.700 M $ de contratos firmados por facturar (RPO). El riesgo real es la integración de Armis (7.750 M $) y que la IA cambie el cobro por usuario. Fuente: 8-K 3T 2026 y ficha.",
+      "Descuento: el DCF (valor con flujos descontados) da 59,08 / 73,00 / 89,89 $ con el flujo de 2.300 M $ y el margen de seguridad es −5,8 %. El precio descuenta un 21,1 % anual de crecimiento del flujo libre, justo lo que crece hoy (suscripciones +21 %). Es un precio justo, no una ganga. Fuente: metricas-NOW.json.",
+      "Negocio sencillo y con poco capital: suscripción recurrente con margen de flujo libre previsto del 36 % (definición de la empresa) y un 20 % de crecimiento. Pero el flujo de 4.750 M $ incluye ≈2.450 M $ de pagos en acciones que Pabrai trataría como coste real. Fuente: ficha y ajustes."
+     ],
+     "cambiaria": "A FAVOR por debajo de unos 51 $ (30 % de margen sobre el valor base) y más con un 50 % de descuento (≈37 $); también si se confirmara en enero el margen de flujo libre del 36 % tras pagos en acciones.",
+     "precio_que_pagaria": 51.1
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente y paciencia",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Paramés: castigada y con poca deuda, bien. Pero su valor prudente son 59 $ y hoy pagas 77,27 $.",
+     "razones": [
+      "Valor frente a precio: la estimación prudente (crecimiento del 15 % anual, descuento del 10 %) es de 59,08 $, un 23 % por debajo del precio. Solo con supuestos más optimistas (20-25 %) el valor sube a 73-90 $. Fuente: metricas-NOW.json.",
+      "Está castigada, no de moda: −50,2 % en un año, −52,3 % desde el máximo y casi en el mínimo, sin malas noticias propias (ventas +20,5 % en el 3T, RPO +22 %). Balance razonable: deuda neta de 563 M $ tras la compra de Armis, pero con ROIC de 8,0 % y ROE de 15,5 %, lejos de su calidad histórica ajustada. Fuente: ficha, 8-K 3T 2026.",
+      "Horizonte de 10 años: no está claro. Si los agentes de IA reducen las licencias por usuario, el modelo de negocio cambia (riesgo estructural). KeyBanc la bajó a infraponderar y Piper Sandler y Cantor la mantienen en sobreponderar. Fuente: ficha (TIKR, Rolling Out 14-12-2026; sin verificar de forma independiente)."
+     ],
+     "cambiaria": "A FAVOR si el precio bajara hacia 55-59 $ (valor prudente) o si los próximos resultados mostraran que el crecimiento del 20 % y el margen de flujo libre tras pagos en acciones se mantienen pese a la IA.",
+     "precio_que_pagaria": 59.08
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Crece rápido (+20,5 %), pero el PEG depende de qué beneficio uses: 2,2 con el contable y cerca de 1 con el ajustado.",
+     "razones": [
+      "Categoría: crecimiento rápido. Las ventas del 3T 2026 subieron un 20,5 % y las suscripciones un 21 %, y el RPO (contratos firmados por facturar) un 22 % (8-K del 3T, SEC, 28-10-2026).",
+      "PEG contable de 2,24 (metricas-NOW.json), y el crecimiento del BPA (+73 %) sale de una base casi nula, así que no sirve. Con el BPA ajustado (≈4 $, PER 19-20) y un crecimiento del 20 %, el PEG queda en torno a 1 (cálculo propio, aproximado).",
+      "Los pagos en acciones son 633 M $ en el trimestre (≈15 % de las ventas). Con el flujo libre tras esos pagos, la rentabilidad es solo del 2,8 %. Las acciones han subido un 3,2 % desde 2022, así que las recompras no compensan la dilución. La deuda es baja (deuda/patrimonio 0,18; deuda neta 563 M $)."
+     ],
+     "cambiaria": "A FAVOR si el 4T 2026 confirma un flujo libre por encima del 36 % de las ventas y el crecimiento sigue por encima del 20 % a un PER ajustado inferior a 20. EN CONTRA si el crecimiento baja del 15 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad a muy largo plazo",
+     "voto": "A LA ESPERA",
+     "confianza": 45,
+     "frase": "Producto líder con 29.700 M $ de contratos por facturar, pero sin entrevistas a clientes ni empleados no puedo dar por cumplidos los puntos de dirección.",
+     "razones": [
+      "Puntos que parecen cumplirse: recorrido de mercado (RPO 29.700 M $, +22 %), margen operativo ajustado del 32,5 % y productos nuevos (agentes de IA, con 1.700 M $ de contratos anuales objetivo frente a 1.000 M $ a comienzos de año, y Armis para ciberseguridad). Fuente: ficha-NOW.md, 8-K del 3T 2026.",
+      "Puntos dudosos: el beneficio operativo contable es de solo el 9,5 % y baja trimestre a trimestre (572, 443, 503, 162 y 385 M $). Hay 167 M $ de despidos y una integración de 7.750 M $ (Armis) por delante.",
+      "Sin dato: gasto en I+D sobre ventas (`id_sobre_ventas_pct` no figura en los archivos), calidad y honradez de la dirección, opiniones de clientes y empleados. No hice la búsqueda web pedida, así que no cuento los 15 puntos y no hay base para decir que cumple 10 o más."
+     ],
+     "cambiaria": "A FAVOR si el rumor de clientes y empleados confirma una plataforma que no se sustituye fácilmente y si el gasto en I+D es alto y eficaz. EN CONTRA si los clientes migran presupuesto a software nativo de IA.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Plataforma de IA con ventas +20,5 %, por encima del 15 % que pide, pero el mercado teme que la IA le quite el cobro por licencia.",
+     "razones": [
+      "Crecimiento: ventas totales +20,5 % y suscripciones +21 % en el 3T 2026; previsión 2026 de +22,5 % (8-K, SEC). Pasa el umbral del 15 %, pero no el del 25 %.",
+      "Disrupción de doble filo: vende agentes de IA (objetivo de 1.700 M $ de contratos anuales de IA), pero el miedo del mercado es que esos mismos agentes reduzcan las licencias por usuario. La acción cae un 52,3 % desde el máximo (TIKR, Rolling Out, 14-12-2026).",
+      "Márgenes: el ajustado es del 32,5 %, pero el contable (9,5 %) está lastrado por 633 M $ de pagos en acciones y la amortización de Armis. Sin dato: tamaño del mercado de agentes de IA, que no hay en los archivos y no busqué en la web."
+     ],
+     "cambiaria": "A FAVOR si los contratos de IA superan los 1.700 M $ y el crecimiento acelera por encima del 25 %. EN CONTRA si el cobro por licencia baja de verdad y el cRPO cae del 18,5 % previsto para el 4T.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Dirección del cambio y asimetría",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Las ventas crecen un 20 %, pero los contratos por facturar se frenan al 18,5 % en el 4T y el sector cae. No compro hasta ver giro.",
+     "razones": [
+      "Tendencia mixta: ventas +20,5 % y suscripciones +21 % en el 3T 2026. Pero el beneficio operativo contable baja: 572, 443, 503, 162 y 385 M $ en los últimos cinco trimestres, y el beneficio neto va de 502 a 277 M $ (metricas-NOW.json). La previsión del 4T baja el crecimiento de los contratos por facturar del 20,5 % al 18,5 %: se frena.",
+      "Lo que descuenta el precio: un 21,1 % anual de crecimiento del flujo libre tras pagos en acciones, frente a un 20-21 % actual. Ya no hay burbuja (-52,3 % desde el máximo, PER contable 56 y unas 19-20 veces el beneficio ajustado), pero el margen de seguridad del DCF base (73 $) es de solo -5,8 %.",
+      "Entorno malo para el sector: venta general del software por miedo a la IA tras la previsión floja de Adobe para 2027 y la de Salesforce; NOW cayó un 11 % en una semana (TIKR y Rolling Out, 14-12-2026). KeyBanc la bajó a infraponderar, aunque Piper Sandler y Cantor siguen en sobreponderar. Asimetría: puede subir hacia 108-116 $ si se cumple el flujo de la empresa, o hacia 59 $ si el flujo real se queda en 2.300 M $ y crece un 15 %."
+     ],
+     "cambiaria": "A FAVOR si el cRPO del 4T (enero de 2027) acelera por encima del 18,5 % previsto, o si el flujo libre del 4T llega a unos 2.700-2.800 M $ (cálculo de la ficha). EN CONTRA si el cRPO cae por debajo del 17 % o si el margen de flujo libre no llega al 36 % previsto.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A FAVOR",
+     "confianza": 45,
+     "frase": "Un negocio dominante, con 29.700 M $ ya contratados, a casi el mínimo de 52 semanas, con una recompra de 4.200 M $ por usar.",
+     "razones": [
+      "Sencillez y previsibilidad: se explica en una frase (software de flujos de trabajo por suscripción) y tiene visibilidad: cRPO de 13.650 M $ (+20,5 %) y RPO de 29.700 M $ (+22 %), ventas +20,5 % (8-K 3T 2026). La duda es la IA y el cobro por usuario, que resta predecibilidad; por eso su confianza es media.",
+      "Caja: flujo libre de 4.750 M $ en 12 meses (5,9 % de la capitalización de ≈80.900 M $ con la definición de la empresa), pero solo 2,8 % tras restar los pagos en acciones (633 M $ solo en el 3T). Deuda neta de 563 M $ tras Armis, es decir, balance sin riesgo (metricas-NOW.json).",
+      "Palanca: la empresa tenía ≈4.200 M $ disponibles para recompras a 30-6-2026 (10-Q), ≈5 % de la capitalización, y en el 3T no recompró nada (10-Q 3T). La acción cae un 52,3 % desde su máximo, así que recomprar ahora rendiría más que los 107,97 $ de media de la recompra acelerada de enero (18,5 M de acciones). Segunda palanca: integrar Armis (7.750 M $) y bajar los pagos en acciones; si no, las recompras solo compensan la dilución (acciones +3,2 % desde 2022)."
+     ],
+     "cambiaria": "Pasaría A LA ESPERA si el 4T 2026 no llega al flujo libre previsto (margen del 36 %) o si la empresa sigue sin recomprar con la acción en mínimos. Pasaría EN CONTRA si el crecimiento del cRPO cae por debajo del 15 % o si los pagos en acciones siguen por encima del 15 % de las ventas.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Fragilidad y antifragilidad",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "El negocio aguanta golpes con suscripciones y deuda neta de 563 M $, pero la acción ya cayó un 66 % y el cambio de modelo con IA es un golpe sin medir.",
+     "razones": [
+      "Balance poco frágil: deuda neta 563 M $ frente a un EBIT de 12 meses de 1.493 M $ y un flujo libre de 2.300 M $ tras pagos en acciones (ficha, 8-K del 3T 2026). Pero la caja neta se acabó con la compra de Armis (7.750 M $) y 2.086 M $ de deuda vencen a corto.",
+      "Fragilidad de fondo: casi todo el negocio depende de cobrar por usuario, y los agentes de IA pueden reducir esas licencias. Es un riesgo de cola sin historial que lo mida. Hoy el crecimiento sigue en +20,5 % (ventas del 3T) y los contratos firmados por facturar suben +22 % (RPO).",
+      "Historia de golpes: peor caída -66,4 % (20-01-2025 a 07-12-2026) y volatilidad anual 73,5 % (metricas-NOW.json; la ficha avisa de que esta cifra no está comprobada). Efecto Lindy débil: es una empresa relativamente joven y de software que cambia rápido. Sin dato sobre cuánto dinero propio tienen los directivos en la acción."
+     ],
+     "cambiaria": "A FAVOR si hay un precio muy por debajo de 59 $ (el valor prudente del DCF) y la deuda baja. EN CONTRA si los contratos nuevos por facturar frenan por debajo del 15 % o si se ve que los clientes recortan licencias.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "El precio de 77,27 $ exige un 21,1 % anual de crecimiento del flujo libre tras pagos en acciones; es creíble, pero no deja margen.",
+     "razones": [
+      "Historia en dos frases: una plataforma de flujos de trabajo con suscripción que crece un 20-21 % (ventas del 3T 2026, 8-K de la SEC, 28-10-2026) y se defiende con un RPO de 29.700 M $. El riesgo es que la IA cambie el cobro por usuario y recorte licencias.",
+      "DCF con flujo libre de 2.300 M $ (4.750 M $ de la empresa menos ≈2.450 M $ de pagos en acciones), descuento del 10 % y crecimiento del 15/20/25 %: 59,08 / 73,00 / 89,89 $ (metricas-NOW.json). El precio cae entre el caso prudente y el base, con margen de seguridad de −5,8 %.",
+      "El 21,1 % que pide el precio queda justo por encima del crecimiento actual de ventas (20-21 %) y del +22,5 % previsto para 2026 (ficha). Hace falta que el flujo libre crezca algo más rápido que las ventas, es decir, que los márgenes sigan subiendo, y eso con el margen operativo contable en el 9,5 % y los pagos en acciones en el 15 % de las ventas. Con el flujo de 2026 estimado en ≈3.400 M $ (cálculo propio de la ficha, sin confirmar) el valor sube a 83,1 $ al 15 % y a 108,2 $ al 20 %, pero ese salto depende de que el 4T genere 2.700-2.800 M $, frente a ≈1.630 M $ de un año antes.",
+      "Comprobación con múltiplos: PER contable 56,0 (poco útil por las amortizaciones de Armis y las ganancias por inversiones); PER futuro ≈16 de NOW frente a ≈10 de Salesforce y ≈7 de Adobe (247wallst, 14-12-2026, artículo de opinión). NOW es la más cara del grupo, pero también la que más crece. EV/EBITDA de NOW ≈19,5 (Seeking Alpha, marzo 2026, desfasado); sin dato actual de rivales."
+     ],
+     "cambiaria": "Pasaría A FAVOR por debajo de ≈60 $ (valor prudente), o si el 4T 2026 confirma un flujo libre tras pagos en acciones de ≈3.400 M $ o más. Pasaría EN CONTRA si el crecimiento de suscripciones baja del 18 % o si los pagos en acciones siguen por encima del 15 % de las ventas sin que bajen las acciones en circulación.",
+     "precio_que_pagaria": 60
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "56,0 contable; ≈19-20 con el BPA ajustado",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "2,24 contable; ≈1 ajustado",
+     "explicacion": "precio frente a crecimiento",
+     "pide": "1 o menos",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "ROE (rentabilidad del capital)",
+     "valor": "15,5 %",
+     "explicacion": "lo que gana con el dinero de los accionistas",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "8,0 % (contable)",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": false
+    },
+    {
+     "que": "Deuda sobre patrimonio",
+     "valor": "0,18 (deuda neta de 563 M $ tras Armis)",
+     "explicacion": "cuánto depende de la deuda",
+     "pide": "menos de 0,5",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "2,8 % tras pagos en acciones (5,9 % sin restarlos)",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 6 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "EV/EBIT",
+     "valor": "54,6 (contable)",
+     "explicacion": "precio de toda la empresa frente al beneficio operativo",
+     "pide": "menos de 10",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Pagos en acciones",
+     "valor": "633 M $ en el 3T (≈15 % de las ventas); acciones +3,2 % desde 2022",
+     "explicacion": "dilución que paga el accionista",
+     "pide": "que bajen las acciones",
+     "quien": "Buffett",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "21,1 % al año en cinco años",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "73,00 $ (margen −5,8 %)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 59.08,
+    "base": 73.0,
+    "optimista": 89.89,
+    "margen_pct": -5.8,
+    "supuestos": "Damodaran, con el DCF del script: flujo libre de 12 meses de la empresa (4.750 M $) menos ≈2.450 M $ de pagos en acciones = ≈2.300 M $; crecimiento de cinco años del 15 / 20 / 25 %, 2 % después, descuento del 10 % y deuda neta de 563 M $. 1.047 M de acciones. Sin restar los pagos en acciones (4.750 M $ al 15 %) el valor sería de 116 $; con el flujo de 2026 estimado tras pagos en acciones (≈3.400 M $, sin confirmar) al 15-20 %, de 83-108 $.",
+    "crecimiento_que_descuenta_pct": 21.1
+   },
+   "gestor": {
+    "razonado": "Once a la espera, Graham en contra y solo Ackman a favor. El negocio sigue sano: suscripciones +21 %, 29.700 M $ de contratos firmados por facturar (+22 %) y margen operativo ajustado del 32,5 %. La acción ha caído un 52 % por el miedo a que los agentes de IA reduzcan las licencias por usuario, sin malas noticias propias. Pero el precio no es una ganga si se cuentan los pagos en acciones como coste: ≈2.450 M $ al año (15 % de las ventas) dejan el flujo libre en ≈2.300 M $, un 2,8 % de rentabilidad, y el valor base en 73 $ frente a 77,27 $. Convicción baja porque todo depende de ese criterio: sin restarlos, la acción saldría barata (≈116 $). Los que ponen precio entrarían entre 51 y 60 $.",
+    "a_favor": [
+     "Suscripciones +21 % en el 3T 2026 y 29.700 M $ de contratos firmados por facturar (+22 %).",
+     "Margen operativo ajustado del 32,5 % y previsión de margen de flujo libre del 36 % en 2026.",
+     "Cotiza casi en su mínimo de 52 semanas (−52 %) y le quedan unos 4.200 M $ de recompras autorizadas (10-Q del 2T)."
+    ],
+    "en_contra": [
+     "Pagos en acciones de 633 M $ en el 3T (≈15 % de las ventas): las acciones han subido un 3,2 % desde 2022 pese a las recompras.",
+     "Beneficio contable bajo y en descenso (PER 56, ROIC 8 %), con amortizaciones y costes de Armis.",
+     "La compra de Armis (7.750 M $) eliminó la caja neta; el cRPO se frena al +18,5 % previsto para el 4T."
+    ],
+    "riesgos": [
+     "Que los agentes de IA reduzcan las licencias por usuario y cambien el modelo de cobro.",
+     "Integración de Armis y fondo de comercio de 10.012 M $.",
+     "Presupuestos de las empresas que se desvían a software nativo de IA (encuestas, sin verificar).",
+     "Venta de todo el sector tras las previsiones de Adobe y Salesforce; volatilidad muy alta."
+    ],
+    "que_cambiaria": [
+     "Un precio de unos 51-60 $: ahí verían margen Pabrai (51 $), Buffett y Paramés (59 $) y Damodaran (60 $).",
+     "Que el 4T 2026 confirme el margen de flujo libre del 36 % (≈2.700-2.800 M $ en el trimestre).",
+     "Que los pagos en acciones bajen y las recompras reduzcan de verdad el número de acciones.",
+     "Que el cRPO vuelva a acelerar por encima del 20 % y los contratos de IA superen los 1.700 M $."
+    ],
+    "precio_orientativo": "Damodaran entraría por debajo de unos 60 $, Buffett y Paramés hacia 59 $, Pabrai 51 $ y Graham 20 $. Según el análisis, la mayoría vería margen por debajo de unos 51-60 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "finales de 01-2027",
+      "que": "Resultados del 4T 2026: flujo libre del trimestre, cRPO y previsión de 2027 (fecha por confirmar)"
+     },
+     {
+      "fecha": "2027",
+      "que": "Pruebas de que los agentes de IA suman ingresos en vez de quitar licencias"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -50.2,
+    "rentabilidad_5a_anual_pct": -8.9,
+    "volatilidad_anual_pct": 73.5,
+    "peor_caida_5a_pct": -66.4,
+    "max_52": 161.93,
+    "min_52": 75.48
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: NOW (15-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/NOW/"
+  },
+  {
+   "nombre": "ServiceNow: resultados del 3T 2026 (8-K, SEC, 28-10-2026)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000092/erq3fy26.htm"
+  },
+  {
+   "nombre": "ServiceNow: 10-Q del 3T 2026 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000096/now-20260930.htm"
+  },
+  {
+   "nombre": "ServiceNow: compra de Armis completada (abril de 2026)",
+   "enlace": "https://investor.servicenow.com/news/news-details/2026/ServiceNow-completes-Armis-acquisition-closing-the-gap-between-asset-visibility-and-cyber-risk/default.aspx"
+  },
+  {
+   "nombre": "ServiceNow: resultados del 4T 2025 y recompra adicional de 5.000 M $",
+   "enlace": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-Board-of-Directors-Authorizes-Additional-5B-for-Share-Repurchase-Program"
+  },
+  {
+   "nombre": "TIKR: NOW cae un 11 % en una semana tras la previsión de Adobe",
+   "enlace": "https://www.tikr.com/blog/servicenow-sinks-11-in-a-week-to-a-new-52-week-low-after-adobes-guide-is-the-selling-overdone"
+  },
+  {
+   "nombre": "Rolling Out: ServiceNow busca suelo (14-12-2026)",
+   "enlace": "https://rollingout.com/2026/12/14/servicenow-stock-protocol-ai-agents/"
+  },
+  {
+   "nombre": "Investing.com: llamada de resultados del 3T 2026",
+   "enlace": "https://www.investing.com/news/transcripts/earnings-call-transcript-servicenow-q3-2026-revenue-beats-shares-sink-after-hours-93CH-4981127"
+  },
+  {
+   "nombre": "247wallst: software en mínimos de 13 años (14-12-2026)",
+   "enlace": "https://247wallst.com/investing/2026/12/14/these-3-software-stocks-are-at-their-cheapest-in-13-years/"
+  }
+ ]
+}
