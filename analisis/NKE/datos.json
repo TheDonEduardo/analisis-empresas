@@ -1,0 +1,381 @@
+{
+ "fecha": "18-12-2026",
+ "titulo": "Nike ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "NKE",
+   "nombre": "NIKE, Inc.",
+   "bolsa": "NYSE",
+   "sector": "Consumo: calzado y ropa deportiva",
+   "que_hace": "Diseña y vende calzado, ropa y material deportivo con las marcas Nike, Jordan y Converse, a través de tiendas de terceros y de sus propias tiendas, web y app. Año fiscal a 31 de mayo.",
+   "precio": 34.01,
+   "moneda": "USD",
+   "fecha_precio": "17-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "BAJA",
+   "frase": "La marca sigue ahí, pero las ventas caen un 11 % y el dividendo no está cubierto: a 34 $ ya se paga parte de una recuperación que aún no se ve.",
+   "marcador": {
+    "a_favor": 0,
+    "a_la_espera": 10,
+    "en_contra": 3,
+    "nota": 35
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "A 34,01 $ se paga el doble del número de Graham (20,79 $): el precio descuenta una recuperación que las cuentas aún no muestran.",
+     "razones": [
+      "PER de 17,7 (precio entre beneficio) y P/VC de 3,39: el producto es ≈60, frente al máximo de 22,5 (metricas-NKE.json)",
+      "Número de Graham de 20,79 $ y margen de −63,6 %; el net-net (activo corriente menos todas las deudas) es de solo 0,71 $ (metricas-NKE.json)",
+      "Aprueba lo básico: beneficio los 4 años y liquidez corriente de 1,96 (casi el 2 exigido). Pero el BPA cae un 14,1 % al año y el dividendo (2.407 M $) superó al flujo libre (2.184 M $) en el año fiscal 2026 (ficha)"
+     ],
+     "cambiaria": "Un precio por debajo de ≈21 $ (número de Graham), o un beneficio por acción que se recupere hacia 3 $ con el PER en 15 o menos.",
+     "precio_que_pagaria": 20.79
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "La marca sigue siendo un foso, pero un ROE que baja del 39,5 % al 20,9 % y un dividendo sin cubrir piden esperar pruebas.",
+     "razones": [
+      "Foso de marca real (Nike, Jordan) y ROE aún alto, pero en descenso: 36,2 / 39,5 / 24,4 / 20,9 % (metricas-NKE.json)",
+      "Caja menos limpia: flujo libre sobre beneficio del 70 % en el último año (era 96-116 %), deuda sobre patrimonio de 0,74 (por encima de su umbral de 0,5) y recompras casi paradas (146 M $ en el año fiscal 2026, ficha)",
+      "Valor muy sensible al supuesto: 21,8 $ con el flujo deprimido de hoy (DCF del script) y 35-44 $ con flujos normalizados de 3.270-4.500 M $ (escenarios de la ficha). El precio de 34,01 $ ya paga buena parte de la recuperación"
+     ],
+     "cambiaria": "Verlo por debajo de ≈28-30 $, o dos trimestres seguidos con ventas estables (hoy −11 %), China sin hundirse (−29 %) y flujo libre que cubra el dividendo.",
+     "precio_que_pagaria": 30
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Primero lo que la hunde: marca desgastada por descuentos, China perdida ante rivales locales y un dividendo que se paga con balance. Demasiado incierto.",
+     "razones": [
+      "Qué podría hundirla (1): la marca se erosiona. Ventas −11 % en el 2T, mayoristas −12 %, Nike Direct −9 % (digital −13 %), con más descuentos para vaciar inventario de 7.500 M $ (ficha)",
+      "Qué podría hundirla (2): China (−29 %, 1.010 M $) y Converse (−27 %); la prensa señala pérdida de cuota ante marcas locales (XTB, Puck). Qué podría hundirla (3): reparto del 77 % del beneficio, por encima del flujo libre, con el margen operativo previsto de ≈6 %",
+      "Calidad en duda: ROIC del 12,1 % (metricas-NKE.json), lejos de las cifras de 2023-24; el patrimonio sube (14.865 M $) solo porque casi no se recompra. Dirección nueva (Elliott Hill) con plan Pace de ≈1.300 M $ de coste y objetivo de 12-14 % de margen en 2031, aún sin demostrar"
+     ],
+     "cambiaria": "Un precio por debajo de ≈25 $ con ROIC recuperando más del 15 %, o pruebas de que la marca recupera ventas sin descuentos.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata y mercado de espaldas",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Rentabilidad del flujo libre del 4,2 % y EV/EBIT de 15,8: la acción está castigada, pero la caja todavía no es barata.",
+     "razones": [
+      "Rentabilidad del flujo libre 4,2 % (2.105 M $ sobre 50.500 M $ de capitalización) y EV/EBIT 15,8, lejos del 10 % y del 8 que pide el método (metricas-NKE.json).",
+      "Sentimiento de miedo: la acción cotiza un 50,3 % bajo su máximo de 52 semanas y cayó un 42,1 % en un año (metricas-NKE.json). Los directivos compraron: Hill, Cook (50.000 acciones a unos 59 $ en dic. 2025) y el consejero Swan (abril de 2026, a 42,44 $). Las ventas recientes son en su mayoría planificadas (trackers de Form 4, fuentes dispares).",
+      "Las recompras casi han desaparecido (0,3 % de la capitalización frente a 5.480 M $ en el año fiscal 2023) y el dividendo (2.407 M $) superó al flujo libre (2.184 M $) en el año fiscal 2026 (ficha-NKE.md)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR con un flujo libre normalizado de más de 4.500 M $ (rentabilidad por encima del 9 %) o con la acción cerca de 20 $, o con recompras que se reanuden.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Sobrevive de sobra, con 7.100 M $ de caja y deuda neta de 3.933 M $, pero a 34 $ no hay descuento: el valor base es 21,81 $.",
+     "razones": [
+      "Peor caso aguantable: caja e inversiones de 7.100 M $, liquidez corriente de 1,96 y deuda neta de 3.933 M $ (ficha-NKE.md, metricas-NKE.json). Sin riesgo de quiebra; el riesgo es de dividendo y de márgenes, no de supervivencia.",
+      "Sin descuento por el DCF del script: 16,89 / 21,81 / 27,90 $ frente a 34,01 $ (margen de seguridad −55,9 %). Con el escenario de la ficha de flujo normalizado de 4.500 M $ al 3 %, el valor sería 44,1 $: un 23 % de descuento, lejos del 50 % que pide.",
+      "El negocio es sencillo y la marca tiene poder de precios, pero la recuperación es incierta: ventas −11 %, Gran China −29 %, Converse −27 % y beneficio neto −31 % en el 2T (nota de Nike del 17-12-2026). Es lo contrario de una apuesta de poco riesgo y mucho potencial."
+     ],
+     "cambiaria": "Compraría en torno a 22-26 $ (un 50-70 % del valor de los escenarios de recuperación, 35-44 $), o si el flujo libre de 12 meses se estabiliza por encima de 3.000 M $.",
+     "precio_que_pagaria": 25.0
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente, castigada y a 10 años",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Marca dominante y castigada, que a 10 años puede estar mejor; pero 34 $ supera el valor prudente de 16,89 $.",
+     "razones": [
+      "Valor prudente 16,89 $ y base 21,81 $ frente a 34,01 $ (metricas-NKE.json): el precio ya descuenta recuperación (12,3 % anual del flujo libre desde el mínimo). Con flujos normalizados de la ficha (35-44 $) el precio queda más cerca de lo justo que de la ganga.",
+      "Negocio entendible y castigado, que es lo que le gusta: la acción cae un 26,8 % anual en 5 años y un 80,2 % desde máximos. Deuda moderada (deuda/patrimonio 0,74). ROE 22,1 % (históricos 36,2 / 39,5 / 24,4 / 20,9 %), pero decreciente.",
+      "Dudas sobre el estado del negocio: BPA ajustado previsto de 1,15-1,35 $ (PER 25-30), margen operativo de ≈6 % frente a ≈16 % en 2023, y dividendo del 4,8 % que no cubre el flujo libre (ficha-NKE.md). No está de moda, pero tampoco barata sobre beneficios actuales."
+     ],
+     "cambiaria": "Pasaría a A FAVOR por debajo de ~25 $, o con dos trimestres seguidos de ventas estables y margen operativo en recuperación hacia el 10 %.",
+     "precio_que_pagaria": 26.0
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categorías y PEG",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Es una recuperación: entendible, pero el beneficio aún cae un 14 % al año y el 2T empeoró; esperaría a ver ventas subiendo.",
+     "razones": [
+      "Categoría: empresa en recuperación. Ventas del 2T -11 % tras -4 % en el 1T y BPA (beneficio por acción) -14,1 % anual (ficha y metricas-NKE.json; nota de Nike del 17-12-2026)",
+      "PEG (PER entre crecimiento) no aplica con BPA a la baja. PER de 17,7 sobre 12 meses, pero de 25-30 con el BPA ajustado previsto de 1,15-1,35 $ (ficha)",
+      "Balance aguanta: deuda/patrimonio 0,74 y liquidez 1,96. Pero el dividendo (4,8 %, 77 % del beneficio) supera al flujo libre de 12 meses (2.105 M $), y Gran China cae un 29 % (ficha)"
+     ],
+     "cambiaria": "Pasaría a A FAVOR si las ventas dejan de caer (dos trimestres seguidos de crecimiento) con margen operativo por encima del 6 % previsto, o si el precio bajara de unos 25 $ (PER ajustado cerca de 20).",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad y los 15 puntos",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Marca excepcional con mercado enorme, pero márgenes a la baja y ventas cayendo: cumple puntos de recorrido, no los de márgenes ni de crecimiento actual.",
+     "razones": [
+      "Cumple unos 7 de 15 puntos con la información disponible: mercado amplio, marca dominante, ROE (rentabilidad sobre patrimonio) aún del 22,1 %, dirección que vuelve a lo básico del deporte y a los mayoristas. Los demás son mixtos o sin dato (ficha; Fortune y Nike Magazine sobre Elliott Hill)",
+      "Márgenes y ventas empeoran: el beneficio neto del 2T cae un 31 % a 543 M $, el margen operativo previsto es de ≈6 % y las ventas bajan (nota de Nike, 17-12-2026)",
+      "Inversión en desarrollo (I+D): sin dato en las fuentes encontradas. Opiniones de empleados y clientes: sin dato verificable. Fortune cita ánimo alto con el regreso de Hill y mejora de la relación con mayoristas (Dick's, JD Sports), pero solo en un medio"
+     ],
+     "cambiaria": "A FAVOR si se confirman 10 de 15 puntos: ventas y márgenes recuperándose y lanzamientos nuevos con cifras de I+D publicadas. EN CONTRA si el deterioro de la marca en China y Converse se extiende a Nike en Norteamérica.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "EN CONTRA",
+     "confianza": 75,
+     "frase": "Calzado y ropa deportiva es un negocio tradicional: ventas -11 % y sin plataforma ni efectos de red que multipliquen el mercado.",
+     "razones": [
+      "Ventas -11 % en el 2T y -4 % en el 1T; previsión del año fiscal 2027 con caída de un dígito alto, lejos del 15 % que pide el método (nota de Nike, ficha)",
+      "Canal digital -13 % en el trimestre y Nike Direct -9 %: ni la plataforma propia crece (nota de Nike del 17-12-2026)",
+      "Márgenes sin mejora al crecer: el margen bruto sube solo 0,2 puntos (40,8 %) con más descuentos y el operativo ajustado apunta a ≈6 % (ficha)"
+     ],
+     "cambiaria": "Cambiaría si apareciera un producto o plataforma propia (tecnología de rendimiento, personalización, digital) con ventas creciendo por encima del 15 % y márgenes subiendo.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "Las ventas pasaron de −4 % a −11 % en un trimestre y el precio aún paga un 12,3 % de crecimiento. Sin giro de tendencia, no entro.",
+     "razones": [
+      "La tendencia se frena: ventas −4 % en el 1T (11.200 M $) y −11 % en el 2T (11.000 M $, por debajo de los 11.100 M $ esperados). El beneficio trimestral fue de 727, 792, 520, 1.069, 712 y 543 M $, y el último es el más bajo salvo uno (ficha y nota de Nike).",
+      "El precio no ha descontado todo: el DCF al revés pide un 12,3 % anual de crecimiento del flujo libre desde 2.105 M $ (metricas-NKE.json). El PER de 17,7 sobre 12 meses sube a 25-30 con el BPA ajustado previsto de 1,15-1,35 $ (ficha).",
+      "Asimetría pobre: con los escenarios de la ficha, el valor va de 23,0 $ (si el flujo sigue cayendo, −32 % frente a 34,01 $) a 44,1 $ (recuperación parcial, +30 %). Es casi simétrico y depende de una recuperación que aún no se ve en los números. El mercado ya anticipaba cautela: la acción bajó un 0,2-2,4 % tras los resultados (ficha)."
+     ],
+     "cambiaria": "Cambiaría a A LA ESPERA o A FAVOR si las ventas dejaran de caer (variación interanual cercana a 0 % en el 3T) con el margen bruto por encima del 41 % y Gran China sin caídas de dos dígitos. También si el precio bajara de ≈25 $ (cerca del escenario de 23 $).",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Marca dominante y fácil de explicar, pero hoy ni es predecible ni la caja cubre el dividendo: 2.105 M $ de flujo libre frente a 2.407 M $ pagados.",
+     "razones": [
+      "Sencilla y dominante: calzado y ropa deportiva con Nike, Jordan y Converse. Pero la caja ha fallado: flujo libre de 6.617 M $ (año fiscal 2024) a 2.184 M $ (2026), y el flujo libre sobre beneficio cayó del 102 % al 70 % (metricas-NKE.json). Rentabilidad del flujo libre del 4,2 %.",
+      "Poco predecible ahora: ventas −11 % en el 2T, Gran China −29 %, Converse −27 %, más descuentos para vaciar inventario. La previsión del año fiscal 2027 (ventas con caída de un dígito alto y BPA de 1,15-1,35 $) no cubre el dividendo de 1,64 $ por acción (nota de Nike y 247wallst, 18-11-2026).",
+      "Palanca real, pero aún sin probar: plan Pace con ≈1.300 M $ de coste y ≈2.500 M $ de ahorros hasta el año fiscal 2031. Hay un programa de recompras de 18.000 M $ a cuatro años, pero apenas se usa: 146 M $ en el año fiscal 2026 y 123 M $ en el último trimestre del año fiscal 2026. Se prevén unos 12.000 M $ en dividendos hasta 2031, que compiten con las recompras por la misma caja."
+     ],
+     "cambiaria": "A FAVOR si el flujo libre cubre el dividendo y los márgenes empiezan a recuperarse (margen bruto estable o al alza con ventas sin caída), o si la caída lleva el precio a un descuento claro frente al valor normalizado.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Que el golpe no te mate",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "El balance aguanta un golpe, pero un dividendo de 2.400 M $ sobre un flujo libre de 2.105 M $ es una grieta que no me gusta.",
+     "razones": [
+      "Deuda soportable: deuda neta 3.933 M $ (≈1,1 veces el EBIT de 12 meses, ≈3.450 M $), caja e inversiones 7.100 M $ y liquidez corriente 1,96 (metricas-NKE.json y ficha, nota de Nike del 17-12-2026). No es un negocio que se rompa por deuda.",
+      "Fragilidades visibles: Gran China −29 % (1.010 M $), Converse −27 %, ventas −11 % y beneficio neto −31 % en el 2T (nota de Nike, 17-12-2026). El dividendo (2.407 M $) superó al flujo libre (2.184 M $) en el año fiscal 2026, y las recompras bajaron de 5.480 M $ a 146 M $ en tres años (Yahoo, vía ficha).",
+      "Historia de golpes: volatilidad del 37,7 % y peor caída del −80,2 % (27-12-2021 a 16-11-2026); la acción está un 50,3 % por debajo de su máximo de 52 semanas (metricas-NKE.json). A favor, el efecto Lindy: marca con décadas de vida, y la dirección sigue pagando dividendo y reestructurando (plan Pace, ≈1.300 M $ de coste)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si el flujo libre de 12 meses cubriera el dividendo (por encima de ≈2.400 M $) y Gran China dejara de caer. Pasaría a EN CONTRA si el dividendo se recortara por falta de caja, o si la deuda neta superara 2 veces el EBIT.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Con el flujo de hoy el precio exige crecer un 12,3 % al año. Solo cuadra si la marca recupera sus márgenes de 2023-24.",
+     "razones": [
+      "DCF del script (flujo libre de 2.105 M $, descuento del 9 %): 16,89 / 21,81 / 27,90 $ frente a 34,01 $. El precio descuenta un 12,3 % anual de crecimiento del flujo (metricas-NKE.json, 17-12-2026). Con el flujo deprimido eso no es creíble.",
+      "Con flujos normalizados (ficha, escenarios propios al 9 %), el valor sale entre 35,4 $ (3.270 M $ y 5 %) y 44,1 $ (4.500 M $ y 3 %). Con 3.000 M $ y 8 % sale 38,6 $. El precio queda justo por debajo de ese rango, así que la apuesta es la recuperación, no un margen claro.",
+      "La historia aún no apoya la recuperación. Ventas del 2T: −11 %. Gran China: −29 %. Beneficio neto: −31 %. Margen operativo previsto del año fiscal 2027: ≈6 %, frente a ≈10-11 % en 2023-24 (EBIT/ventas de la ficha). Múltiplos: PER de 17,7 sobre 12 meses, pero 25-30 sobre el BPA previsto de 1,15-1,35 $. Los pares dan un PER futuro mediano de 22,8x y un EV/EBITDA mediano de 12,5x (koalagains, sin fecha y con datos parciales, solo orientativo). Nike no queda barata frente a ellos con beneficios deprimidos."
+     ],
+     "cambiaria": "A FAVOR si el flujo libre de 12 meses supera 3.000 M $ con ventas estabilizadas, o si el precio baja de ≈28 $. EN CONTRA si el flujo cae hacia 1.500 M $ (valor de 23,0 $ en la ficha).",
+     "precio_que_pagaria": 28
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "17,7 sobre 12 meses; 25-30 sobre el BPA previsto",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento del BPA",
+     "valor": "−14,1 % al año (PEG no aplica)",
+     "explicacion": "si el beneficio crece",
+     "pide": "que crezca",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "ROE (rentabilidad del capital)",
+     "valor": "22,1 % (39,5 % en 2024)",
+     "explicacion": "lo que gana con el dinero de los accionistas",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "12,1 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": false
+    },
+    {
+     "que": "Deuda sobre patrimonio",
+     "valor": "0,74 (deuda neta de 3.933 M $)",
+     "explicacion": "cuánto depende de la deuda",
+     "pide": "menos de 0,5",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "4,2 %",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 6 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Dividendo",
+     "valor": "4,8 %; 2.407 M $ pagados frente a 2.184 M $ de flujo libre",
+     "explicacion": "si la caja cubre lo que reparte",
+     "pide": "cubierto por el flujo libre",
+     "quien": "Ackman",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "20,79 $",
+     "explicacion": "precio máximo a su manera",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "12,3 % al año desde un flujo deprimido",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "21,81 $ con el flujo de hoy; 35-44 $ si se normaliza",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 16.89,
+    "base": 21.81,
+    "optimista": 27.9,
+    "margen_pct": -55.9,
+    "supuestos": "Damodaran, con el DCF del script: flujo libre de 12 meses de 2.105 M $ (deprimido), crecimiento de cinco años del 1 / 5 / 9 %, 2 % después, descuento del 9 % y deuda neta de 3.933 M $. 1.483 M de acciones. Con flujos normalizados el valor sería de 35,4 $ (3.270 M $ al 5 %), 38,6 $ (3.000 M $ al 8 %) y 44,1 $ (4.500 M $ al 3 %); si el flujo siguiera cayendo (1.500 M $ al 12 %), 23 $.",
+    "crecimiento_que_descuenta_pct": 12.3
+   },
+   "gestor": {
+    "razonado": "Diez a la espera, tres en contra (Graham, Wood, Druckenmiller) y ninguno a favor. La marca sigue siendo un activo enorme y el balance aguanta (caja de 7.100 M $, deuda neta de 3.933 M $), pero los números del 2T del año fiscal 2027 empeoran: ventas −11 % tras −4 % en el 1T, Gran China −29 %, Converse −27 % y beneficio −31 %. La previsión (BPA ajustado de 1,15-1,35 $, margen operativo del ≈6 %) deja el PER real en 25-30 y no cubre el dividendo de 1,64 $. Con el flujo de hoy la acción vale unos 22 $; solo si la marca recupera flujos de 3.000-4.500 M $ vale 35-44 $. A 34 $ ya se paga buena parte de esa recuperación. Convicción baja porque todo depende de si el plan de Elliott Hill funciona.",
+    "a_favor": [
+     "Marca global con décadas de historia (Nike, Jordan) y ROE aún del 22 %.",
+     "Balance sólido: caja e inversiones de 7.100 M $, liquidez corriente de 1,96 y deuda neta de 3.933 M $.",
+     "Plan Pace con ≈2.500 M $ de ahorros hasta el año fiscal 2031; con flujos normalizados el valor sería de 35-44 $."
+    ],
+    "en_contra": [
+     "Ventas −11 % en el 2T (tras −4 % en el 1T), Gran China −29 % y Converse −27 %.",
+     "El dividendo (≈2.400 M $ al año) supera al flujo libre (2.105 M $) y al BPA previsto; las recompras casi se han parado.",
+     "Margen operativo previsto del ≈6 % (frente a ≈10-11 % en 2023-24) y más descuentos para vaciar inventario."
+    ],
+    "riesgos": [
+     "Recorte del dividendo si la caja no mejora.",
+     "Pérdida de cuota en China frente a marcas locales y rivales más ágiles.",
+     "Aranceles en EE. UU. y presión en márgenes por los descuentos.",
+     "Que la recuperación tarde más de lo previsto (ahorros del plan Pace hacia 2029-2031)."
+    ],
+    "que_cambiaria": [
+     "Un precio de unos 25-30 $: ahí verían margen Pabrai (25 $), Paramés (26 $), Damodaran (28 $) y Buffett (30 $).",
+     "Dos trimestres seguidos con ventas estables y margen bruto por encima del 41 %.",
+     "Un flujo libre de 12 meses por encima de 3.000 M $ que cubra el dividendo.",
+     "Que Gran China deje de caer a doble dígito."
+    ],
+    "precio_orientativo": "Buffett entraría hacia 30 $, Damodaran por debajo de unos 28 $, Paramés hacia 26 $, Pabrai 25 $ y Graham 21 $. Según el análisis, la mayoría vería margen por debajo de unos 25-30 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "finales de 03-2027",
+      "que": "Resultados del 3T del año fiscal 2027 (fecha por confirmar)"
+     },
+     {
+      "fecha": "finales de 06-2027",
+      "que": "Resultados del año fiscal 2027 y previsión del 2028; decisión sobre el dividendo"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -42.1,
+    "rentabilidad_5a_anual_pct": -26.8,
+    "volatilidad_anual_pct": 37.7,
+    "peor_caida_5a_pct": -80.2,
+    "max_52": 68.49,
+    "min_52": 31.97
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: NKE (17-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/NKE/"
+  },
+  {
+   "nombre": "Nike: resultados del 2T del año fiscal 2027 (17-12-2026)",
+   "enlace": "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results"
+  },
+  {
+   "nombre": "Nike: resultados del 1T del año fiscal 2027 (1-10-2026)",
+   "enlace": "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results"
+  },
+  {
+   "nombre": "Nike: Investor Day, Full Stride Ahead y marco 2031",
+   "enlace": "https://about.nike.com/newsroom/releases/nike-inc-announces-full-stride-ahead-strategy-and-2031-financial-framework-at-investor-day"
+  },
+  {
+   "nombre": "CNBC: resultados del 2T 2027",
+   "enlace": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+  },
+  {
+   "nombre": "Investing.com: Nike cae tras el 2T",
+   "enlace": "https://www.investing.com/news/stock-market-news/nike-shares-fall-after-q2-miss-and-weak-fiscal-2027-outlook-5093615"
+  },
+  {
+   "nombre": "FX Leaders: China y riesgo del dividendo (15-12-2026)",
+   "enlace": "https://www.fxleaders.com/news/2026/12/15/nike-earnings-preview-nke-stock-tests-the-support-as-investors-look-beyond-eps-to-china-and-dividend-risks/"
+  },
+  {
+   "nombre": "247wallst: 12.000 M $ en dividendos hasta 2031 (18-11-2026)",
+   "enlace": "https://247wallst.com/investing/2026/11/18/nike-promises-12-billion-in-dividends-as-its-stock-hits-35/"
+  },
+  {
+   "nombre": "Fortune: Elliott Hill y la recuperación de Nike",
+   "enlace": "https://fortune.com/article/nike-ceo-veteran-elliott-hill-turnaround-growth/"
+  }
+ ]
+}
