@@ -1,0 +1,122 @@
+{
+ "ticker": "NKE",
+ "nombre": "NIKE, Inc.",
+ "precio": 34.01,
+ "moneda": "USD",
+ "fecha_precio": "17-12-2026 21:00",
+ "ultimo_ejercicio": "2026-05-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Beneficio de 12 meses a 30-11-2026 = 520 + 1.069 + 712 + 543 M $ (trimestres de Yahoo más el 2T del año fiscal 2027 de la nota de Nike del 17-12-2026) = 2.844 M $. Flujo libre de 12 meses a 31-8-2026: 2.105 M $ (Yahoo). EBIT de 12 meses estimado: 553 + 1.311 + 888 + ≈700 (2T, estimación propia a partir del beneficio neto) ≈ 3.450 M $. Patrimonio 14.865 M $ (31-5-2026). Deuda 11.033 M $ (31-5-2026) menos caja e inversiones a corto 7.100 M $ (30-11-2026) = 3.933 M $. Crecimiento del 5 % al año: las ventas caen en el año fiscal 2027 (previsión: un descenso de un dígito alto) y la recuperación es la apuesta."
+ ],
+ "capitalizacion": 50453790889.0,
+ "per": 17.7,
+ "bpa": 1.917,
+ "p_vc": 3.39,
+ "vc_por_accion": 10.02,
+ "roe_pct": 22.1,
+ "roe_historico_pct": [
+  36.2,
+  39.5,
+  24.4,
+  20.9
+ ],
+ "roic_pct": 12.1,
+ "anos": [],
+ "crec_beneficio_anual_pct": -15.1,
+ "cambio_acciones_pct": -3.2,
+ "crec_bpa_anual_pct": -14.1,
+ "deuda_neta": 3933000000,
+ "deuda_sobre_patrimonio": 0.74,
+ "liquidez_corriente": 1.96,
+ "ncav_por_accion": 0.71,
+ "rentab_fcf_pct": 4.2,
+ "ev_ebit": 15.8,
+ "fcf_sobre_beneficio_pct": [
+  96.1,
+  116.1,
+  101.5,
+  70.3
+ ],
+ "rentab_dividendo_pct": 4.8,
+ "pay_out_pct": 77.4,
+ "recompras_pct": 0.3,
+ "numero_graham": 20.79,
+ "margen_graham_pct": -63.6,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 1.0,
+   "base": 5.0,
+   "optimista": 9.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 12.3,
+ "valor_por_accion": {
+  "prudente": 16.89,
+  "base": 21.81,
+  "optimista": 27.9
+ },
+ "margen_seguridad_pct": -55.9,
+ "precio_con_margen_30": 15.27,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -42.1,
+  "rentabilidad_3a_pct": -72.0,
+  "rentabilidad_3a_anual_pct": -34.6,
+  "rentabilidad_5a_pct": -78.9,
+  "rentabilidad_5a_anual_pct": -26.8,
+  "volatilidad_anual_pct": 37.7,
+  "peor_caida_5a_pct": -80.2,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 16-11-2026"
+ },
+ "rango_52_semanas": [
+  31.97,
+  68.49
+ ],
+ "desde_maximo_52s_pct": -50.3,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-08-31",
+   "valor": 727000000.0
+  },
+  {
+   "fecha": "2025-11-30",
+   "valor": 792000000.0
+  },
+  {
+   "fecha": "2026-02-28",
+   "valor": 520000000.0
+  },
+  {
+   "fecha": "2026-05-31",
+   "valor": 1069000000.0
+  },
+  {
+   "fecha": "2026-08-31",
+   "valor": 712000000.0
+  }
+ ]
+}
