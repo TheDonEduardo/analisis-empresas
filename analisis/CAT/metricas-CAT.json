@@ -1,0 +1,124 @@
+{
+ "ticker": "CAT",
+ "nombre": "Caterpillar Inc.",
+ "precio": 544.63,
+ "moneda": "USD",
+ "fecha_precio": "16-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Beneficio de 12 meses a 30-9-2026: 11.831 M $ (Yahoo). Incluye 128 M $ de recuperaciones de aranceles IEEPA en el 3T (poco peso). Flujo libre de 12 meses de 9.616 M $ (Yahoo, consolidado). EBIT de 12 meses 14.254 M $. Patrimonio 21.318 M $ (31-12-2025). Deuda neta solo del negocio industrial (ME&T): deuda 10.949 M $ menos caja 7.102 M $ = 3.847 M $ a 30-9-2026 (8-K del 3T 2026). Los 35.551 M $ de deuda de Cat Financial están respaldados por préstamos a clientes y no se restan. Acciones: 465,3 M (Yahoo, final de 2025); con 7.745 M $ de recompras en 2026 serán unos 454 M. Crecimiento del 8 % al año: negocio cíclico con beneficio récord y cartera de pedidos de 78.000 M $."
+ ],
+ "capitalizacion": 253409439627.0,
+ "per": 21.4,
+ "bpa": 25.427,
+ "p_vc": 11.89,
+ "vc_por_accion": 45.82,
+ "roe_pct": 43.5,
+ "roe_historico_pct": [
+  42.3,
+  53.0,
+  55.4,
+  41.7
+ ],
+ "roic_pct": 16.8,
+ "anos": [],
+ "crec_beneficio_anual_pct": 9.8,
+ "cambio_acciones_pct": -9.9,
+ "crec_bpa_anual_pct": 13.7,
+ "peg": 1.56,
+ "deuda_neta": 3847000000,
+ "deuda_sobre_patrimonio": 2.03,
+ "liquidez_corriente": 1.44,
+ "ncav_por_accion": -53.26,
+ "rentab_fcf_pct": 3.8,
+ "ev_ebit": 18.0,
+ "fcf_sobre_beneficio_pct": [
+  77.1,
+  94.8,
+  81.7,
+  83.9
+ ],
+ "rentab_dividendo_pct": 1.2,
+ "pay_out_pct": 30.9,
+ "recompras_pct": 2.1,
+ "numero_graham": 161.9,
+ "margen_graham_pct": -236.4,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 4.0,
+   "base": 8.0,
+   "optimista": 12.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 13.0,
+ "valor_por_accion": {
+  "prudente": 328.68,
+  "base": 412.82,
+  "optimista": 516.48
+ },
+ "margen_seguridad_pct": -31.9,
+ "precio_con_margen_30": 288.97,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -5.5,
+  "rentabilidad_3a_pct": 90.6,
+  "rentabilidad_3a_anual_pct": 24.0,
+  "rentabilidad_5a_pct": 170.5,
+  "rentabilidad_5a_anual_pct": 22.0,
+  "volatilidad_anual_pct": 41.1,
+  "peor_caida_5a_pct": -48.8,
+  "peor_caida_5a_desde_hasta": "22-06-2026 → 16-11-2026"
+ },
+ "rango_52_semanas": [
+  508.11,
+  1073.46
+ ],
+ "desde_maximo_52s_pct": -49.3,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2300000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 2402000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 2549000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 3593000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 3287000000.0
+  }
+ ]
+}
