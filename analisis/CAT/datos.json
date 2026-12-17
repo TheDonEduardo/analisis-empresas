@@ -1,0 +1,381 @@
+{
+ "fecha": "17-12-2026",
+ "titulo": "Caterpillar ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "CAT",
+   "nombre": "Caterpillar Inc.",
+   "bolsa": "NYSE",
+   "sector": "Industria: maquinaria, motores y energía",
+   "que_hace": "Fabrica maquinaria de construcción y minería, motores, turbinas y grupos electrógenos (también para centros de datos de IA). Tiene una financiera propia, Cat Financial, que presta a sus clientes.",
+   "precio": 544.63,
+   "moneda": "USD",
+   "fecha_precio": "16-12-2026",
+   "veredicto": "NO PASA EL FILTRO",
+   "conviccion": "MEDIA",
+   "frase": "Ha caído a la mitad desde junio, pero sigue a 21 veces un beneficio récord de un negocio cíclico: el valor base es 413 $.",
+   "marcador": {
+    "a_favor": 0,
+    "a_la_espera": 7,
+    "en_contra": 6,
+    "nota": 24
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 90,
+     "frase": "Pagar 544,63 $ cuando el número de Graham es 161,90 $ es comprar esperanza, no resultados demostrados.",
+     "razones": [
+      "PER 21,4 (beneficio por acción sobre precio) y P/VC 11,9 (precio entre valor en libros): el producto es ≈255 frente al máximo de 22,5. Fuente: metricas-CAT.json.",
+      "Número de Graham 161,90 $, un 236 % por debajo del precio. El valor de liquidación (net-net) es −53,26 $ por acción: no aplica. Fuente: metricas-CAT.json.",
+      "Liquidez corriente 1,44 (Graham pide 2). Sí cumple en beneficios: 4 de 4 años, y el dividendo sube (6,52 $ al año). El beneficio de los 12 últimos meses es récord y cíclico: en 2025 cayó un 18 %. Fuente: ficha y metricas-CAT.json."
+     ],
+     "cambiaria": "Un precio cercano a 160-200 $ (unas 20 veces el beneficio normalizado de un año medio del ciclo, no el récord), o un PER por debajo de 15 con el beneficio normalizado.",
+     "precio_que_pagaria": 161.9
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Buen negocio con foso real, pero a 544 $ pago 21 veces un beneficio récord y el valor base es 413 $.",
+     "razones": [
+      "Foso: red de unos 150 distribuidores en unos 190 países, con piezas y servicio recurrentes y clientes atados al distribuidor. Fuente: Morningstar y análisis de terceros (blogs, sin confirmar con el 10-K). En China pierde terreno frente a locales.",
+      "Rentabilidad sobre patrimonio del 43,5 % (42,3 / 53,0 / 55,4 / 41,7 % en años anteriores). Está inflada por las recompras que reducen el patrimonio. El ROIC (retorno sobre el capital invertido) es del 16,8 %. Deuda neta industrial 3.847 M $ (deuda/patrimonio ≈0,18 neta, no el 2,03 del script, que incluye a Cat Financial). Fuente: ficha, 8-K del 3T 2026.",
+      "Valor base del descuento de flujos 412,82 $ (prudente 328,68 $; optimista 516,48 $), margen de seguridad −31,9 %. El precio exige un 13 % anual de crecimiento del flujo libre. Reparto: recompras 7.745 M $ en nueve meses y el dividendo sube desde hace 31 años (fuente: Caterpillar, informe anual). Recomprar a 700-800 $ destruyó valor frente a hoy."
+     ],
+     "cambiaria": "Un precio cercano a 330-400 $ (cerca del valor prudente), o prueba de que el beneficio actual de ≈11.800 M $ es sostenible durante un ciclo entero.",
+     "precio_que_pagaria": 413
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Primero lo que la mata: beneficio récord en ciclo, centros de datos de IA en pausa, aranceles. A 21 veces, no hay holgura.",
+     "razones": [
+      "Lo que podría hundirla (1): el ciclo. El beneficio cayó un 18 % en 2025 y ahora está en récord; el flujo libre de 12 meses es de 9.616 M $ frente a 7.453 M $ en 2025. Un vuelco a 7.000 M $ de flujo daría un valor de 224 $. Fuente: ficha.",
+      "Lo que podría hundirla (2) y (3): la dependencia de los grupos electrógenos para IA, el 16,5 % de las ventas con un crecimiento del 30 %. Nscale paró Monarch, un pedido de hasta 1.400 M $ de una cartera de 78.100 M $, sin cancelación (fuente: Benzinga, Trefis, Baird). Los aranceles dejan el margen en el suelo de su rango y 128 M $ de recuperaciones IEEPA dependen de decisiones judiciales (fuente: 8-K).",
+      "Calidad y dirección: ROIC del 16,8 %, el flujo libre ronda el 77-95 % del beneficio y el número de acciones ha bajado un 9,9 % desde 2022. El consejero delegado vendió 32.401 acciones a 808,98 $ el 28-08-2026, parte de ellas ligadas a opciones o impuestos (insidertrades.com, un solo agregador: sin confirmar; no cuenta para el voto). Es un gran negocio, pero con el 3,8 % de rentabilidad de flujo libre y un EV/EBIT de 18,0 el precio no perdona errores."
+     ],
+     "cambiaria": "Un precio por debajo de unos 400 $, o un 3T-4T que confirme que la cartera de 78.000 M $ se convierte en ventas sin que el margen caiga.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata donde nadie mira",
+     "voto": "EN CONTRA",
+     "confianza": 70,
+     "frase": "Flujo libre del 3,8 % y EV/EBIT de 18: caída del 49 %, pero la caja sigue sin ser barata.",
+     "razones": [
+      "Rentabilidad del flujo libre (caja que sobra tras invertir, entre capitalización) de 3,8 %, muy lejos del 10 % que busca (metricas-CAT.json, flujo de 12 meses de 9.616 M $).",
+      "EV/EBIT (valor de empresa entre beneficio de explotación) de 18,0, más del doble del umbral de 8; el beneficio está en récord, así que sobre un beneficio normal sería aún más caro (metricas-CAT.json).",
+      "Sí hay miedo: -49,3 % desde el máximo y recompras de 7.745 M $ en nueve meses. Pero los directivos no compran: en 12 meses, unos 219 M $ de ventas frente a ~1 M $ de compras (agregador Massive, sin verificar en EDGAR)."
+     ],
+     "cambiaria": "Con la acción cerca de 330 $ (rentabilidad del flujo libre cercana al 8 %) o con un flujo libre de 12 meses claramente por encima de 9.600 M $ sostenido en la bajada del ciclo.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "EN CONTRA",
+     "confianza": 72,
+     "frase": "El peor caso se aguanta, pero pagar 545 $ por un valor de 413 $ no da descuento: da recargo del 32 %.",
+     "razones": [
+      "Sobrevive al peor caso: deuda neta industrial de 3.847 M $ (caja 7.102 M $) y cartera récord de 78.000 M $ (8-K del 3T 2026, SEC). Cat Financial, con 35.551 M $ de deuda, está respaldada por préstamos a clientes.",
+      "El precio supera el valor: el DCF base da 412,82 $ (margen de seguridad de -31,9 %) y la bajada del ciclo con 7.000 M $ de flujo da 224 $, un -59 % frente al precio (metricas-CAT.json y ficha).",
+      "Pide un 30-50 % de descuento y no lo hay. Con un 30 % de margen pagaría 289 $; el precio actual es un 88 % mayor. Además es un negocio intensivo en capital y cíclico, con beneficio en máximos."
+     ],
+     "cambiaria": "Que el precio baje a unos 290 $ o menos, o que el flujo libre normalizado demuestre ser de 12.000 M $ o más sin depender de los centros de datos.",
+     "precio_que_pagaria": 289
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente a largo plazo",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Buen negocio con poca deuda neta, castigado un 49 %, pero 545 $ siguen por encima de mi valor prudente de 329 $.",
+     "razones": [
+      "Valor prudente de 328,68 $ (DCF con crecimiento del 4 % y descuento del 9 %) frente a un precio de 544,63 $: el precio está un 66 % por encima (metricas-CAT.json).",
+      "Negocio entendible y duradero (maquinaria, motores, servicios) con ventaja de red de distribuidores. Deuda neta industrial de solo 0,18 veces el patrimonio y ROE del 41-55 % en cuatro años (metricas-CAT.json, ficha).",
+      "Ya no está de moda: cae un 49 % desde junio por el miedo a los centros de datos de IA (Wells Fargo y Baird, prensa). Aun así sigue en 21,4 veces el beneficio récord, un precio que el ciclo no justifica."
+     ],
+     "cambiaria": "Un precio por debajo de unos 330-350 $ (valor prudente), o ver que el beneficio normalizado de ciclo completo ya está en torno al récord actual.",
+     "precio_que_pagaria": 329
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "EN CONTRA",
+     "confianza": 62,
+     "frase": "Cíclica con beneficio récord y PER de 21,4: ese es el momento de desconfiar, no de comprar. El PEG de 1,56 se apoya en un pico.",
+     "razones": [
+      "Categoría: cíclica. En 2025 el beneficio cayó un 18 % (ficha, avisos) y los 12 últimos meses (11.831 M $) son récord (metricas-CAT.json).",
+      "PER de 21,4 y PEG de 1,56 (metricas-CAT.json) con un BPA que sube un 13,7 % al año desde 2022. Ese crecimiento nace de un valle y no se repetirá. En una cíclica el PER bajo es la señal de peligro y el alto, la de pico.",
+      "Lo bueno: deuda neta industrial de solo 3.847 M $ (ficha, 8-K 3T 2026) y 9,9 % menos acciones desde 2022. Pero el PER alto sobre beneficio máximo deja poco margen."
+     ],
+     "cambiaria": "Un precio cercano a 400 $ (PER de unos 16 sobre el beneficio actual) o un PER de 10-12 sobre beneficios normalizados. También valdría ver que la cartera de 78.000 M $ sostiene los márgenes en un año de ciclo a la baja.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Los 15 puntos de calidad",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Marca y red de concesionarios de primera, margen operativo del 20,4 %. Pero sin datos de dirección ni de I+D no llego a los 10 puntos.",
+     "razones": [
+      "Puntos que cumple: líder en maquinaria pesada, ventas del 3T +17 % hasta 20.682 M $, margen operativo del 20,4 % frente al 15-16 % histórico implícito, y cartera récord de 78.000 M $ (ficha, 8-K 29-10-2026). Cuento unos 7-8 puntos claros.",
+      "Puntos en duda: la ficha no da gasto en I+D sobre ventas, ni opiniones de empleados y clientes, ni valoración de la dirección (sin dato, no he podido buscar en la web). Sin eso no se pasa de 10.",
+      "El margen mejora en el 3T (+38 % de beneficio operativo), pero la propia empresa avisa de que el margen ajustado quedará cerca del suelo de su rango por los aranceles. Lo cíclico choca con la idea de ganar por décadas."
+     ],
+     "cambiaria": "A FAVOR si el scuttlebutt (concesionarios, clientes mineros, empleados) y el gasto en I+D confirman 10 de 15 puntos. En contra si los márgenes se estancan en el suelo del rango de 2027.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A LA ESPERA",
+     "confianza": 40,
+     "frase": "Es industria tradicional con una pata de energía para IA: Power & Energy crece un 18 %, pero solo el 16,5 % de ventas es generación eléctrica.",
+     "razones": [
+      "Crecimiento: ventas +17 % en el 3T 2026 y previsión anual de +15 a +19 % (ficha, 8-K). Pasa de su umbral del 15 %, pero no de su ideal del 25 %.",
+      "La parte disruptiva es la generación eléctrica para centros de datos: 16,5 % de las ventas, creciendo un 30 % (ficha, Trefis). El resto, construcción (+18 %) y minería (+15 %), es negocio de ciclo, no de curva exponencial.",
+      "Frena la tesis: Nscale paró el 10-12 la obra de Monarch por falta de financiación, y Baird cifra hasta 1.400 M $ de cartera en riesgo (ficha, Benzinga). Que el mercado vea la IA como burbuja de financiación pesa en el precio."
+     ],
+     "cambiaria": "A FAVOR si la generación eléctrica pasa del 25 % de las ventas con pedidos firmes y financiados. En contra si se cancelan más proyectos de centros de datos.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio",
+     "voto": "EN CONTRA",
+     "confianza": 62,
+     "frase": "El beneficio trimestral ya se frena (3.593 a 3.287 M $) y el precio aún exige un 13 % anual de crecimiento: asimetría mala.",
+     "razones": [
+      "Tendencia que se frena: beneficio trimestral de 2.300, 2.402, 2.549, 3.593 y 3.287 M $ (metricas-CAT.json). Es un -8,5 % en el 3T frente al 2T. En el 3T se ve un récord de cartera, pero no se subió la previsión anual de ventas (+15-19 %), tras tres subidas seguidas. Hay desestocaje de dealers de unos 1.600 M $ en el 4T, según un resumen de resultados del 3T, y la minería (Resource Industries) crece solo un 4 % (StockStory/Finviz, oct-2026).",
+      "El precio aún cree en el pasado: PER de 21,4 con un flujo libre del 3,8 % y un crecimiento descontado del 13,0 % anual a cinco años. El DCF base da 412,82 $ y el margen de seguridad es del -31,9 % (metricas-CAT.json). A este precio, el potencial al alza no compensa el riesgo de que el ciclo gire.",
+      "Entorno y noticias: Wells Fargo la bajó a infraponderar el 7-12, el IPC salió peor de lo esperado el 10-12, y los analistas han recortado las estimaciones de 2026 y 2027 (Zacks). Con la acción ya un 49 % bajo máximos, la tendencia de precio es bajista y no hay un giro al alza claro. Lo que sí hay a favor: una cartera récord de 78.000 M $ y la demanda de energía para centros de datos."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA o A FAVOR si el 4T y la previsión de 2027 mostraran el beneficio acelerando de nuevo, con una subida de la previsión o confirmación de que el desestocaje de dealers acaba. También si el precio bajara hacia 410 $, el valor DCF base, o hacia 360 $, el valor del escenario del 10 % de descuento.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Negocio dominante que convierte el 84 % del beneficio en caja, pero con un 3,8 % de rentabilidad de flujo libre y beneficio de pico no hay margen.",
+     "razones": [
+      "Dominante y genera caja: flujo libre de 9.616 M$ en 12 meses, entre el 77 % y el 95 % del beneficio en los últimos cuatro años. Cartera récord de 78.000 M$ y marca líder en maquinaria pesada (ficha-CAT.md).",
+      "Predecible solo a medias: es un negocio cíclico y el beneficio cayó un 18 % en 2025. Los aranceles recortan margen, con recuperaciones IEEPA de 128 M$ que dependen de los tribunales. La potencia para centros de datos pesa un 16,5 % de las ventas y ya ha dado un susto (Nscale, hasta 1.400 M$ de pedido en pausa).",
+      "Palanca ya en marcha, no hace falta activista: 7.745 M$ de recompras en nueve meses y un 9,9 % menos de acciones desde 2022. Un agregador (equibles/10-Q, sin contrastar con la SEC) cifra 8.415 M$ restantes del programa de 2024 a 30-6-2026. La deuda neta industrial es baja (3.847 M$), así que el balance no es el problema."
+     ],
+     "cambiaria": "Pasaría a A FAVOR cerca de 400 $, donde el flujo libre de 12 meses rendiría un 5 % o más. También si la empresa demostrara un flujo libre estable por encima de 8.000 M$ en un año de ciclo flojo.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Que el golpe no te mate",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "No se hunde: deuda industrial neta pequeña y 90 años de ciclos. Pero cae un 49 % en cinco meses y vive de un ciclo en máximos.",
+     "razones": [
+      "Deuda poco frágil: la deuda neta industrial es de 3.847 M $, unas 0,3 veces el EBIT de 14.254 M $. La cifra de 2,03 del script incluye 35.551 M $ de Cat Financial, que están respaldados por préstamos a clientes (ficha-CAT.md, 8-K del 3T 2026). Esa financiera sí es un riesgo de cola si el crédito se rompe.",
+      "Golpes recientes: volatilidad anual del 41,1 % y peor caída del 48,8 % entre el 22-06-2026 y el 16-11-2026 (metricas-CAT.json). En 2025 el beneficio ya cayó un 18 % (ficha).",
+      "Fragilidades de fondo: el beneficio de 12 meses (11.831 M $) está en récord y es cíclico. La generación eléctrica para centros de datos es el 16,5 % de las ventas del 3T. Nscale paró la obra de Monarch, que suponía hasta 1.400 M $ de una cartera de 78.100 M $ (Baird, Benzinga 10-12-2026). Los aranceles IEEPA (128 M $ recuperados en el 3T) dependen de decisiones judiciales. Efecto Lindy a favor: negocio con casi un siglo de ciclos y recompras del 2,1 % anual."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si la bajada del ciclo se cumpliera y el precio descontara un beneficio de ciclo bajo, por ejemplo con un flujo libre cerca de 7.000 M $ y un valor de unos 224 $ por acción. Pasaría a EN CONTRA si Cat Financial mostrara morosidad creciente o si la cartera de 78.000 M $ empezara a cancelarse.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "El precio de 544,63 $ pide un 13 % anual de flujo libre durante cinco años, desde un beneficio récord. Mi caso base vale 413 $.",
+     "razones": [
+      "El DCF (flujos de caja descontados al 9 %) da 329 / 413 / 516 $ (prudente / base / optimista). Hasta el caso optimista, con un 12 % anual, queda un 5 % por debajo del precio (metricas-CAT.json).",
+      "El precio descuenta un 13,0 % anual de crecimiento del flujo libre en 5 años. Desde 2022 ha crecido a un 13 % anual, pero ese tramo parte de 5.167 M$ en un mínimo y llega a un máximo de ciclo: 9.616 M$ en los 12 últimos meses (ficha-CAT.md).",
+      "Con múltiplos no está cara frente a sus rivales: PER de 21,4 y EV/EBIT de 18,0. Deere cotiza a un PER adelantado de 32,5 y Cummins a 25,9, aunque la fuente (vcpscanner) no tiene fecha. La mediana global del sector es PER 22,6 y EV/EBITDA 14,0 (Siblis, 30-9-2026). Pero ese PER usa un beneficio de pico, y en 2025 el beneficio cayó un 18 %."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA por debajo de unos 470 $ (un 14 % sobre mi valor base), o si la cartera de 78.000 M$ y los grupos electrógenos justificaran un 12 % anual sostenido con márgenes por encima del 20 %.",
+     "precio_que_pagaria": 413
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "21,4 (sobre beneficio récord)",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "1,56 (BPA +13,7 % al año desde un mínimo)",
+     "explicacion": "precio frente a crecimiento",
+     "pide": "1 o menos",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "ROE (rentabilidad del capital)",
+     "valor": "43,5 % (inflado por recompras)",
+     "explicacion": "lo que gana con el dinero de los accionistas",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "16,8 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": true
+    },
+    {
+     "que": "Deuda neta industrial",
+     "valor": "3.847 M $ (≈0,18 del patrimonio; el 2,03 del script incluye Cat Financial)",
+     "explicacion": "cuánto depende de la deuda",
+     "pide": "menos de 0,5",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "3,8 %",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 6 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "EV/EBIT",
+     "valor": "18,0",
+     "explicacion": "precio de toda la empresa frente al beneficio operativo",
+     "pide": "menos de 10",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "161,90 $",
+     "explicacion": "precio máximo a su manera",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "13,0 % al año en cinco años, desde un beneficio récord",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "412,82 $ (margen −31,9 %)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 328.68,
+    "base": 412.82,
+    "optimista": 516.48,
+    "margen_pct": -31.9,
+    "supuestos": "Damodaran, con el DCF del script: flujo libre de 12 meses de 9.616 M $, crecimiento de cinco años del 4 / 8 / 12 %, 2 % después, descuento del 9 % y deuda neta industrial de 3.847 M $ (sin la deuda de Cat Financial, respaldada por préstamos a clientes). 465,3 M de acciones. Con el flujo de 2025 (7.453 M $) al 8 %, 318 $; en una bajada del ciclo (7.000 M $ al 3 %), 224 $.",
+    "crecimiento_que_descuenta_pct": 13.0
+   },
+   "gestor": {
+    "razonado": "Ninguno a favor, siete a la espera y seis en contra. Nadie discute la calidad: marca líder, red de distribuidores, ROIC del 16,8 %, deuda industrial neta pequeña (3.847 M $), recompras fuertes y cartera récord de 78.000 M $. El problema es el momento del ciclo: el beneficio de 12 meses (11.831 M $) es récord, en 2025 cayó un 18 % y ya baja en el 3T frente al 2T. A 544,63 $, pese a caer un 49 % desde junio, cotiza a 21 veces ese beneficio de pico, con un flujo libre del 3,8 % y un valor base de 413 $. El precio sigue descontando que el ciclo y la demanda de energía para la IA (pausa de Nscale) aguantan.",
+    "a_favor": [
+     "Ventas del 3T 2026 +17 % y beneficio operativo +38 %, con cartera récord de 78.000 M $.",
+     "Deuda neta industrial de solo 3.847 M $; la de Cat Financial está respaldada por préstamos a clientes.",
+     "Recompras de 7.745 M $ en nueve meses (−9,9 % de acciones desde 2022) y dividendo creciente (6,52 $ al año)."
+    ],
+    "en_contra": [
+     "Beneficio de 12 meses en récord en un negocio cíclico; en 2025 cayó un 18 %.",
+     "PER de 21,4, flujo libre del 3,8 % y EV/EBIT de 18: el precio pide un 13 % anual de crecimiento del flujo.",
+     "Previsión anual sin subir, margen ajustado cerca del suelo de su rango por aranceles y beneficio del 3T por debajo del 2T."
+    ],
+    "riesgos": [
+     "Freno de la inversión en centros de datos de IA (pausa de Nscale, hasta 1.400 M $ de pedido).",
+     "Aranceles: las recuperaciones IEEPA (128 M $ en el 3T) dependen de los tribunales.",
+     "Riesgo de crédito en Cat Financial (35.551 M $ de deuda) si el ciclo gira.",
+     "Volatilidad del 41 %; Wells Fargo la bajó a infraponderar el 7-12-2026."
+    ],
+    "que_cambiaria": [
+     "Un precio de unos 290-413 $: ahí verían margen Pabrai (289 $), Paramés (329 $) y Buffett y Damodaran (413 $).",
+     "Un flujo libre por encima de 8.000 M $ en un año flojo del ciclo.",
+     "Que el 4T y la previsión de 2027 muestren el beneficio acelerando de nuevo.",
+     "Que los pedidos para centros de datos se confirmen financiados y sin cancelaciones."
+    ],
+    "precio_orientativo": "Buffett y Damodaran entrarían hacia 413 $, Paramés hacia 329 $, Pabrai 289 $ y Graham 162 $. Según el análisis, la mayoría vería margen por debajo de unos 330-413 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "finales de 01-2027",
+      "que": "Resultados del 4T 2026 y previsión de 2027 (fecha por confirmar)"
+     },
+     {
+      "fecha": "principios de 2027",
+      "que": "Financiación del centro de datos Monarch de Nscale y reanudación de la obra"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -5.5,
+    "rentabilidad_5a_anual_pct": 22.0,
+    "volatilidad_anual_pct": 41.1,
+    "peor_caida_5a_pct": -48.8,
+    "max_52": 1073.46,
+    "min_52": 508.11
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: CAT (16-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/CAT/"
+  },
+  {
+   "nombre": "Caterpillar: resultados del 3T 2026 (8-K, SEC, 29-10-2026)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0000018230/000001823026000052/ex991toformcat3q2026earnin.htm"
+  },
+  {
+   "nombre": "Caterpillar: subida del dividendo (8-K, SEC, junio de 2026)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0000018230/000110465926072929/tm2617177d1_8k.htm"
+  },
+  {
+   "nombre": "Investing.com: llamada de resultados del 3T 2026",
+   "enlace": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-caterpillar-tops-q3-2026-estimates-shares-drop-93CH-5665433"
+  },
+  {
+   "nombre": "Yahoo Finance: CAT cae un 8 % por la pausa de un centro de datos",
+   "enlace": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stock-plunges-8-ai-150826836.html"
+  },
+  {
+   "nombre": "Benzinga: Nscale para la obra de Monarch",
+   "enlace": "https://www.benzinga.com/trading-ideas/movers/26/12/64039103/caterpillar-stock-falls-as-nscale-pauses-construction-at-ai-data-center-project"
+  },
+  {
+   "nombre": "Trefis: la generación eléctrica es el 17 % de las ventas",
+   "enlace": "https://www.trefis.com/stock/cat/articles/633765/caterpillar-stock-falls-6-on-an-ai-pause-its-power-line-is-17-of-sales/2026-12-11"
+  },
+  {
+   "nombre": "Motley Fool: sin desdoblamiento a la vista (29-9-2026)",
+   "enlace": "https://www.fool.com/investing/2026/09/29/stock-split-watch-is-caterpillar-next/"
+  },
+  {
+   "nombre": "Siblis Research: múltiplos del sector maquinaria",
+   "enlace": "https://siblisresearch.com/valuation-multiples-by-industry/machinery/"
+  }
+ ]
+}
