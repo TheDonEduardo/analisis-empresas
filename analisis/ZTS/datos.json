@@ -1,0 +1,401 @@
+{
+ "fecha": "18-12-2026",
+ "titulo": "Zoetis ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "ZTS",
+   "nombre": "Zoetis Inc.",
+   "bolsa": "NYSE",
+   "sector": "Salud: farmacia veterinaria",
+   "que_hace": "La mayor empresa de salud animal del mundo: medicamentos, vacunas, antiparasitarios y diagnóstico para mascotas (Simparica Trio, Apoquel, Cytopoint, Librela, Solensia) y para ganado.",
+   "precio": 80.0,
+   "moneda": "USD",
+   "fecha_precio": "18-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "BAJA",
+   "frase": "Un líder con un ROIC del 23 % y PER de 13, pero sin crecimiento este año y con solo un 7,5 % de margen: casi todos esperan a un precio de 60-70 $ o a ver el suelo de dermatología y Librela.",
+   "marcador": {
+    "a_favor": 0,
+    "a_la_espera": 10,
+    "en_contra": 3,
+    "nota": 36
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 75,
+     "frase": "Un PER de 13 es aceptable, pero 9,84 veces el valor contable y un número de Graham de 33,59 $ dejan el precio de 80 $ sin red.",
+     "razones": [
+      "PER 13,0 (precio entre beneficio por acción de 6,17 $) pasa el límite de 15, pero P/VC 9,84 y PER×P/VC ≈ 128 frente a un máximo de 22,5 (metricas-ZTS.json).",
+      "Deuda a largo plazo de 8.299 M $ frente a capital circulante de ≈3.611 M $ (6.293 − 2.682; ficha, 10-Q 3T 2026): no cumple. Liquidez corriente 3,03 y beneficio 4 de 4 años sí cumplen.",
+      "Número de Graham 33,59 $ (margen −138 %) y net-net −13,21 $. Aviso: el patrimonio está reducido por recompras con deuda, así que el número de Graham castiga de más. Aun así, el balance con 7.516 M $ de deuda neta no es el de un defensivo."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si el precio bajara hacia 50-60 $ con la deuda neta estable, o si el balance mostrara una deuda a largo plazo cubierta por el capital circulante. Con el patrimonio actual, el criterio del P/VC no se cumpliría ni así.",
+     "precio_que_pagaria": 33.59
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Gran negocio con ROIC del 23 %, pero la ventaja se estrecha y repartir 2.356 M $ con un flujo de 1.546 M $ no es disciplina.",
+     "razones": [
+      "ROIC 23 % y conversión del 85-92 % del beneficio en caja libre en 2024-2025 (metricas-ZTS.json). Uso el ROIC porque el ROE del 66 % está inflado por las recompras.",
+      "El foso se erosiona: dermatología −15,7 % en el 3T (398 M $ frente a 472 M $), ingresos en EE. UU. −6 % y guía de 2026 de −2 a −1 % orgánico (8-K, 5-11-2026). El BPA ajustado previsto bajó de 7,00-7,10 $ (guía de feb-2026, Business Wire) a 6,25-6,35 $ (ficha).",
+      "Recompras más dividendos de 2.356 M $ en 9 meses superan el flujo libre de 1.546 M $, y parte se financia con deuda (bono convertible de dic-2025 para 1.750 M $ de recompras, Q4 2025 call). Valor base 86,44 $ al 8 %, solo un 7,5 % sobre el precio; 71 $ al 9 %."
+     ],
+     "cambiaria": "Entraría con precio cerca de 60-70 $ (descuento claro frente al valor al 9 %) o si dermatología y Librela estabilizaran sus ventas y la caja cubriera el reparto sin más deuda.",
+     "precio_que_pagaria": 70
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Invertir al revés",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Primero, qué la hunde: genéricos y rivales en dermatología, dudas de seguridad de Librela y deuda para recomprar. Eso aún pesa más que un ROIC del 23 %.",
+     "razones": [
+      "Tres cosas que podrían hundirla: (1) competencia en dermatología (la oral JAK de Merck, Numelvi, aprobada en EE. UU. en feb-2026, según el análisis citado en la búsqueda web; y genéricos de Apoquel); (2) la seguridad y las ventas de Librela (−6 % global en 2025, Q4 2025 call); (3) deuda de 9.049 M $ con recompras mayores que la caja libre.",
+      "Calidad real pero en erosión: ROIC 23 %, 85,4 % de conversión en caja en 2025, pero ventas planas (7.121 M $ en 9 meses, 0 %) y la empresa cede precio para defender volumen (Q1 2026 call).",
+      "Precio no absurdo (PER 13, EV/EBIT 11,2), aunque nadie sabe con certeza cuánto pesan Librela y Apoquel en 2026 porque la empresa no lo desglosa. Eso lo manda al montón de «demasiado difícil» hasta ver el suelo."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si el 4T y el 1T de 2027 muestran dermatología estabilizada, la deuda neta deja de subir y el precio queda en torno a 65-70 $. Pasaría a EN CONTRA si el pliego de cargos de la UE se confirma con una multa o un remedio relevante, o si el ROIC baja de 20 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Flujo de caja barato y mercado de espaldas",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "El mercado la odia (−39,6 %), pero la caja libre rinde un 6,9 %, no el 10 % que busco, y la deuda aprieta.",
+     "razones": [
+      "Odio sí: −39,6 % desde el máximo de 52 semanas, −34,6 % en un año y −71,4 % de peor caída. Rebaja de Morgan Stanley el 8-12 y posible pliego de cargos de la UE (ficha, Yahoo, Investing.com).",
+      "Precio aún no es ganga: flujo libre de 12 meses 2.235 M $ sobre 32.505 M $ de capitalización = 6,9 %; EV/EBIT 11,2 frente a menos de 8 (metricas-ZTS.json).",
+      "Balance y recompras: deuda 9.049 M $ y deuda neta 7.516 M $ (≈1,8 veces el EBITDA). Recompras de 1.690 M $ más dividendos de 666 M $ en 9 meses superan el flujo libre de 1.546 M $ (10-Q 3T 2026). Los directores compraron en mayo de 2026 (6.650 acciones de Damelio, unos 233.000 $ de McCallister y 152.000 $ de Bisaro, según GuruFocus y Massive), pero eso no está contrastado en la SEC. La CEO vendió en febrero con un plan 10b5-1 (venta programada) a unos 127 $."
+     ],
+     "cambiaria": "A unos 55 $ el flujo libre rendiría un 10 % (2.235 M $ ÷ 406,3 M de acciones ÷ 0,10) y el EV/EBIT bajaría hacia 8. Con ese precio, o con recompras pagadas solo con caja libre, pasaría a A FAVOR.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Peor caso primero, apuesta de poco riesgo",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Sobrevive al peor caso, pero un 7,5 % de descuento sobre 86 $ no es la apuesta de poco riesgo que pido.",
+     "razones": [
+      "Peor caso aguantable: liquidez corriente 3,03 (6.293 M $ de activo corriente frente a 2.682 M $ de pasivo corriente), flujo operativo de 1.880 M $ en 9 meses y 1.333 M $ de caja. Una multa de la UE (tope del 10 % de los ingresos, rara vez se llega) no la hundiría (10-Q; boerse-express).",
+      "Descuento escaso: valor base 86,44 $ con margen de seguridad del 7,5 %. Con descuento del 9 % el valor base cae a 71,2 $ y el prudente (crecimiento 0 %) es 64,78 $, por debajo del precio de 80 $. Con un 30 % de margen saldría a 60,51 $ (metricas-ZTS.json y ficha).",
+      "Negocio sencillo y que invierte poco (inversión de 334 M $ en 9 meses), pero con foso en retroceso: dermatología −15,7 % (398 frente a 472 M $), EE. UU. −6 % y problemas con Librela (3T 2026)."
+     ],
+     "cambiaria": "Entraría con el precio cerca de 60 $ (30 % bajo el valor base). También si la dermatología se estabiliza y la UE acota la multa, porque entonces el valor prudente subiría.",
+     "precio_que_pagaria": 60.5
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente, largo plazo, lo que no está de moda",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Está castigada y es un buen negocio, pero a 80 $ pago más que mi valor prudente de 64,78 $ y con deuda creciente.",
+     "razones": [
+      "Valor frente a precio: valor prudente 64,78 $ (crecimiento 0 %, descuento 8 %), base 86,44 $. El precio de 80 $ descuenta un crecimiento del flujo libre del 2,9 % al año, y 2026 llega con ventas orgánicas de −2 a −1 % (metricas-ZTS.json, guía 2026).",
+      "Castigada, no de moda: −39,6 % desde el máximo y PER 13,0 (12,7 sobre el BPA ajustado previsto de 6,30 $). Eso le gusta, pero el ROIC del 23 % es la medida limpia de calidad (el ROE del 66 % está inflado por las recompras) y la deuda sobre patrimonio es 2,8.",
+      "Dentro de 10 años: líder mundial en salud animal y ganado +7 %, pero la dermatología sufre por genéricos y precio (−15,7 %). Si el foso se erosiona, el 'igual o mejor' no está garantizado. Los repartos superan el flujo libre y la deuda neta sube."
+     ],
+     "cambiaria": "Entraría cerca de 65 $ (su valor prudente). También si las ventas vuelven a crecer y las recompras se frenan para bajar la deuda, porque entonces el valor prudente subiría hacia el base.",
+     "precio_que_pagaria": 65.0
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Buena tienda, pero este año no vende más: con PEG 1,15 mirado atrás y ventas planas, espero a ver si el crecimiento vuelve.",
+     "razones": [
+      "Categoría: era una «robusta» (beneficio +8,1 % al año en 2022-2025, ficha), pero 2026 es plano (ventas 0 % en 9 meses; guía orgánica −2 % a −1 %, 8-K del 3T 2026), así que hoy está entre robusta y crecimiento lento.",
+      "PEG (PER entre crecimiento): 1,15 (metricas-ZTS.json). El BPA creció un 11,3 % al año, pero parte viene de recompras (acciones −8,4 % desde 2022). Con el beneficio al 8,1 %, el PEG sube a 1,6 (13,0 ÷ 8,1, cálculo propio).",
+      "PER de 13,0 y deuda sobre patrimonio de 2,8, con deuda neta de 7.516 M $ (≈1,8 veces el EBITDA aproximado). Está barata frente a su historia, pero la deuda sube porque recompras más dividendos (2.356 M $ en 9 meses) superan el flujo libre (1.546 M $)."
+     ],
+     "cambiaria": "A FAVOR si las ventas orgánicas vuelven a crecer un 4 % o más (Librela estable, dermatología sin caídas de dos cifras) con el PER por debajo de 14. EN CONTRA si el beneficio ajustado de 2027 baja.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad a largo plazo (15 puntos)",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Un líder con ROIC del 23 % merece paciencia, pero dos productos clave flaquean y la dirección debe demostrar que sabe renovarlos.",
+     "razones": [
+      "Puntos cumplidos, estimación propia: unos 8 de 15. Cumple mercado grande, I+D constante, red comercial, márgenes altos y caja. Dudosos: dirección (problemas con Librela, cargos de 89 M $ por deterioros) y honradez ante inversores (investigaciones de bufetes, solo anunciadas, sin confirmar).",
+      "Calidad: ROIC del 23 %, EBIT de 3.579 M $ en 12 meses (≈38 % de la cifra de ventas de la guía, 9.220-9.320 M $, cálculo propio) y flujo libre del 85-92 % del beneficio en 2024-2025 (metricas-ZTS.json).",
+      "Recorrido: I+D ajustado de 715-725 M $ en 2026 (≈7,7 % de ventas) y una cartera con candidatos en riñón, oncología y cardiología (transcripciones de la empresa vía búsqueda web, una sola fuente). Pero dermatología cae un 15,7 % (398 M $ frente a 472 M $, 10-Q del 3T 2026) y Librela tiene dudas de seguridad: el FDA publicó un aviso a veterinarios y las opiniones están divididas (FDA, dvm360)."
+     ],
+     "cambiaria": "A FAVOR si la dirección muestra dos trimestres seguidos con Librela y dermatología estables y se aprueba un producto grande de la cartera. EN CONTRA si el pliego de cargos de la UE (previsto a principios de 2027) se confirma con conducta que dañe a clientes.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "EN CONTRA",
+     "confianza": 72,
+     "frase": "Sanidad animal es un mercado sólido, no una curva exponencial: con ventas al 0 % no veo disrupción que justifique entrar.",
+     "razones": [
+      "Crecimiento: ventas 0 % en 9 meses de 2026 (7.121 M $) y mascotas −5 % en el 3T (ficha); lejos del mínimo del 15 % anual de su método.",
+      "Disrupción: los anticuerpos de larga duración (Librela, Solensia, y Lenivia y Portela, aprobados por primera vez en 2025 según la web de la empresa) cambian el tratamiento del dolor, pero la competencia y los genéricos ya presionan precios (10-Q del 3T 2026).",
+      "Márgenes: son altos, pero no mejoran al crecer; el beneficio neto del 3T cae un 18 % (591 M $, 8-K) y el ajustado un 5 %."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si un producto de la cartera (obesidad, riñón u oncología) demuestra ventas de más de 1.000 M $ con crecimiento superior al 15 % anual.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "Los beneficios van hacia abajo: ventas −1 % y beneficio neto −18 % en el 3T. El precio aún descuenta un 2,9 % de crecimiento. No veo la asimetría.",
+     "razones": [
+      "La tendencia se frena. En el 3T 2026 los ingresos fueron 2.391 M $ (−1 %), con EE. UU. −6 % y dermatología −15,7 %. El beneficio neto del trimestre fue 591 M $ frente a 721 M $ un año antes, y en los cinco últimos trimestres no hay aceleración: 721, 603, 601, 691, 591 M $ (metricas-ZTS.json; 8-K del 5-11-2026). La guía de 2026 ha pasado de unos 9.825-10.025 M $ de ingresos (+3 a +5 % orgánico, Q4 2025 de febrero) a 9.220-9.320 M $ (−2 a −1 % orgánico). Solo el BPA ajustado se subió ligeramente en noviembre, de 6,15-6,25 a 6,25-6,35 $.",
+      "El precio aún cree en algo de crecimiento. El precio de 80 $ descuenta un crecimiento del flujo libre del 2,9 % anual durante 5 años (metricas-ZTS.json), con ventas orgánicas planas o a la baja y un PER de 13. El mercado ya ha castigado un 39,6 % desde el máximo, pero no ha descontado un crecimiento nulo ni peor.",
+      "Entorno poco favorable y asimetría floja. Morgan Stanley bajó la recomendación a neutral el 8-12-2026 por crecimiento poco claro, competencia y Librela (Investing.com). Frente a 80 $: el DCF base da 86,44 $ al 8 % y 71,2 $ al 9 %; el caso prudente, 64,78 $ al 8 % y 53,1 $ al 9 %; el optimista, 113,34 $ al 8 %. Perder hasta unos 53-65 $ (−19 % a −34 %) frente a ganar +8 % (valor base al 8 %) o +42 % (caso optimista) es una apuesta sin ventaja clara. La sensibilidad al descuento es alta: pasar del 8 % al 9 % resta 15 $ al valor base."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si el 4T de 2026 o la guía de 2027 (febrero de 2027) mostraran ventas orgánicas que vuelven a crecer y la dermatología se estabiliza, con la acción por debajo de unos 70 $ (cerca del valor base al 9 %). Pasaría a A LA ESPERA si la dermatología dejara de caer y la UE se resolviera sin multa grave.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Negocio dominante y que genera caja (2.235 M $, 6,9 %), pero hoy es menos predecible y la palanca de las recompras la paga la deuda.",
+     "razones": [
+      "Sencillez y dominio: se explica en una frase (medicamentos y vacunas para mascotas y ganado) y es líder mundial. Convierte el 85-92 % del beneficio en caja en 2024-2025 y el ROIC es del 23 % (metricas-ZTS.json). Valor de empresa sobre EBIT de 11,2.",
+      "Predecibilidad rota en 2026: ventas de Mascotas −5 % (EE. UU. −6 %), Dermatología −15,7 % por competencia genérica y precio, problemas con Librela (10-Q del 3T). Además, pliego de cargos de la UE esperado a principios de 2027 (Reuters, vía Investing.com y GuruFocus; sin confirmar por fuente oficial).",
+      "Palanca: las recompras (1.690 M $ en 9 meses; 6,7 M de acciones a 74,77 $ de media en el 3T) más los dividendos (666 M $) superan el flujo libre de 1.546 M $. La deuda neta es de 7.516 M $ (≈1,8 veces el EBITDA aproximado). Quedan 770 M $ del programa de 6.000 M $ (10-Q del 3T). Una palanca financiera, no operativa."
+     ],
+     "cambiaria": "A FAVOR si hay una señal clara de suelo en Dermatología y Librela y las recompras se financian con caja y no con deuda, o si el precio cae hacia 65 $. EN CONTRA si el pliego de cargos de la UE trae una multa o un remedio que dañe a Librela.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Que el golpe no te mate",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Sobrevive a un golpe, pero no está blindada: 7.516 M $ de deuda neta y recompras mayores que la caja dejan poco margen si llegan varios problemas a la vez.",
+     "razones": [
+      "Deuda moderada, pero en aumento: deuda neta 7.516 M $ (≈1,8 veces el EBITDA aproximado) y deuda/patrimonio 2,8. Entre recompras y dividendos se pagaron 2.356 M $ en 9 meses frente a 1.546 M $ de flujo libre (ficha-ZTS.md, 10-Q 3T 2026). Reparte más de lo que genera y lo cubre con deuda.",
+      "Historia de golpes: volatilidad anual del 41,5 % y peor caída del −71,4 % (27-12-2021 a 28-09-2026), con −34,6 % en un año (metricas-ZTS.json). Para un negocio «defensivo» es mucha rotura.",
+      "Fragilidad regulatoria y de producto: Reuters (vía PYMNTS, 15-12-2026, fuente anónima, sin confirmar por la Comisión) dice que Bruselas prepara cargos por competencia para principios de 2027. Una multa de hasta el 10 % de la facturación mundial sería ≈900 M $ sobre unos 9.270 M $ de ingresos previstos para 2026 (techo teórico, no una previsión). Además, Librela tiene problemas de seguridad y de ventas, y la empresa no desglosa cuánto pesa cada producto."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si las recompras y los dividendos bajaran hasta quedar por debajo del flujo libre (deuda neta estable o a la baja) y el pliego de la UE se resolviera con un coste acotado. Pasaría a EN CONTRA si la deuda neta siguiera subiendo con el flujo libre cayendo.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "Historia y números (DCF)",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "El precio de 80 $ descuenta un crecimiento del flujo del 2,9 % anual, creíble, pero el valor oscila entre 71 y 86 $ según el descuento.",
+     "razones": [
+      "Historia: la mayor empresa de salud animal, con mascotas y ganado. Crecía a buen ritmo, pero 2026 es el primer año sin crecimiento (ventas orgánicas −2 a −1 %, guía del 3T; 8-K del 5-11-2026).",
+      "Valor por flujos descontados (DCF, el flujo de caja futuro traído a hoy): 64,78 / 86,44 / 113,34 $ (0 / 4 / 8 % de crecimiento, 8 % de descuento). El precio está un 7,5 % por debajo del base (metricas-ZTS.json). Con el 9 % de descuento: 53,1 / 71,2 / 93,6 $ (ficha).",
+      "Qué hace falta para justificar 80 $: un crecimiento del flujo libre del 2,9 % anual durante 5 años (metricas-ZTS.json). Es creíble frente al +8,1 % anual del beneficio en 2022-2025, pero cuesta con ventas planas, Dermatología en −15,7 % en el 3T y los antiparasitarios en +2,7 %."
+     ],
+     "cambiaria": "A FAVOR si baja de unos 65 $ (margen del 25 % sobre el valor base de 86 $ o del 9 % sobre 71 $), o si Dermatología y Librela estabilizan sus ventas. EN CONTRA si la guía de 2027 apunta a ventas en caída.",
+     "precio_que_pagaria": 65
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "13,0 (12,7 sobre el BPA ajustado previsto de 6,30 $)",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "23 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": true
+    },
+    {
+     "que": "ROE (rentabilidad del capital)",
+     "valor": "66 %, inflado por recompras con deuda",
+     "explicacion": "lo que gana con el dinero de los accionistas",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "Crecimiento de ventas",
+     "valor": "0 % en 9 meses; guía orgánica de −2 a −1 % en 2026",
+     "explicacion": "si el negocio crece",
+     "pide": "que crezca",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "1,15 (BPA +11,3 % al año en 2022-2025)",
+     "explicacion": "si el crecimiento compensa el precio",
+     "pide": "menos de 1",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Deuda neta",
+     "valor": "7.516 M $ (≈1,8 veces el EBITDA); deuda/patrimonio 2,8",
+     "explicacion": "cuánto depende de la deuda",
+     "pide": "menos de 2 veces el EBITDA",
+     "quien": "Taleb",
+     "cumple": true
+    },
+    {
+     "que": "Liquidez corriente",
+     "valor": "3,03",
+     "explicacion": "si cubre lo que vence en un año",
+     "pide": "más de 2",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "6,9 %",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Reparto frente a caja",
+     "valor": "2.356 M $ (recompras y dividendos) frente a 1.546 M $ de flujo libre en 9 meses",
+     "explicacion": "si la caja paga lo que reparte",
+     "pide": "cubierto por el flujo libre",
+     "quien": "Ackman",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "33,59 $ (patrimonio reducido por recompras)",
+     "explicacion": "precio máximo a su manera",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "2,9 % al año del flujo libre",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": true
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "86,44 $ al 8 % (71,2 $ al 9 %)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": true
+    }
+   ],
+   "valor": {
+    "prudente": 64.78,
+    "base": 86.44,
+    "optimista": 113.34,
+    "margen_pct": 7.5,
+    "supuestos": "DCF del script: flujo libre de 12 meses de 2.235 M $, crecimiento de cinco años del 0 / 4 / 8 %, 2 % después, descuento del 8 % y deuda neta de 7.516 M $; 406,3 M de acciones. Con descuento del 9 %: 53,1 / 71,2 / 93,6 $. Con el flujo normalizado al beneficio ajustado previsto (2.600 M $): 78,4 / 103,6 / 134,9 $ al 8 % y 64,8 / 85,8 / 111,9 $ al 9 %.",
+    "crecimiento_que_descuenta_pct": 2.9
+   },
+   "gestor": {
+    "razonado": "Diez a la espera, tres en contra (Graham, Wood y Druckenmiller) y ninguno a favor. Nadie discute la calidad: líder mundial en salud animal, ROIC del 23 %, convierte el 85-92 % del beneficio en caja y el PER ha bajado a 13 tras caer un 40 % desde el máximo. Pero 2026 es el primer año sin crecimiento: ventas orgánicas de −2 a −1 %, dermatología −15,7 % en el 3T por competencia y precio, Librela con dudas, y EE. UU. −6 %. El precio de 80 $ queda entre el valor base al 9 % (71 $) y al 8 % (86 $): poco margen para un negocio que debe demostrar que vuelve a crecer. Además reparte más de lo que genera (la deuda neta sube) y llega un posible pliego de cargos de la UE. Convicción baja: el veredicto depende sobre todo de la tasa de descuento y de si dermatología toca fondo.",
+    "a_favor": [
+     "Líder mundial en salud animal con ROIC del 23 % y conversión del 85-92 % del beneficio en caja.",
+     "PER de 13 tras caer un 39,6 % desde el máximo; el precio solo descuenta un crecimiento del 2,9 % anual.",
+     "Ganado crece un 7 % y el BPA ajustado previsto para 2026 se subió a 6,25-6,35 $."
+    ],
+    "en_contra": [
+     "Ventas planas en 2026 (orgánico −2 a −1 %); mascotas −5 % y dermatología −15,7 % en el 3T.",
+     "Recompras y dividendos (2.356 M $ en 9 meses) superan el flujo libre (1.546 M $): la deuda neta sube a 7.516 M $.",
+     "Margen de seguridad de solo el 7,5 %; con un punto más de descuento el valor base (71 $) queda por debajo del precio."
+    ],
+    "riesgos": [
+     "Competencia y genéricos en dermatología (Apoquel y Cytopoint).",
+     "Dudas de seguridad y caída de ventas de Librela.",
+     "Pliego de cargos de la Comisión Europea por competencia, esperado a principios de 2027 (según Reuters, sin confirmar).",
+     "Que la guía de 2027 confirme otro año sin crecimiento."
+    ],
+    "que_cambiaria": [
+     "Un precio de unos 60-70 $: ahí verían margen Pabrai (60,5 $), Paramés y Damodaran (65 $) y Buffett (70 $).",
+     "Dos trimestres con dermatología y Librela estables.",
+     "Ventas orgánicas que vuelvan a crecer en la guía de 2027.",
+     "Recompras pagadas solo con caja libre, sin subir la deuda."
+    ],
+    "precio_orientativo": "Buffett entraría hacia 70 $, Paramés y Damodaran hacia 65 $, Pabrai hacia 60,5 $ y Burry vería su 10 % de rentabilidad del flujo hacia 55 $. Según el análisis, la mayoría vería margen por debajo de unos 65-70 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "mediados de 02-2027",
+      "que": "Resultados del 4T 2026 y guía de 2027 (fecha por confirmar)"
+     },
+     {
+      "fecha": "principios de 2027",
+      "que": "Posible pliego de cargos de la Comisión Europea por competencia"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -34.6,
+    "rentabilidad_5a_anual_pct": null,
+    "volatilidad_anual_pct": 41.5,
+    "peor_caida_5a_pct": -71.4,
+    "max_52": 132.49,
+    "min_52": 68.77
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: ZTS (18-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/ZTS/"
+  },
+  {
+   "nombre": "Zoetis 8-K: resultados del 3T 2026 (5-11-2026)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001555280/000155528026000048/exhibit99q32026.htm"
+  },
+  {
+   "nombre": "Zoetis 10-Q del 3T 2026",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000050/zts-20260930.htm"
+  },
+  {
+   "nombre": "Zoetis: nota de prensa del 3T 2026",
+   "enlace": "https://news.zoetis.com/press-releases/press-release-details/2026/Zoetis-Announces-Third-Quarter-2026-Results-Highlights-Progress-Advancing-Innovation-Across-Diversified-Portfolio-and-Narrows-Full-Year-2026-Revenue-Guidance-Raises-Full-Year-2026-Adjusted-EPS-Guidance/default.aspx"
+  },
+  {
+   "nombre": "Zoetis: resultados del 4T y del año 2025",
+   "enlace": "https://investor.zoetis.com/news/news-details/2026/Zoetis-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx"
+  },
+  {
+   "nombre": "Benzinga: transcripción de la llamada del 3T 2026",
+   "enlace": "https://www.benzinga.com/news/26/11/62922695/zoetis-q3-2026-earnings-call-transcript"
+  },
+  {
+   "nombre": "Investing.com: cargos de competencia de la UE (15-12-2026)",
+   "enlace": "https://www.investing.com/news/stock-market-news/zoetis-shares-slide-3-amid-report-of-impending-eu-competition-charges-5087991"
+  },
+  {
+   "nombre": "Investing.com: rebaja de Morgan Stanley (8-12-2026)",
+   "enlace": "https://ng.investing.com/news/stock-market-news/why-is-zoetis-stock-sliding-today-93CH-2862176"
+  },
+  {
+   "nombre": "PYMNTS: posibles cargos antimonopolio de la UE",
+   "enlace": "https://www.pymnts.com/cpi-posts/zoetis-faces-prospect-of-eu-antitrust-charges-over-canine-pain-drug/"
+  },
+  {
+   "nombre": "FDA: carta a veterinarios sobre Librela",
+   "enlace": "https://www.fda.gov/animal-veterinary/product-safety-information/dear-veterinarian-letter-notifying-veterinarians-about-adverse-events-reported-dogs-treated-librela"
+  }
+ ]
+}
