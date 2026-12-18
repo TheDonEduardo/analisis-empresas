@@ -1,0 +1,397 @@
+{
+ "fecha": "18-12-2026",
+ "titulo": "Charter ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "CHTR",
+   "nombre": "Charter Communications, Inc.",
+   "bolsa": "Nasdaq",
+   "sector": "Telecomunicaciones: cable y banda ancha",
+   "que_hace": "Segundo operador de cable de EE. UU. con la marca Spectrum: internet fijo, televisión, telefonía y móvil (sobre la red de Verizon). Compró Cox Communications el 19-8-2026.",
+   "precio": 185.18,
+   "moneda": "USD",
+   "fecha_precio": "18-12-2026",
+   "veredicto": "NO PASA EL FILTRO",
+   "conviccion": "MEDIA",
+   "frase": "Parece barata por el flujo, pero 114.000 M $ de deuda y la fuga de clientes de internet convierten cualquier error en un golpe grande para el accionista.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 5,
+    "en_contra": 7,
+    "nota": 23
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 72,
+     "frase": "Precio frente a valor demostrado: liquidez de 0,39 y deuda 6,05 veces el patrimonio no admiten un balance así, por barato que salga el PER.",
+     "razones": [
+      "Balance débil: liquidez corriente 0,39 (Graham pide 2) y deuda/patrimonio 6,05; net-net de −726 $/unidad (metricas-CHTR.json)",
+      "Pasa los números de valoración solo con beneficio ajustado: PER 4,0 sobre beneficio normalizado de 8.230 M $ (estimación propia) y P/VC 2,04 (>1,5). El número de Graham (308 $, margen del 39,9 %) usa un patrimonio de 31-12-2025 sin actualizar tras Cox (ficha)",
+      "Beneficio contable de 12 meses de 1.390 M $ y pérdida del 3T de 2.397 M $ por el deterioro de 6.300 M $. Cuatro de cuatro años con beneficio antes del deterioro, pero el último trimestre es rojo (8-K 3T 2026, SEC)"
+     ],
+     "cambiaria": "Con deuda neta/EBITDA por debajo de 3,5 veces y un patrimonio post-Cox que confirme un P/VC menor de 1,5; o un precio cercano a 130-150 $ si el balance sigue igual.",
+     "precio_que_pagaria": 150
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Foso y precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "El cable tiene un foso real, pero 114.000 M $ de deuda y clientes de internet que se van no son un negocio que se deje a dormir.",
+     "razones": [
+      "Foso en retroceso: internet pro forma −233.000 clientes en el 3T (34,3 M en total) por fibra e internet fijo inalámbrico; móvil +508.000 (8-K 3T 2026, SEC)",
+      "Rentabilidad alta pero inflada por la palanca: ROE 31,5 % (55,4/41,1/32,6/31,1 %), ROIC solo 10,0 %. Flujo libre al accionista pro forma estimado ≈5.500 M $ (rentabilidad 16,8 %), pero 13.000 M $ de inversión al año consumen casi todo el EBITDA (ficha)",
+      "Valor base 286 $ frente a 185,18 $ (margen del 35 %) con flujo estimado y coste del capital del 12 %. Con 4.500 M $ de flujo, 210-246 $; el precio descuenta una caída del flujo de ≈8,3 % anual. Hay margen, pero depende de supuestos propios"
+     ],
+     "cambiaria": "A FAVOR si la fuga de clientes de internet se frena (pérdidas trimestrales por debajo de 100.000) y la deuda neta/EBITDA baja hacia 3,5 veces; o por debajo de ≈150 $ con la deuda actual.",
+     "precio_que_pagaria": 190
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Invertir al revés",
+     "voto": "EN CONTRA",
+     "confianza": 65,
+     "frase": "Primero lo que la mata: 108.600 M $ de deuda, internet perdiendo clientes y una integración enorme. Con eso, a este precio, al montón de «demasiado difícil».",
+     "razones": [
+      "Lo que podría hundirla (1): deuda neta ≈114.000 M $ con preferentes de Cox al 6,875 %; deuda neta/EBITDA 3,93 veces, con objetivo de bajar a 3,5-3,75 veces en tres años (10-Q 2T 2026, SEC; llamada del 4T 2025). Un error pequeño en el EBITDA es un cambio grande en la acción",
+      "Lo que podría hundirla (2): el EBITDA pro forma cae un 4,0 % (−3,0 % sin costes de transición) y el internet pierde clientes. Lo que podría hundirla (3): estructura de capital compleja (Liberty Broadband, Advance/Newhouse, 19 % de unidades de Cox) y un deterioro de franquicias de 6.300 M $ que cuestiona el valor de lo comprado",
+      "Calidad solo parcial: ROIC 10,0 % no es el de un negocio excepcional. Caída máxima de −84,1 % y volatilidad del 60,5 % muestran que el mercado ya la trata como frágil (metricas-CHTR.json)"
+     ],
+     "cambiaria": "Que las pérdidas de clientes de internet se frenen y la deuda neta/EBITDA baje de 3,5 veces; o un precio muy inferior con un flujo libre real (no estimado) ya publicado tras Cox.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Flujo libre barato y mercado de espaldas",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Flujo libre estimado del 16,8 % y acción un 27 % bajo máximos, pero con 114.000 M $ de deuda la cuenta no me cierra aún.",
+     "razones": [
+      "Rentabilidad del flujo libre (caja que queda para el accionista) estimada en 16,8 %, muy por encima del 10 % que exige. Es un pro forma estimado (5.500 M $ sobre ≈32.800 M $ de capitalización), no una cifra reportada (ficha, metricas-CHTR.json). Con solo las acciones de clase A (≈21.700 M $) el dato sería aún mayor.",
+      "EV/EBIT (valor de empresa entre beneficio de explotación) de 10,0, por encima de su umbral de 8. Deuda neta con preferentes de ≈114.000 M $ y deuda sobre patrimonio de 6,05. El balance no es sano (ficha, metricas-CHTR.json).",
+      "Hay miedo y compras de directivos: la caída de 3 años es del −51,5 % y la peor caída, del −84,1 % (hasta el 5-10-2026). El CEO y dos consejeros compraron en abril-mayo de 2026 (≈1,2 M $ el CEO, ≈1,4 M $ Ramos). Pero Rutledge vendió ≈12,7 M $ y las recompras han caído a 19 M $ en el 3T frente a 5.132 M $ en 2025 (Form 4 vía Broadband Breakfast, Stocktwits, Benzinga; ficha). Los agregadores difieren en importes: sin confirmar en EDGAR."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si el flujo libre real de un trimestre completo con Cox confirma ≈5.500 M $ anualizados, con deuda neta/EBITDA bajando hacia 3,5 y recompras de vuelta. Pasaría a EN CONTRA si el flujo anualizado baja de 4.000 M $ o las pérdidas de clientes de internet siguen acelerándose.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "El peor caso primero",
+     "voto": "EN CONTRA",
+     "confianza": 62,
+     "frase": "Peor caso: 114.000 M $ de deuda y 13.000 M $ de inversión al año. Un 35 % de margen no basta: pido la mitad del valor.",
+     "razones": [
+      "Peor caso: probablemente sobrevive, porque EBITDA pro forma de 26.400 M $ frente a ≈6.000 M $ de intereses. Pero la deuda neta sobre EBITDA es de 3,9 veces, la liquidez corriente de 0,39 y el capital propio es una fracción de la deuda (≈32.800 M $ de capitalización frente a ≈114.000 M $). Con el flujo estimado (5.500 M $) pequeño frente a ese colchón, un tropiezo del negocio se multiplica en la acción (ficha).",
+      "Negocio intensivo en capital: invierte ≈13.000 M $ al año, la mitad del EBITDA, y pierde clientes de internet por fibra y fijo inalámbrico (−233.000 en el 3T pro forma). No cumple lo de «sencillo, sin mucha inversión» (ficha 8-K 3T 2026).",
+      "Margen de seguridad (descuento sobre el valor) del 35 % sobre el valor base de 286 $ y del 12 % sobre el prudente de 210 $, frente al 50-70 % que pide. El precio descuenta una caída del flujo del ≈8,3 % anual. Valores basados en unidades y flujo estimados (ficha)."
+     ],
+     "cambiaria": "Entraría con un precio cercano a 140 $ (≈65 % del valor prudente), o con deuda claramente a la baja y pérdida de clientes de internet estabilizada dos trimestres seguidos.",
+     "precio_que_pagaria": 140
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente, paciencia y poca deuda",
+     "voto": "EN CONTRA",
+     "confianza": 58,
+     "frase": "Está castigada, pero con 6 veces patrimonio en deuda y clientes que se van, a diez años no estoy seguro de que siga igual o mejor.",
+     "razones": [
+      "Valor prudente de 210 $ frente a 185,18 $: solo un 12 % de descuento sobre una cifra basada en flujo y unidades estimados. Es escaso para el riesgo asumido (ficha, valor propuesto).",
+      "Deuda: 108.600 M $ de principal y deuda sobre patrimonio de 6,05; además hay preferentes convertibles de Cox y una estructura de capital compleja (Liberty Broadband, Advance/Newhouse). Es justo lo que él evita (ficha).",
+      "Sí cumple lo de «castigada, no de moda»: −27,1 % desde máximos y consenso de analistas dividido (5 de compra, 8 de mantener, 6 de venta; la ficha lo recoge). Pero Morningstar no ve crecimiento de clientes de internet a corto plazo y el flujo de 12 meses (3.929 M $) está muy por debajo del pro forma estimado (Morningstar, Barchart vía búsqueda web)."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA o A FAVOR con una cotización de ≈150 $ o menos, o con la deuda neta/EBITDA bajando de forma visible (objetivo de la dirección de 3,5 veces) y los clientes de internet estabilizados.",
+     "precio_que_pagaria": 210
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Es un negocio de cable lento y cargado de deuda que parece barato; con 108.600 M $ de deuda, el PER de 4 no me basta.",
+     "razones": [
+      "Categoría: crecimiento lento con rasgos de recuperación. Las ventas pro forma crecen ≈1 % al año y los clientes de internet caen 233.000 en el 3T (ficha, 8-K del 3T 2026). El BPA +5,9 % anual viene de recompras (-17 % de acciones desde 2022), no de crecer más.",
+      "El PEG de 0,67 y el PER de 4,0 (PER = precio entre beneficio) usan un beneficio normalizado estimado de 8.230 M $ sobre unas 177 M de unidades que también son estimadas. El beneficio contable de 12 meses es 1.390 M $, con pérdida de 2.397 M $ en el 3T (metricas-CHTR.json).",
+      "Poca deuda es una condición de Lynch y aquí no se cumple: deuda neta ≈114.000 M $, deuda sobre patrimonio 6,05 y liquidez corriente 0,39 (ficha). A favor juega que el flujo al accionista estimado rinde un 16,8 % sobre la capitalización y que el precio descuenta una caída anual del flujo de ≈8,3 %."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si los clientes de internet dejan de caer dos trimestres seguidos con Cox integrada y la deuda neta baja de 3,5 veces el EBITDA. Pasaría EN CONTRA si el flujo real queda por debajo de 4.000 M $.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad y recorrido a largo plazo",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "Un cable que pierde 233.000 clientes en un trimestre y gasta 13.000 M $ al año en inversión no me da el recorrido que busco.",
+     "razones": [
+      "Puntos que cumple (unos 5 de 15): escala (34,3 M clientes de internet, 13,5 M de líneas móviles, +508.000 en el 3T), caja estable (flujo libre ≈3.015 M $ en 9 meses) y buena capacidad para recomprar acciones (5.132 M $ en 2025). Puntos que no cumple: recorrido de ventas (+1 % anual), márgenes (EBITDA pro forma -4,0 %) y producto diferenciado (fuente: ficha).",
+      "La dirección tiene un plan de ahorro de 2.000 M $ al año más de 1.000 M $ de sinergias con Cox (Yahoo Finance y Charter, web corporativa), pero el plan aún no se ha demostrado. Un deterioro de franquicias de 6.300 M $ en el 3T indica que el valor del negocio se ha revisado a la baja.",
+      "Sondeo de plantilla: Glassdoor da 3,3 sobre 5 con unas 18.900 opiniones y un 52 % que recomienda. Los empleados alaban los beneficios y critican la gestión por métricas y la valoración de la dirección. No hay datos de satisfacción de clientes (ACSI) y no se han podido contrastar."
+     ],
+     "cambiaria": "Cambiaría si el internet vuelve a ganar clientes netos con los precios de Spectrum aplicados a Cox, y los márgenes mejoran un año seguido tras las sinergias.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "EN CONTRA",
+     "confianza": 75,
+     "frase": "Esto es infraestructura tradicional: el cable es lo que la fibra y el internet fijo inalámbrico están desplazando, con ventas que crecen ≈1 %.",
+     "razones": [
+      "Ventas pro forma ≈+1 % anual, muy por debajo del 15 % que pide su método. El +9,1 % del 3T viene de comprar Cox y no es crecimiento orgánico (ficha, 8-K del 3T 2026).",
+      "El sector está siendo disruptido en contra de Charter: la fibra y el internet fijo inalámbrico, o FWA (internet por radio de las operadoras móviles), le quitan clientes. AT&T anticipó un 4T flojo en fibra y el miedo a la fuga de clientes de cable sigue vivo (Yahoo Finance, 8-12-2026). Ganar móvil (12 M de líneas, +17 % en 12 meses en el 1T 2026) retiene clientes pero no es disruptivo: usa la red de Verizon.",
+      "No hay efecto de red ni márgenes que mejoren al crecer: el EBITDA pro forma baja un 4 %. La inversión de 13.000 M $ en 2026 (pico de 11.400 M $ según la guía de Charter, bajando por debajo de 8.000 M $ en 2028, según la llamada de resultados) es mantenimiento de red, no I+D (gasto en investigación y desarrollo, sin dato)."
+     ],
+     "cambiaria": "Solo si Charter demostrara que su red de banda ancha gana cuota frente a la fibra y al FWA, con ventas orgánicas por encima del 10 %. No lo veo en los números actuales.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Internet pierde 233.000 clientes y el EBITDA cae un 4 %, pero el precio ya descuenta −8,3 % al año; falta el giro.",
+     "razones": [
+      "La tendencia es de deterioro: el EBITDA pro forma del 3T cae un 4,0 % y los ingresos pro forma un 1,5 %. Las pérdidas de internet son de 233.000 frente a 171.000 un año antes (8-K del 3T 2026; telecomlead y cordcuttersnews).",
+      "El precio de 185 $ ya descuenta una caída del flujo de ≈8,3 % anual con un coste del capital del 12 % (ficha). El valor base de 286 $ queda un 35 % por encima, y el prudente de 210 $, un 13 % por encima. Esa es la asimetría a favor. Los valores son estimaciones.",
+      "El entorno ayuda a medias. En diciembre el sector rebotó un 11 % cuando AT&T previó un 4T flojo en fibra, y BofA puso 220 $ de objetivo. Pero la dirección no da fecha para volver a crecer, y los analistas están divididos: 5 de compra, 8 de mantener y 6 de venta (ficha, marketbeat). Falta el giro en los datos: hoy solo hay un precio barato."
+     ],
+     "cambiaria": "A FAVOR si las pérdidas de internet bajaran de 100.000 por trimestre y el EBITDA pro forma dejara de caer en 4T 2026 o 1T 2027. EN CONTRA si las pérdidas superaran las 300.000 o el flujo estimado bajara de 4.500 M $.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 40,
+     "frase": "Cable dominante que genera caja, pero con 108.600 M $ de deuda y clientes huyendo a la fibra no es predecible hoy.",
+     "razones": [
+      "Sencilla y con caja, pero no predecible: internet pierde 233.000 clientes pro forma en el 3T (34,3 M en total) por fibra y fijo inalámbrico; el EBITDA pro forma baja un 4,0 % (8-K 3T 2026, SEC). Rentabilidad del flujo libre al accionista del 16,8 % (estimada) frente a ≈3.015 M $ reales en lo que va de año.",
+      "Balance con riesgo: deuda neta/EBITDA de 3,93 veces, deuda sobre patrimonio de 6,05, liquidez corriente de 0,39, más 6.000 M $ de preferentes convertibles de Cox al 6,875 % y una estructura de unidades complicada con Cox, Advance/Newhouse y Liberty Broadband.",
+      "Palanca presente pero aún por demostrar: plan de ahorro de 2.000 M $ al año en 18 meses y sinergias de Cox (CEO Winfrey, 7-12-2026, Kalkine); las recompras han caído a 19 M $ en el 3T frente a 5.132 M $ en 2025, así que la palanca clásica está parada mientras se paga la deuda."
+     ],
+     "cambiaria": "Entraría si el internet vuelve a crecer o al menos se estabiliza dos trimestres seguidos, si la deuda neta/EBITDA baja de 3,5 veces o si el precio cae hacia ≈150 $ (margen de seguridad mayor); saldría del todo si las pérdidas de clientes siguen acelerándose.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Que el golpe no te mate",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "Con 114.000 M $ de deuda y un 60,5 % de volatilidad, el equilibrio es frágil: poco desorden basta para romperlo.",
+     "razones": [
+      "Deuda neta con preferentes de ≈114.000 M $ (3,93 veces el EBITDA). La liquidez corriente es de 0,39 y el patrimonio, de 16.054 M $, es pequeño frente a esa deuda (ficha, 8-K 3T 2026).",
+      "Peor caída de −84,1 % (27-12-2021 a 05-10-2026) y volatilidad anual del 60,5 %. La acción ya sufrió el golpe y solo se ha recuperado en parte (metricas-CHTR.json).",
+      "Con unos 26.400 M $ de EBITDA, el flujo al accionista (≈5.500 M $, estimado) queda tras 13.000 M $ de inversión y 6.000 M $ de intereses. Un 4 % menos de EBITDA, que es lo que ya pierde, se traslada casi entero al accionista, porque el coste fijo no cede (ficha; cálculo propio)."
+     ],
+     "cambiaria": "Que la deuda neta bajara de 3,5 veces el EBITDA y las pérdidas de clientes de internet se frenaran dos trimestres seguidos. O que el precio cayera hasta un nivel en el que el accionista fuera una opción barata (por debajo de ≈150 $, mi estimación).",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A FAVOR",
+     "confianza": 50,
+     "frase": "A 185 $ el mercado cuenta que el flujo al accionista cae un 8,3 % al año; con 5.500 M $ de flujo, el valor base es 286 $.",
+     "razones": [
+      "Valor por flujo al accionista (flujo libre tras intereses, sin restar deuda), coste del capital propio del 12 %: 210 / 286 / 334 $ frente a 185,18 $, un margen del 35 % en el caso base (ficha-CHTR.md y ajustes). El DCF del script sale vacío y no se usa.",
+      "Crecimiento que descuenta el precio: una caída del flujo de ≈8,3 % al año (ficha, coste del 12 %). La historia de Charter (ventas de cable casi planas, flujo libre de 3.161-4.418 M $ en 2022-2025, ahorros de 2.000 M $ anuales más >1.000 M $ de sinergias con Cox) no justifica un desplome así, aunque el internet pierde 233.000 clientes en el 3T.",
+      "Múltiplos propios: PER de 4,0 sobre beneficio normalizado de ≈8.230 M $ (estimación) y EV/EBIT de 10,0 (metricas-CHTR.json). Comparación con rivales: sin dato, no se ha contrastado con la web. Cuidado: el flujo de 5.500 M $ es pro forma estimado, el de 12 meses fue de 3.929 M $, y el valor con 4.500 M $ baja a 210-246 $."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si el flujo al accionista real de Charter+Cox queda por debajo de ≈4.000 M $ (valor base ≈210 $, cerca del precio de compra prudente) o si el coste de capital exigido sube al 13 % con flujo bajo; EN CONTRA si la pérdida de clientes de internet sigue acelerándose.",
+     "precio_que_pagaria": 210
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "4,0 sobre beneficio normalizado estimado (8.230 M $); contable de 12 meses 1.390 M $",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Deuda neta sobre EBITDA",
+     "valor": "3,93 veces (deuda de 108.600 M $ más 6.000 M $ de preferentes)",
+     "explicacion": "cuántos años de caja bruta hacen falta para pagar la deuda",
+     "pide": "menos de 3",
+     "quien": "Taleb",
+     "cumple": false
+    },
+    {
+     "que": "Deuda sobre patrimonio",
+     "valor": "6,05",
+     "explicacion": "cuánto depende de la deuda",
+     "pide": "menos de 0,5",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Liquidez corriente",
+     "valor": "0,39",
+     "explicacion": "si cubre lo que vence en un año",
+     "pide": "más de 2",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROE (rentabilidad del capital)",
+     "valor": "31,5 %, inflado por la deuda",
+     "explicacion": "lo que gana con el dinero de los accionistas",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "10,0 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": false
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "16,8 % (pro forma estimado, 5.500 M $)",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": true
+    },
+    {
+     "que": "EV/EBIT",
+     "valor": "10,0",
+     "explicacion": "precio de toda la empresa, deuda incluida",
+     "pide": "menos de 8",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Clientes de internet (3T 2026)",
+     "valor": "−233.000 pro forma (34,3 M en total)",
+     "explicacion": "si el negocio principal crece",
+     "pide": "que crezcan",
+     "quien": "Fisher",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "−8,3 % al año del flujo al accionista",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": true
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "286 $ (prudente 210 $, optimista 334 $)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": true
+    }
+   ],
+   "valor": {
+    "prudente": 210,
+    "base": 286,
+    "optimista": 334,
+    "margen_pct": 35.3,
+    "supuestos": "Flujo al accionista (tras intereses, impuestos, inversión y dividendo preferente), sin restar deuda, con coste del capital propio del 12 %: 4.500 M $ y −2 % anual (prudente), 5.500 M $ y 0 % (base), 5.500 M $ y +3 % (optimista), sobre ≈177 M de unidades económicas tras Cox. Flujo y unidades son estimaciones propias: el flujo real de 12 meses fue de 3.929 M $. Con coste del 13 %, 260-303 $. El DCF del script no sirve aquí: resta la deuda a un flujo que ya ha pagado intereses y sale vacío.",
+    "crecimiento_que_descuenta_pct": -8.3
+   },
+   "gestor": {
+    "razonado": "Siete en contra, cinco a la espera y solo Damodaran a favor, con confianza del 50 %. Los números de valoración salen bien: con el flujo pro forma estimado de 5.500 M $ el valor base es de 286 $ y el precio descuenta una caída del flujo del 8,3 % al año. Pero la mayoría de los métodos mira antes el riesgo que el precio. La deuda es de 108.600 M $ más 6.000 M $ de preferentes, 3,9 veces el EBITDA, con liquidez de 0,39. El internet pierde 233.000 clientes por trimestre frente a la fibra y el internet inalámbrico, y el EBITDA pro forma cae un 4 %. Con tanta palanca, un error pequeño en el negocio se lleva buena parte del valor del accionista, y el valor depende de un flujo y unas unidades que aún no ha publicado la empresa. Convicción media: el descuento existe si el flujo llega, pero falta verlo.",
+    "a_favor": [
+     "Flujo al accionista estimado de 5.500 M $ (rentabilidad del 16,8 %) y PER normalizado de 4.",
+     "El precio descuenta una caída del flujo del 8,3 % anual; valor base de 286 $.",
+     "Plan de 2.000 M $ de ahorro en 18 meses, más de 1.000 M $ de sinergias con Cox y móvil creciendo (+508.000 líneas en el 3T)."
+    ],
+    "en_contra": [
+     "Deuda de 108.600 M $ más 6.000 M $ de preferentes, 3,93 veces el EBITDA y liquidez corriente de 0,39.",
+     "Internet −233.000 clientes pro forma en el 3T y EBITDA pro forma −4 %; deterioro de franquicias de 6.300 M $.",
+     "Invierte ≈13.000 M $ al año (la mitad del EBITDA) y las recompras se han parado (19 M $ en el 3T)."
+    ],
+    "riesgos": [
+     "Que la fibra y el internet fijo inalámbrico sigan quitando clientes a más ritmo.",
+     "Refinanciar 108.600 M $ de deuda con tipos altos.",
+     "Que el flujo real tras Cox quede en 4.000-4.500 M $: el valor base bajaría a 210-234 $.",
+     "Estructura de capital compleja (preferentes convertibles de Cox, Advance/Newhouse, Liberty Broadband)."
+    ],
+    "que_cambiaria": [
+     "Un precio de unos 140-150 $: ahí verían margen Pabrai (140 $), Graham (150 $), Paramés, Taleb y Ackman.",
+     "Que las pérdidas de clientes de internet bajen de 100.000 por trimestre dos trimestres seguidos.",
+     "Que la deuda neta baje de 3,5 veces el EBITDA.",
+     "Un trimestre completo con Cox que confirme ≈5.500 M $ de flujo anualizado."
+    ],
+    "precio_orientativo": "Damodaran y Paramés citan 210 $ como valor prudente, Buffett entraría hacia 190 $ con mejoras, Graham hacia 150 $ y Pabrai hacia 140 $. Según el análisis, la mayoría vería margen suficiente para tanta deuda por debajo de unos 140-150 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "finales de 01-2027",
+      "que": "Resultados del 4T 2026, primer trimestre casi completo con Cox (fecha por confirmar)"
+     },
+     {
+      "fecha": "2027",
+      "que": "Avance del plan de ahorro de 2.000 M $ y de la reducción de deuda"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -9.7,
+    "rentabilidad_5a_anual_pct": null,
+    "volatilidad_anual_pct": 60.5,
+    "peor_caida_5a_pct": -84.1,
+    "max_52": 254.11,
+    "min_52": 101.11
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: CHTR (18-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/CHTR/"
+  },
+  {
+   "nombre": "SEC 8-K: resultados del 3T 2026 (6-11-2026)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001091667/000109166726000072/chtrex991earningsrelease93.htm"
+  },
+  {
+   "nombre": "Charter IR: resultados del 3T 2026 y nuevo modelo operativo",
+   "enlace": "https://ir.charter.com/news-releases/news-release-details/charter-announces-third-quarter-2026-results-and-launches-new/"
+  },
+  {
+   "nombre": "SEC 10-K 2025 de Charter",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000017/chtr-20251231.htm"
+  },
+  {
+   "nombre": "Main Street Daily: Charter cierra la compra de Cox",
+   "enlace": "https://www.mainstreetdailynews.com/business/charter-completes-cox-communications-transaction"
+  },
+  {
+   "nombre": "Investing.com: claves de la llamada del 3T 2026",
+   "enlace": "https://ca.investing.com/news/company-news/charter-communications-inc-chtr-q3-2026-earnings-call-highlights-cox-integration-cost--4941225"
+  },
+  {
+   "nombre": "Kalkine: plan de ahorro de 2.000 M $ (7-12-2026)",
+   "enlace": "https://kalkine.com/news/technology/why-did-charter-soar-about-11-as-its-ceo-targets-usd-2-billion-in-cost-cuts-and-what-does-it-mean-for-charter-communications-nasdaqchtr"
+  },
+  {
+   "nombre": "Yahoo Finance: AT&T y el rebote del cable (8-12-2026)",
+   "enlace": "https://finance.yahoo.com/markets/stocks/articles/t-ceo-just-sparked-rally-195844571.html"
+  },
+  {
+   "nombre": "MarketBeat: Bank of America, objetivo de 220 $ (18-12-2026)",
+   "enlace": "https://www.marketbeat.com/instant-alerts/analyst-charter-communications-nasdaq-chtr-given-a-22000-price-target-at-bank-of-america-2026-12-18/"
+  },
+  {
+   "nombre": "Cord Cutters News: Spectrum pierde 233.000 clientes de internet",
+   "enlace": "https://cordcuttersnews.com/spectrum-loses-233000-internet-and-77000-tv-customers-in-third-quarter-as-cord-cutting-2-0-grows/"
+  },
+  {
+   "nombre": "Trefis: ¿Es Charter una compra pese a la deuda? (8-12-2026)",
+   "enlace": "https://www.trefis.com/stock/chtr/articles/632163/is-charter-stock-a-buy-right-now-despite-debt/2026-12-08"
+  }
+ ]
+}
