@@ -1,0 +1,122 @@
+{
+ "ticker": "ZTS",
+ "nombre": "Zoetis Inc.",
+ "precio": 80.0,
+ "moneda": "USD",
+ "fecha_precio": "18-12-2026 19:31",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 8.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Precio de cierre del 18-12-2026 (Yahoo vía datos.py). Acciones en circulación: 406.316.147 a 30-10-2026 (portada del 10-Q del 3T 2026). Beneficio de 12 meses: 2.673 (2025) − 2.049 (9M 2025) + 1.883 (9M 2026) = 2.507 M $ (8-K del 3T 2026); el ajustado previsto para 2026 es 2.600-2.640 M $. Flujo libre de 12 meses: 2.283 (2025) − 1.594 (9M 2025: 2.056 − 462) + 1.546 (9M 2026: 1.880 − 334) = 2.235 M $ (10-Q del 3T 2026). EBIT de 12 meses 3.579 M $ (Yahoo). Patrimonio de Zoetis 3.303 M $ a 30-9-2026. Deuda 9.049 M $ (750 a corto y 8.299 a largo) menos caja 1.333 e inversiones a corto 200 = deuda neta 7.516 M $. Crecimiento de 5 años del 4 %: 2026 con ventas orgánicas −2 a −1 % (guía) y una vuelta prudente al crecimiento del sector."
+ ],
+ "capitalizacion": 32505291760.0,
+ "per": 13.0,
+ "bpa": 6.17,
+ "p_vc": 9.84,
+ "vc_por_accion": 8.13,
+ "roe_pct": 66.0,
+ "roe_historico_pct": [
+  48.0,
+  46.9,
+  52.1,
+  80.2
+ ],
+ "roic_pct": 23.0,
+ "anos": [],
+ "crec_beneficio_anual_pct": 8.1,
+ "cambio_acciones_pct": -8.4,
+ "crec_bpa_anual_pct": 11.3,
+ "peg": 1.15,
+ "deuda_neta": 7516000000,
+ "deuda_sobre_patrimonio": 2.8,
+ "liquidez_corriente": 3.03,
+ "ncav_por_accion": -13.21,
+ "rentab_fcf_pct": 6.9,
+ "ev_ebit": 11.2,
+ "fcf_sobre_beneficio_pct": [
+  62.7,
+  69.2,
+  92.4,
+  85.4
+ ],
+ "rentab_dividendo_pct": 2.7,
+ "pay_out_pct": 33.3,
+ "recompras_pct": 10.0,
+ "numero_graham": 33.59,
+ "margen_graham_pct": -138.2,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 4.0,
+   "optimista": 8.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 8.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 2.9,
+ "valor_por_accion": {
+  "prudente": 64.78,
+  "base": 86.44,
+  "optimista": 113.34
+ },
+ "margen_seguridad_pct": 7.5,
+ "precio_con_margen_30": 60.51,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -34.6,
+  "rentabilidad_3a_pct": -59.0,
+  "rentabilidad_3a_anual_pct": -25.7,
+  "volatilidad_anual_pct": 41.5,
+  "peor_caida_5a_pct": -71.4,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 28-09-2026"
+ },
+ "rango_52_semanas": [
+  68.77,
+  132.49
+ ],
+ "desde_maximo_52s_pct": -39.6,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 721000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 603000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 601000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 691000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 591000000.0
+  }
+ ]
+}
