@@ -1,0 +1,406 @@
+{
+ "fecha": "19-12-2026",
+ "titulo": "Credo ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "CRDO",
+   "nombre": "Credo Technology Group Holding Ltd",
+   "bolsa": "Nasdaq",
+   "sector": "Semiconductores: conectividad para centros de datos de IA",
+   "que_hace": "Diseña chips y cables eléctricos activos (AEC) de alta velocidad que conectan servidores y conmutadores en los grandes centros de datos de IA. Sin fábricas propias; entra en fotónica de silicio con DustPhotonics. Año fiscal a finales de abril o principios de mayo.",
+   "precio": 102.41,
+   "moneda": "USD",
+   "fecha_precio": "18-12-2026",
+   "veredicto": "EL CONSEJO SE DIVIDE",
+   "conviccion": "BAJA",
+   "frase": "Las ventas se doblan y no tiene deuda, pero un cliente pesa la mitad, la compensación en acciones se come el flujo y a 102 $ se paga más o menos el caso base de 97 $.",
+   "marcador": {
+    "a_favor": 3,
+    "a_la_espera": 6,
+    "en_contra": 4,
+    "nota": 44
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 90,
+     "frase": "A la manera de Graham: el PER de 32,7 y el P/VC de 6,71 pagan esperanza. Mi tope serían 32,81 $, no 102,41 $.",
+     "razones": [
+      "PER (precio entre beneficio por acción) de 32,7 y P/VC (precio entre valor contable) de 6,71. Su producto es ≈219 frente al tope de 22,5 (metricas-CRDO.json).",
+      "Número de Graham de 32,81 $: el precio de 102,41 $ lo supera en ≈212 % (metricas-CRDO.json). El net-net (activo corriente menos todas las deudas) es de 9,06 $ por acción.",
+      "Beneficio en solo 2 de los últimos 4 años, sin dividendo. El balance sí es fuerte: liquidez corriente de 10,15 y deuda sobre patrimonio de 0,01 (ficha, 8-K del 1-12-2026)."
+     ],
+     "cambiaria": "Que la acción bajara hacia 33 $, o que el beneficio contable se mantuviera varios años con un PER por debajo de 15. Hoy no hay historial de beneficios que lo sostenga.",
+     "precio_que_pagaria": 32.81
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Buffett: un gran negocio, pero el foso no está probado y 102,41 $ paga más de lo que ganan los dueños.",
+     "razones": [
+      "ROE (rentabilidad sobre el patrimonio) de −4,8 / −5,3 / 7,7 / 22,9 % en FY23-FY26. Solo un año supera el 15 %, así que no hay foso demostrado (metricas-CRDO.json).",
+      "Cuentas muy limpias: sin deuda financiera, caja neta de ≈848 M $ y ROIC (rentabilidad sobre el capital invertido) del 27,4 %. Pero la compensación en acciones es ≈20 % de las ventas (102 M $ en el 2T, 190 M $ en 6 meses) y las acciones han subido un 24,7 % desde FY23 (ficha).",
+      "Valoración propia de la ficha: 59,5 / 97,0 / 156,7 $ con crecimiento del 15 / 25 / 35 %. Si se descuenta la compensación en acciones como coste real, el caso base baja a 57,1 $ y el de 15 % a 35,7 $. El precio de 102,41 $ queda por encima del caso base de 97 $ (margen de −5,6 %)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si cayera hacia 60 $, o si dos o tres años más con ROE por encima del 15 % y con varios clientes grandes demostraran el foso. El valor del caso base oscila entre 57 y 194 $ según el flujo de partida.",
+     "precio_que_pagaria": 60
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "A la manera de Munger: un cliente pesa ≈50 % de las ventas y la acción ya cayó un 67,5 %. Eso va al montón de «demasiado difícil».",
+     "razones": [
+      "Lo que podría hundirla, primero. (1) Un cliente suma ≈50 % de las ventas, algo binario (ficha, 8-K del 1-12-2026). Algunos medios lo identifican con xAI, sin confirmar. (2) El margen bruto ajustado baja: 68,0 % en el 1T, 67,6 % en el 2T y guía del 65-67 % para el 3T, con Marvell lanzando cables eléctricos activos (AEC) rivales. (3) Un ciclo de gasto en chips de IA que se gire: volatilidad del 97,8 % y caída de −67,5 % entre el 15-06 y el 07-12-2026.",
+      "Calidad real, aunque muy reciente: ROIC del 27,4 %, ventas +101,5 % anual a 540,2 M $ y patrimonio de 2.980 M $. El patrimonio subió más de lo que explican beneficio y compensación en acciones, y no está confirmado por qué (ficha).",
+      "El precio descuenta un crecimiento del flujo libre del ≈28 % anual durante 5 años (metricas-CRDO.json). Eso es creer en una ejecución casi sin fallos. La dirección vende acciones con regularidad (un rastreador cuenta 432,7 M $ vendidos y ninguna compra en 12 meses). Es una cifra sin verificar en el Form 4 y no cuenta para el voto."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si el cliente principal bajara claramente del 30 % de las ventas con el margen bruto estable por encima del 65 %, o si el precio cayera hacia 60 $. Pasaría a EN CONTRA si el margen bruto bajara del 65 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Flujo de caja barato y mercado de espaldas",
+     "voto": "EN CONTRA",
+     "confianza": 72,
+     "frase": "Flujo libre del 2,2 % y EV/EBIT de 33,6: no es una ganga y los directivos no compran, venden.",
+     "razones": [
+      "Rentabilidad del flujo libre (caja que queda tras inversiones) del 2,2 % con 439 M $ (metricas-CRDO.json). Aunque el flujo real ronde 900 M $ (ficha), sería ≈4,5 %, lejos del 10 % que busca este método.",
+      "EV/EBIT (valor de empresa entre beneficio de explotación) de 33,6 frente a menos de 8 de territorio de ganga (metricas-CRDO.json). Hay caja neta de ≈848 M $ y sin deuda, pero eso no compensa el múltiplo.",
+      "El mercado no la odia del todo: cae un 66,8 % desde el máximo y −31,8 % en un año, pero aún ha rentado +72,9 % anual en 3 años. Los directivos solo han vendido: 10 insiders vendieron ≈432,7 M $ en 12 meses y no hubo compras (agregador, 26-10-2026; 58 de 73 ventas bajo planes preprogramados; sin confirmar en EDGAR). Sin recompras: las acciones suben un 24,7 %."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA o A FAVOR con la acción por debajo de ≈60 $ (rentabilidad del flujo libre cerca del 7-8 % sobre ≈900 M $) o con compras de directivos en mercado abierto.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Peor caso primero, cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Sobrevive al peor caso con 872,6 M $ de caja y sin deuda, pero a 102 $ no hay descuento sobre 97 $.",
+     "razones": [
+      "Peor caso aguantable: caja e inversiones de 872,6 M $, sin deuda financiera y liquidez corriente de 10,15 (ficha, 8-K del 1-12-2026). Pero un cliente es ≈50 % de las ventas: si lo pierde, el riesgo es binario y las ventas podrían caer a la mitad.",
+      "Descuento inexistente: valor propio de la ficha de 59,5 / 97,0 / 156,7 $ (crecimiento del 15 / 25 / 35 % a 5 años, al 11 %). El precio, 102,41 $, queda un 5,6 % por encima del valor base. Con el flujo real de ≈900 M $ el valor base sube a 194 $, pero con la compensación en acciones descontada (≈250 M $) baja a 57 $. El rango entero depende del flujo de partida.",
+      "No es un negocio sencillo: chips de IA con cliente concentrado, competencia de Marvell y MaxLinear y compras (DustPhotonics por 750 M $) que cambian el negocio. El capex es bajo por ser una empresa sin fábricas propias, lo que ayuda."
+     ],
+     "cambiaria": "A FAVOR por debajo de ≈68 $ (valor base con margen del 30 %), o si se confirma un flujo de partida cercano a 900 M $ y el peso del mayor cliente baja de ≈50 %.",
+     "precio_que_pagaria": 58
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente frente a precio, a 10 años",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "Valor prudente de 59,5 $ frente a 102,41 $: pago un 72 % más por una moda de la IA con un cliente al 50 %.",
+     "razones": [
+      "Valor prudente de 59,5 $ (crecimiento del 15 %, al 11 %; ficha) frente a un precio de 102,41 $. Con el flujo de 439 M $ atrasado, pero al descontar la compensación en acciones (≈20 % de las ventas) el caso prudente baja a 35,7 $.",
+      "Es la acción del tema de moda (chips de IA): en 2026 subió más del doble hasta 308,67 $ y cayó un 67,5 %, con volatilidad del 97,8 % (metricas-CRDO.json). Que haya caído no la convierte en castigada: el PER sigue en 32,7 sobre beneficio contable.",
+      "Dentro de 10 años: negocio sano (sin deuda, ROIC del 27,4 %) pero poco previsible: un cliente ≈50 % de las ventas (medios lo identifican con xAI/SpaceX, sin confirmar en documentos de la empresa), hyperscalers que pueden diseñar sus propios chips y beneficios positivos solo desde FY25 (2 de 4 años)."
+     ],
+     "cambiaria": "Cambiaría a A LA ESPERA o A FAVOR con la acción en torno a 60 $ o menos, o con varios años más de beneficios y un cliente que pese bastante menos del 50 %.",
+     "precio_que_pagaria": 60
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "Crecimiento rápido de verdad: ventas +101,5 %, y el PER contable de 32,7 con crecimiento del 30 % da un PEG de ≈1,1.",
+     "razones": [
+      "Categoría: crecimiento rápido. Ventas del 2T FY27 de 540,2 M $ (+101,5 % anual) y guía del 3T de 645-655 M $, +20 % trimestral (8-K del 1-12-2026, en la ficha).",
+      "PEG (PER entre crecimiento) ≈1,1 con el PER contable de 32,7 y el 30 % de crecimiento (cálculo propio de la ficha). Sobre el beneficio ajustado, el PER es ≈18,8 y el PEG baja a ≈0,6. Ese ajustado no resta la compensación en acciones, que es ≈20 % de las ventas (190 M $ en 6 meses), así que la cifra real queda entre las dos.",
+      "Balance limpio: sin deuda financiera, caja e inversiones de 872,6 M $ y deuda/patrimonio de 0,01 (metricas-CRDO.json). Pero un cliente es ≈50 % de las ventas, y eso es lo que más le quita al voto."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si el PEG contable supera 1,5 (precio por encima de ≈140 $ sin más crecimiento) o si se confirma que el cliente grande recorta pedidos. Subiría la confianza si ese cliente baja del 40 % de las ventas.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Los 15 puntos y la calidad",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Producto líder y margen bruto del 67,6 %, pero con un cliente al 50 % de las ventas no puedo dar por cumplida la estabilidad.",
+     "razones": [
+      "Se cumplen con claridad unos 7-8 de los 15 puntos. Hay mercado y producto: cables activos (AEC) en centros de datos de IA, ventas de ≈1.300 M $ en FY26 (+206 %), margen bruto ajustado del 67,6 % y ROIC del 27,4 %. Hay recorrido: la guía de FY27 es de ventas +80 % y la fotónica de silicio llega con DustPhotonics (Nasdaq/Zacks, búsqueda web; ficha).",
+      "Inversión en desarrollo: la dirección prevé subir los gastos operativos ajustados ≈50 % en FY27, muy por debajo del ritmo de las ventas, para mantener el margen neto cerca del 50 % (Nasdaq, «Will Credo Maintain Strong Margins…»). El I+D histórico (96 M $ en FY24 y 146 M $ en FY25) viene de Macrotrends, un agregador sin verificar.",
+      "Puntos en duda o sin dato: la dependencia del cliente, que cuatro clientes suman ≈84 % del 1T (Panabee, secundaria), la dilución (acciones +24,7 % desde FY23) y la competencia de Marvell y MaxLinear. Opiniones de empleados y clientes: sin dato, la búsqueda no encontró Glassdoor ni entrevistas. Rentable solo desde FY25."
+     ],
+     "cambiaria": "A FAVOR si el «rumor» (clientes, proveedores, empleados) confirma una ventaja técnica duradera y se diversifica la clientela, de modo que lleguen a 10 de 15 puntos. EN CONTRA si hay pérdida de un diseño importante frente a Marvell.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A FAVOR",
+     "confianza": 70,
+     "frase": "La conexión de los grupos de chips de IA es un mercado que se multiplica; ventas +101,5 % y la acción un 66,8 % bajo su máximo.",
+     "razones": [
+      "Disrupción clara: los cables eléctricos activos y la fotónica de silicio sostienen el crecimiento de los grandes centros de datos de IA. La guía de FY27 de ventas +80 % y ópticas por encima de 600 M $ viene de Nasdaq/Zacks (búsqueda web).",
+      "Escala y márgenes: ventas de 540,2 M $ en el 2T FY27 (+101,5 %), margen bruto ajustado del 67,6 % y gastos operativos que crecen más despacio que las ventas, así que el margen aguanta al crecer (8-K del 1-12-2026).",
+      "Precio frente a valor: 102,41 $ frente a 59,5 / 97,0 / 156,7 $ por acción con crecimiento del flujo del 15 / 25 / 35 % (valoración propia de la ficha, 11 %). Está en el centro del rango y no pide un 35 %. Volatilidad del 97,8 % y peor caída del −67,5 %: asume oscilaciones grandes."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si las ventas trimestrales crecen menos del 15 % anual o si el margen bruto ajustado baja del 65 %, el suelo de la guía del 3T. Sobre ≈156 $ el precio ya pagaría el caso del 35 %.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "Ventas +101,5 % y guía del 3T de +20 % trimestral con la acción −66,8 % desde el máximo: el precio no reconoce la aceleración.",
+     "razones": [
+      "La tendencia se acelera: ingresos de 479,0 M $ en el 1T a 540,2 M $ en el 2T (+12,8 %) y guía de 645-655 M $ para el 3T (+20 %). El beneficio contable del 2T fue de 157,0 M $ frente a 82,6 M $ un año antes (ficha, 8-K).",
+      "El precio descuenta menos de lo que se ve: el mercado paga un crecimiento del flujo del ≈28 % al año durante 5 años (script). El valor propio de la ficha es 59,5 / 97,0 / 156,7 $ con un crecimiento del 15 / 25 / 35 %. Con el flujo de partida de ≈900 M $ (ajustado menos compensación en acciones) sube a 117-317 $. El flujo de 12 meses (439 M $) va atrasado y suma la compensación en acciones, así que la horquilla es muy ancha: de 36-91 $ a 117-317 $, según el flujo de partida.",
+      "Asimetría dudosa: el margen bruto ajustado baja (68,0 % a 67,6 %, y guía del 65-67 %) y la acción cayó ≈10 % el 2-12 y otro ≈10 % el 4-12 (24/7 Wall St., MarketBeat). Entorno: venta general de chips de IA en noviembre, con 32 de 34 grandes empresas de chips a la baja el 13-11-2026 (Trefis). A favor, el consenso de beneficio de FY27 se revisó al alza en 60 días (Zacks)."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA o EN CONTRA si la guía del 3T (645-655 M $) no se cumple, si el margen bruto cae por debajo del 65 %, si el gran cliente recorta pedidos o si el sector sigue cayendo. Ganaría confianza si el gran cliente baja de ≈50 % de las ventas.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "Un cliente pesa el 50 % de las ventas y la caja libre rinde el 2,2 %: ni predecible ni dominante a 102,41 $.",
+     "razones": [
+      "Sencilla, sí; predecible, no. Se explica en una frase (cables y chips de conexión para IA), pero un solo cliente supone ≈50 % de los ingresos (ficha, 2T FY27). Algunos medios lo identifican con xAI, sin confirmar en documentos de la empresa. Si ese cliente recorta, el ingreso cae de golpe.",
+      "Dominio dudoso y caja floja a este precio. Marvell y MaxLinear compiten en cables activos, y el margen bruto ajustado bajó del 68,0 % al 67,6 % con guía del 65-67 %. La rentabilidad del flujo libre es del 2,2 % y la compensación en acciones (≈20 % de las ventas, 102,0 M $ en el trimestre) hace que el flujo del dueño sea mucho menor que el contable.",
+      "Sin palanca visible. No hay deuda (caja neta ≈848 M $; deuda sobre patrimonio de 0,01), pero tampoco recompras: las acciones han subido un 24,7 % desde FY23 por compensación en acciones, ampliaciones y compras (DustPhotonics por 750 M $ más acciones). No he encontrado planes de recompra ni de cambios de dirección: sin dato. Las compras diluyen en vez de crear palanca."
+     ],
+     "cambiaria": "A LA ESPERA si el mayor cliente baja de ≈30 % de las ventas y se anuncia una recompra que compense la dilución. A FAVOR si la acción cae hacia ≈70 $ con esa concentración reducida.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Que el golpe no te mate",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Sin deuda y con 873 M $ de caja aguanta un golpe, pero un cliente con ≈50 % de las ventas y un −67,5 % de caída son fragilidad.",
+     "razones": [
+      "Balance robusto: sin deuda financiera, caja e inversiones de 872,6 M $ (caja neta ≈848 M $) y liquidez corriente de 10,15 (ficha, 8-K del 1-12-2026). No muere por deuda.",
+      "Fragilidad de cliente: un cliente fue ≈50 % de las ventas del 2T FY27 (ficha). Los 3 mayores suman ≈88 % según un análisis de Seeking Alpha (fecha sin confirmar). Si uno pausa pedidos, las ventas caen de golpe, como ya pasó con el mayor cliente en el 2T FY26 (TIKR, 3-12-2026).",
+      "Historial de golpes: volatilidad anual del 97,8 % y peor caída de −67,5 % entre el 15-06-2026 y el 07-12-2026 (metricas-CRDO.json). Negocio joven: rentable solo desde FY25, sin efecto Lindy. Además, la compensación en acciones (≈20 % de las ventas) diluye al accionista y deja la ganancia por acción a cargo de los propios directivos."
+     ],
+     "cambiaria": "A FAVOR si ningún cliente supera ≈25-30 % de las ventas durante varios trimestres, o si el precio cae a un nivel que cubra el peor caso. EN CONTRA si se confirma una pausa del gran cliente o hay una compra grande con acciones.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A 102,41 $ pagas el caso base (97 $): el precio ya exige un 28 % anual de crecimiento del flujo durante 5 años.",
+     "razones": [
+      "Historia: diseña cables y chips de conexión para centros de datos de IA, y las ventas se han doblado (+101,5 % en el 2T FY27; 540,2 M $, 8-K del 1-12-2026). El valor depende de que esa demanda dure y de que un cliente (≈50 % de las ventas) siga comprando.",
+      "DCF propio de la ficha (flujo de 439 M $, 3 % final, 11 %, caja neta de 848 M $): 59,5 / 97,0 / 156,7 $ con crecimiento del 15 / 25 / 35 %. El precio está un 5,6 % por encima del caso base. Con descuento del 12 %: 52,7 / 84,8 / 135,9 $.",
+      "El crecimiento que descuenta el precio es ≈28 % al año durante 5 años (script de metricas-CRDO.json). Es creíble por la guía del 3T (645-655 M $, +20 % trimestral) y por el +206 % del FY26, pero sostenerlo 5 años exige un mercado de IA que no se frene y márgenes brutos del 65-67 %.",
+      "El valor depende más del flujo de partida que del crecimiento: con ≈250 M $ (descontando la compensación en acciones) el caso base baja a 57,1 $, y con ≈900 M $ (beneficio ajustado anualizado menos esa compensación) sube a 194,2 $. Con tanta incertidumbre no hay margen claro. Comprobación con múltiplos: PER contable de 32,7 y ≈18,8 sobre el ajustado anualizado; EV/EBIT de 33,6. Los múltiplos de los rivales (Marvell, MaxLinear) no los he podido comprobar: sin dato."
+     ],
+     "cambiaria": "A FAVOR por debajo de ≈70 $ (≈28 % bajo el caso base), o si el flujo libre de partida se confirma en ≈900 M $ con la compensación en acciones restada. EN CONTRA si el crecimiento trimestral se frena por debajo del 10 % o el margen bruto baja del 65 %.",
+     "precio_que_pagaria": 70
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "Crecimiento de ventas",
+     "valor": "+101,5 % en el 2T FY27 (540,2 M $); guía del 3T de 645-655 M $",
+     "explicacion": "si el negocio crece",
+     "pide": "más del 15 %",
+     "quien": "Wood",
+     "cumple": true
+    },
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "32,7 contable; ≈18,8 sobre el ajustado anualizado",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "≈1,1 (PER contable de 32,7 y crecimiento del 30 %)",
+     "explicacion": "si el crecimiento compensa el precio",
+     "pide": "menos de 1",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "27,4 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": true
+    },
+    {
+     "que": "ROE histórico",
+     "valor": "−4,8 / −5,3 / 7,7 / 22,9 % (FY23-FY26); 34,4 % en 12 meses",
+     "explicacion": "si la rentabilidad es duradera",
+     "pide": "más del 15 % varios años",
+     "quien": "Buffett",
+     "cumple": false
+    },
+    {
+     "que": "Deuda",
+     "valor": "Sin deuda financiera; caja neta de ≈848 M $; liquidez corriente de 10,15",
+     "explicacion": "cuánto depende de la deuda",
+     "pide": "poca o ninguna",
+     "quien": "Taleb",
+     "cumple": true
+    },
+    {
+     "que": "Concentración de clientes",
+     "valor": "Un cliente ≈50 % de las ventas del 2T",
+     "explicacion": "si depende de pocos clientes",
+     "pide": "ningún cliente por encima del 20-30 %",
+     "quien": "Munger",
+     "cumple": false
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "2,2 % (439 M $, flujo atrasado)",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Compensación en acciones",
+     "valor": "≈20 % de las ventas; acciones +24,7 % desde FY23",
+     "explicacion": "cuánto se diluye al accionista",
+     "pide": "baja y con recompras",
+     "quien": "Ackman",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "32,81 $",
+     "explicacion": "precio máximo a su manera",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "≈28 % al año del flujo libre durante 5 años",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "97,0 $ (rango de 57 a 194 $ según el flujo de partida)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 59.5,
+    "base": 97.0,
+    "optimista": 156.7,
+    "margen_pct": -5.6,
+    "supuestos": "Valoración propia con la función DCF del script (sus casos automáticos salen desordenados y no se usan): flujo libre de 12 meses de 439 M $ (a 1-8-2026), crecimiento de cinco años del 15 / 25 / 35 %, 3 % después, descuento del 11 %, caja neta de 848 M $ y 195,3 M de acciones diluidas. Al 12 %: 52,7 / 84,8 / 135,9 $. Si el flujo de partida ya ronda 900 M $ (ajustado anualizado menos compensación en acciones): 117,4 / 194,2 / 316,7 $. Si se resta toda la compensación en acciones (≈250 M $): 35,7 / 57,1 / 91,1 $.",
+    "crecimiento_que_descuenta_pct": 28.0
+   },
+   "gestor": {
+    "razonado": "Tres a favor (Lynch, Wood, Druckenmiller), seis a la espera y cuatro en contra (Graham, Burry, Paramés, Ackman): el consejo se divide. Los métodos de crecimiento ven una empresa que dobla ventas (+101,5 % en el 2T, guía de +20 % trimestral), con ROIC del 27 %, sin deuda y con la acción un 67 % bajo su máximo. Los de valor ven un precio que ya paga el caso base de 97 $ y exige un 28 % anual de crecimiento del flujo durante cinco años, con un cliente que supone la mitad de las ventas, una compensación en acciones del ≈20 % de las ventas que diluye al accionista y un margen bruto que empieza a bajar. El valor oscila entre 57 y 194 $ según el flujo de partida que se tome: la incertidumbre es enorme. Convicción baja.",
+    "a_favor": [
+     "Ventas +101,5 % en el 2T FY27 y guía de 645-655 M $ para el 3T (+20 % trimestral).",
+     "Sin deuda financiera, caja neta de ≈848 M $ y ROIC del 27,4 %.",
+     "Tras caer un 67 % desde el máximo, el PER sobre el beneficio ajustado anualizado es de ≈19."
+    ],
+    "en_contra": [
+     "Un cliente supone ≈50 % de las ventas: riesgo binario.",
+     "Compensación en acciones de ≈20 % de las ventas y acciones +24,7 % desde FY23; el beneficio contable es la mitad del ajustado.",
+     "Margen bruto ajustado a la baja (68,0 % → 67,6 % → guía del 65-67 %) y competencia de Marvell y MaxLinear."
+    ],
+    "riesgos": [
+     "Que el gran cliente recorte o pause pedidos.",
+     "Un giro del ciclo de inversión en IA (volatilidad del 97,8 %).",
+     "Competencia en cables activos y bajada de márgenes.",
+     "Integración de DustPhotonics y más dilución por compras."
+    ],
+    "que_cambiaria": [
+     "Un precio de unos 58-70 $: ahí verían margen Pabrai (58 $), Buffett y Paramés (60 $) y Damodaran (70 $).",
+     "Que el mayor cliente baje del 30 % de las ventas.",
+     "Un flujo libre de partida confirmado cerca de 900 M $ tras restar la compensación en acciones.",
+     "Que la guía del 3T se cumpla con margen bruto por encima del 65 %."
+    ],
+    "precio_orientativo": "Damodaran entraría por debajo de unos 70 $, Buffett y Paramés hacia 60 $, Pabrai hacia 58 $ y Graham solo a 33 $. Lynch, Wood y Druckenmiller ya la comprarían a 102 $. Según el análisis, la mayoría de métodos de valor vería margen por debajo de unos 60-70 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "principios de 03-2027",
+      "que": "Resultados del 3T FY27 (guía de 645-655 M $; fecha por confirmar)"
+     },
+     {
+      "fecha": "06-2027",
+      "que": "Resultados del año fiscal 2027 y 10-K con la concentración de clientes"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -31.8,
+    "rentabilidad_5a_anual_pct": null,
+    "volatilidad_anual_pct": 97.8,
+    "peor_caida_5a_pct": -67.5,
+    "max_52": 308.67,
+    "min_52": 83.52
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: CRDO (18-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/CRDO/"
+  },
+  {
+   "nombre": "Credo 8-K: resultados del 2T FY27 (1-12-2026)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm"
+  },
+  {
+   "nombre": "Credo: nota de prensa del 2T FY27",
+   "enlace": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx"
+  },
+  {
+   "nombre": "Investing.com: transcripción de la llamada del 2T FY27",
+   "enlace": "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-credo-beats-q2-2027-estimates-shares-slide-93CH-4989191"
+  },
+  {
+   "nombre": "24/7 Wall St.: el margen que estropeó el trimestre (2-12-2026)",
+   "enlace": "https://247wallst.com/investing/2026/12/02/credo-stock-sinks-after-earnings-the-margin-guide-that-spoiled-a-blowout-quarter/"
+  },
+  {
+   "nombre": "MarketBeat: caída del 10 % el 4-12-2026",
+   "enlace": "https://www.marketbeat.com/instant-alerts/price-credo-technology-group-nasdaq-crdo-stock-falls-10-heres-what-happened-2026-12-04/"
+  },
+  {
+   "nombre": "Trefis: por qué cayó Credo (16-11-2026)",
+   "enlace": "https://www.trefis.com/stock/crdo/articles/625288/why-did-credo-technology-stock-fall/2026-11-16"
+  },
+  {
+   "nombre": "TIKR: un cliente ≈50 % de los ingresos",
+   "enlace": "https://www.tikr.com/blog/credos-revenue-doubled-but-one-customer-is-approximately-50-of-it-heres-the-plan-to-fix-that"
+  },
+  {
+   "nombre": "Nasdaq: compra de DustPhotonics por 750 M $",
+   "enlace": "https://www.nasdaq.com/articles/crdo-rises-its-750m-dustphotonics-deal-silicon-photonics"
+  },
+  {
+   "nombre": "Nasdaq: llamada del 4T FY26",
+   "enlace": "https://www.nasdaq.com/articles/credo-technology-group-q4-earnings-call-highlights"
+  },
+  {
+   "nombre": "Yahoo Finance: Credo cae un 39 % en 2026",
+   "enlace": "https://finance.yahoo.com/markets/stocks/articles/credo-down-39-2026-just-160639864.html"
+  }
+ ]
+}
