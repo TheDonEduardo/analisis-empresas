@@ -1,0 +1,402 @@
+{
+ "fecha": "19-12-2026",
+ "titulo": "Apple ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "AAPL",
+   "nombre": "Apple Inc.",
+   "bolsa": "Nasdaq",
+   "sector": "Tecnología de consumo",
+   "que_hace": "Diseña y vende iPhone, Mac, iPad, relojes, auriculares y accesorios, y cobra por servicios sobre ellos (App Store, iCloud, Apple Music, Apple Pay, publicidad, AppleCare y los pagos de Google por la búsqueda). Año fiscal a finales de septiembre.",
+   "precio": 337.76,
+   "moneda": "USD",
+   "fecha_precio": "18-12-2026",
+   "veredicto": "NO PASA EL FILTRO",
+   "conviccion": "MEDIA",
+   "frase": "Nadie discute el negocio: ROIC del 68 %, caja neta y 136.000 M $ de flujo libre. Lo que no pasa el filtro es el precio: 37 veces beneficio exige un 15 % anual de crecimiento de la caja.",
+   "marcador": {
+    "a_favor": 0,
+    "a_la_espera": 6,
+    "en_contra": 7,
+    "nota": 21
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "Pagar 37 veces el beneficio, cuando el límite defensivo es 15, es comprar esperanza. El valor demostrado es muy inferior a 337,76 $.",
+     "razones": [
+      "PER 37,1 frente al tope de 15 (metricas-AAPL.json). El PER por P/VC no sirve por las recompras, así que el número de Graham de 39,73 $ es solo orientativo. Aun así, el precio queda lejos de cualquier umbral de Graham.",
+      "Liquidez corriente 1,02 frente al mínimo de 2 (activo corriente 173.857 M $ y pasivo corriente 169.915 M $, 8-K del 2-11-2026). El valor neto de activos corrientes (net-net) es −8,16 $ por acción.",
+      "Sí cumple beneficios en 4 de 4 años y tiene caja neta de 56.824 M $ (ficha, 8-K). Pero el dividendo es de solo el 0,3 % y el DCF base de 228,30 $ deja un margen de −47,9 %."
+     ],
+     "cambiaria": "Un precio cercano a 160 $ (DCF base con un 30 % de margen) y un PER más cerca de 15-20 en lugar de 37.",
+     "precio_que_pagaria": 40
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 78,
+     "frase": "Un negocio extraordinario, con un ROIC del 68 %, pero a 37 veces beneficio ya cuenta con la perfección.",
+     "razones": [
+      "Foso muy claro: ROIC 68,3 % y flujo libre de 136.056 M $ en FY26, el 103 % del beneficio (metricas-AAPL.json, 8-K). El foso es ecosistema y marca. Apple tiene cerca de 1 de cada 4 móviles activos y el 65 % del segmento premium en el primer semestre de 2026 (Counterpoint vía MacRumors y 9to5Mac). Esa cuota ha bajado desde el 74 % de 2022 por la competencia en China.",
+      "Balance limpio: caja neta de 56.824 M $ (la deuda sobre patrimonio de 0,71 no engaña) y recompras de 86.390 M $ al año. Pero esas recompras se hacen con un PER de 37, así que crean menos valor por dólar.",
+      "El precio no cuadra: DCF base de 228,30 $ (−47,9 % de margen) y el precio descuenta un 15,1 % anual de crecimiento del flujo libre durante 5 años. Eso es el doble del caso base del 8 %, sobre una base alta de FY26 (iPhone +21 %, devoluciones de aranceles)."
+     ],
+     "cambiaria": "Un precio de 230 $ o menos (el valor base), o una prueba de que el flujo libre puede crecer más de un 12 % al año de forma sostenida.",
+     "precio_que_pagaria": 230
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Invertir al revés",
+     "voto": "A LA ESPERA",
+     "confianza": 72,
+     "frase": "Calidad que salta a la vista, pero a 337,76 $ el precio exige creer en un crecimiento del 15 % anual, lo cual es mucho creer.",
+     "razones": [
+      "Lo que podría hundirla, uno: el margen bruto. La memoria se encarece y la dirección prevé un margen más bajo (Motley Fool, 18-12-2026). El acuerdo de 8.500 M $ con Micron alivia en parte, y FY26 tuvo ≈1 punto de margen por devoluciones de aranceles.",
+      "Dos: la regulación. Los pagos de Google por ser buscador por defecto (alrededor de 20.000 M $ al año según una estimación) siguen bajo apelación del DOJ. El juez Mehta no los prohibió en septiembre de 2025, pero prohibió los contratos exclusivos (MacRumors, 9to5Mac). Tres: la base alta de FY26 (iPhone +21 %) y la pérdida de cuota premium en China (65 % frente a 74 % en 2022).",
+      "Calidad: ROIC 68,3 % y beneficio en 4 de 4 años, con caja neta de 56.824 M $. El valor contable no sirve de guía por las recompras. Los incentivos de la dirección y quién la dirige no los he podido confirmar: sin dato."
+     ],
+     "cambiaria": "Un precio por debajo de unos 230 $, o ver que el margen bruto aguanta por encima del 47 % pese a la memoria y que los servicios siguen creciendo a doble dígito.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata y mercado de espaldas",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "Flujo libre de solo 2,8 % y EV/EBIT de 30,7: aquí no hay ganga ni miedo, y el mercado la paga con cariño.",
+     "razones": [
+      "Rentabilidad del flujo libre (caja que queda tras invertir) del 2,8 % frente al 10 % que pide su método; EV/EBIT (valor de empresa entre beneficio operativo) de 30,7 frente a menos de 8 (metricas-AAPL.json).",
+      "Sin pánico: cotiza solo un 6,4 % bajo su máximo de 52 semanas y sube un 23,4 % en un año. Las recompras (1,8 % de la capitalización al año) compran caro (metricas-AAPL.json; ficha).",
+      "Los directivos venden y no compran: en 12 meses hasta el 26-10-2026, 8 insiders vendieron 208,2 M $ y no hubo compras (rastreador citado por 24/7 Wall St. y Earnings Whispers, sin verificar en EDGAR). Gran parte son planes 10b5-1 (ventas preprogramadas)."
+     ],
+     "cambiaria": "Un flujo libre por encima del 7-8 % de la capitalización (precio por debajo de unos 190 $ con el flujo actual de 136.056 M $), o un hundimiento con compras de directivos.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "EN CONTRA",
+     "confianza": 82,
+     "frase": "Sobrevive a cualquier peor caso, pero el descuento no existe: el precio es 48 % superior a un valor base de 228 $.",
+     "razones": [
+      "Peor caso aguantable: caja neta de 56.824 M $ (136.935 M de caja y valores menos 80.111 M de deuda) y flujo libre de 136.056 M $ (ficha, 8-K del 2-11-2026). La deuda sobre patrimonio de 0,71 engaña por las recompras.",
+      "Margen de seguridad (descuento frente al valor) del −47,9 %: valor base por flujos descontados 228,30 $ (182,51 prudente) frente a 337,76 $. Ni con descuento del 7 % y crecimiento del 12 % se llega al precio con margen amplio (metricas y ficha).",
+      "Negocio sencillo y con poco capital: inversión de 9.041 M $ frente a 478.834 M $ de ventas (≈1,9 %), ROIC del 68 %. Pero el precio descuenta un 15,1 % anual de flujo libre durante 5 años frente al 8 % base; FY26 fue un año alto (iPhone +21 %, devoluciones de aranceles)."
+     ],
+     "cambiaria": "Un precio cercano a 160 $ (valor base con 30 % de margen, 159,81 $), o por debajo de 115-135 $ para un descuento del 40-50 % frente al valor base.",
+     "precio_que_pagaria": 160
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente frente a precio, a diez años",
+     "voto": "EN CONTRA",
+     "confianza": 78,
+     "frase": "Gran negocio con caja neta, pero de moda y a 37 veces beneficio; el valor prudente es 182,51 $ y el precio, 337,76 $.",
+     "razones": [
+      "Valor prudente por flujos descontados de 182,51 $ (crecimiento del 4 %, descuento del 8 %) frente a 337,76 $: el precio es un 85 % mayor. PER (precio entre beneficio) de 37,1 frente a 15,4 del sector, según Zacks, 14-12-2026 (metricas y ficha).",
+      "Está de moda y no castigada: el comentario es cauteloso por valoración, no por pánico; ha subido cerca de un 30 % en 2026 y supera al resto de las «Siete Magníficas» (Motley Fool y Mitrade, dic-2026; fuentes secundarias). Un artículo de Motley Fool prevé corrección en 2027.",
+      "A diez años seguirá siendo igual o mejor: negocio estable, caja neta, ROIC del 68 % y beneficio positivo 4 de 4 años. Pero hay riesgos regulatorios (pagos de Google por el buscador, comisiones de la App Store) y la memoria cara presiona el margen (ficha; sin cuantificar)."
+     ],
+     "cambiaria": "Una caída hacia 180-200 $ con el negocio intacto, o el mismo precio con un crecimiento sostenido muy superior al 8 % anual del flujo libre.",
+     "precio_que_pagaria": 183
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Crecimiento a un precio razonable (PEG)",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "A la manera de Lynch: una robusta que crece un 13 % no merece un PER de 37; el PEG de 2,77 ya paga el futuro.",
+     "razones": [
+      "Categoría: robusta, rozando el crecimiento rápido. El BPA (beneficio por acción) sube un 13,4 % al año en FY23-FY26 (metricas-AAPL.json). Las ventas subieron un 15,1 % en FY26, pero con el ciclo del iPhone (+21,2 %, 8-K del 2-11-2026) como base alta.",
+      "PEG (PER entre crecimiento) de 2,77 con PER de 37,1 (metricas-AAPL.json). Lynch ve caro todo lo que pase de 2. El PER adelantado de 35,1 frente a 15,4 del sector (Zacks, 14-12-2026) confirma que el precio ya paga la mejora.",
+      "El crecimiento se frena: el 4T FY26 creció un 12 % en ingresos y un 14 % en BPA, y la previsión de servicios para diciembre es de +8-9 % frente a +13 % del año (8-K; MacRumors). A favor tiene el balance: caja neta de 56.824 M $ y 80.111 M $ de deuda (ficha)."
+     ],
+     "cambiaria": "Un PEG por debajo de 2: con el crecimiento del BPA actual (13,4 %), un precio cercano a 245 $ (PER ≈ 27), o un crecimiento del BPA sostenido por encima del 17 % al año.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad extraordinaria a muy largo plazo",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "A la manera de Fisher: negocio excepcional con un 33 % de margen operativo, pero sin el gasto en I+D ni el «rumor» no cierro los 15 puntos.",
+     "razones": [
+      "Márgenes buenos y al alza: el margen operativo pasa del 32,0 % (133.050 M $ sobre 416.161 M $, FY25) al 33,0 % (158.063 M $ sobre 478.834 M $, FY26). El margen bruto es del 48,8 %, pero la dirección prevé uno más bajo por el coste de la memoria (ficha, Motley Fool 18-12-2026).",
+      "Recorrido y productos nuevos: iPhone +21,2 %, Mac +12,5 % y servicios +13,0 % en FY26. iPad (−0,3 %) y wearables (−0,3 %) están planos (8-K). El acuerdo de 8.500 M $ con Micron asegura memoria avanzada. Calidad financiera: la caja libre es el 88-116 % del beneficio y el ROIC (rentabilidad sobre el capital invertido) es del 68,3 %.",
+      "Sin dato: I+D sobre ventas (`id_sobre_ventas_pct` no está en el JSON), opiniones de empleados y clientes y calidad de la dirección no se han contrastado con fuentes. Con lo verificado cumple unos 7-8 de los 15 puntos, y los demás quedan sin evaluar."
+     ],
+     "cambiaria": "A FAVOR si el I+D sobre ventas y las opiniones de clientes y empleados confirman 10 de 15 puntos. Fisher tolera un precio alto, así que el precio no cambia su voto; sí lo cambiaría un deterioro de márgenes más grave de lo previsto.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A LA ESPERA",
+     "confianza": 45,
+     "frase": "A la manera de Wood: la plataforma es fuerte, pero Apple crece un 15 % por el ciclo del iPhone, no por una disrupción.",
+     "razones": [
+      "Crecimiento: las ventas suben un 15,1 % en FY26, en el límite de su exigencia del 15 % (478.834 M $ frente a 416.161 M $, 8-K). Pero el 4T baja a +12 % y servicios, el motor de la plataforma, frenan a +8-9 % (MacRumors). Está lejos del 25 % que ella busca.",
+      "Efectos de red y escala: el ecosistema (App Store, iCloud, Apple Pay, publicidad) da servicios por 123.301 M $ (+13,0 %), con márgenes que mejoran al crecer (margen operativo del 32,0 % al 33,0 %). Frente a eso, iPad y wearables están planos.",
+      "Sin dato: mercado direccionable de IA, robótica o salud de Apple y su inversión en esos campos; no he verificado ninguno con fuente. Las dudas sobre el gasto en IA ya movieron la acción (−3,1 % el 10-12, HeyGoTrade)."
+     ],
+     "cambiaria": "A FAVOR si Apple muestra un producto de IA o de plataforma que acelere las ventas por encima del 20 % sin depender del iPhone, o servicios que vuelvan a crecer a doble dígito.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Dirección del cambio y asimetría",
+     "voto": "EN CONTRA",
+     "confianza": 62,
+     "frase": "A la manera de Druckenmiller: el crecimiento se frena y el precio exige un 15,1 % anual de flujo libre. Hay poco que ganar y mucho que perder.",
+     "razones": [
+      "Frenada: el 4T FY26 creció un 12 % en ingresos (114.477 M $) y un 10 % en servicios, frente al +15,1 % y +13,0 % del año. La previsión de diciembre es de servicios +8-9 % (ficha; la cifra de previsión es de MacRumors, fuente secundaria). Beneficio trimestral: 30.711 M $ en sep-26 frente a 27.466 M $ en sep-25 (+11,8 %) (metricas-AAPL.json).",
+      "Precio: PER de 37,1 y PEG de 2,77. El precio descuenta un crecimiento del flujo libre del 15,1 % anual durante 5 años, con una base de FY26 alta por el ciclo del iPhone (+21 %) y por devoluciones de aranceles (ficha).",
+      "Asimetría: el valor base por flujos descontados (DCF) es 228,30 $, un 32 % por debajo del precio, y el objetivo medio de 44 analistas es 350,33 $, solo un 3,7 % por encima (Zacks, 14-12-2026). La subida del 17-18-12 por el acuerdo de 8.500 M $ con Micron alivia el coste de la memoria, pero la dirección sigue previendo un margen más bajo."
+     ],
+     "cambiaria": "Cambiaría si los ingresos de diciembre vuelven a acelerar por encima del 12 % con margen bruto estable, o si el precio cae hacia 250-260 $, cerca del mínimo de 52 semanas de 243,42 $.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 68,
+     "frase": "Negocio dominante que convierte el 88-116 % del beneficio en caja, pero con un 2,8 % de rentabilidad del flujo libre no hay precio atractivo.",
+     "razones": [
+      "Calidad: se explica en una frase (aparatos premium y servicios sobre ellos). ROIC de 68,3 %, caja neta de 56.824 M $ y flujo libre de 136.056 M $ (FY26). El precio ya lo recoge: rentabilidad del flujo libre del 2,8 % y EV/EBIT de 30,7 (metricas-AAPL.json).",
+      "Palanca: las recompras reducen las acciones un 6,5 % desde FY23 (86.390 M $ en FY26, 1,8 % de la capitalización al año). La junta autorizó otros 100.000 M $ el 30-4-2026 (nota de resultados de Apple; los medios discrepan sobre si es adicional a lo pendiente). A 337 $ cada dólar recomprado compra menos negocio. No hay venta de divisiones ni cambio de gestión que desbloquear.",
+      "Riesgos fuera de su control: los pagos de Google por ser buscador por defecto y las comisiones de la App Store, ambos bajo presión regulatoria sin cuantificar. La memoria más cara baja el margen en el trimestre de diciembre (Motley Fool, 18-12-2026), aunque el acuerdo de 8.500 M $ con Micron lo alivia."
+     ],
+     "cambiaria": "A FAVOR si la rentabilidad del flujo libre llegara a ~4,5 % (≈ 208 $ por acción con el flujo de FY26) o si las recompras se aceleraran claramente a un precio más bajo. EN CONTRA si un fallo regulatorio recortara los ingresos por servicios.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Fragilidad y antifragilidad",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Taleb: robusta, no antifrágil. Caja neta de 56.824 M $, pero 37 veces beneficio paga que nada salga mal.",
+     "razones": [
+      "Balance robusto: caja neta de 56.824 M $ (136.935 de caja y valores frente a 80.111 de deuda), así que no hay deuda que la hunda (ficha, 8-K del 2-11-2026).",
+      "Historial de golpes: volatilidad anual del 24,8 % y peor caída de −27,0 % entre 27-12-2021 y 02-01-2023; ese golpe ya lo ha sobrevivido (metricas-AAPL.json).",
+      "Fragilidades: el iPhone es el 53 % de las ventas (254.098 de 478.834 M $), la memoria encarece los costes y la dirección prevé menos margen. Los pagos de Google por la búsqueda y las comisiones de la App Store tienen riesgo regulatorio sin cuantificar (ficha)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si el precio bajara hacia los 228 $ del valor base (caída del 32 %), o si el iPhone perdiera peso en las ventas. Pasaría a EN CONTRA si una regulación recortara los pagos de Google o las comisiones de la App Store.",
+     "precio_que_pagaria": null
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "EN CONTRA",
+     "confianza": 72,
+     "frase": "A 337,76 $ el precio exige que la caja crezca un 15,1 % al año durante 5 años; con un 8 % el valor es de 228 $.",
+     "razones": [
+      "Historia: la empresa vende hardware a una base enorme de clientes fieles y la monetiza con servicios (+13 % en FY26). El flujo libre (caja tras inversiones) sube de 99.584 M $ en FY23 a 136.056 M $ en FY26, un 11 % al año (ficha-AAPL.md).",
+      "DCF (valor con flujos descontados, descuento del 8 %, 2 % final): 182,51 / 228,30 / 284,86 $ con crecimiento del 4 / 8 / 12 %. Ni el caso optimista llega al precio. Al 7 % de descuento y 12 % de crecimiento salen 376 $, pero eso exige ambos supuestos a la vez (metricas-AAPL.json).",
+      "Los 15,1 % que descuenta el precio superan el ~11 % histórico de FY23-FY26, que ya incluye un año excepcional (iPhone +21 %, devoluciones de aranceles). Parte de una base alta, con el margen presionado por la memoria.",
+      "Múltiplos: PER de 37,1 (35,1 adelantado, Zacks 14-12-2026) frente a ~23-25x de Microsoft y ~19-20x de Alphabet (TIKR, 8-12-2026) y 15,4x del sector. Apple cotiza con una prima del 40-80 % sobre estos rivales sin crecer más rápido (EV/EBIT 30,7). Sin dato fiable de EV/EBITDA para comparar (la web da cifras LTM de agregadores que no coinciden con las de TIKR)."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA por debajo de ~270 $ (30 % sobre el valor base) y a A FAVOR por debajo de ~230 $. También si el flujo libre crece por encima del 12 % anual de forma sostenida, con servicios acelerando.",
+     "precio_que_pagaria": 230
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "37,1 (35,1 adelantado según Zacks; sector 15,4)",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "68,3 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": true
+    },
+    {
+     "que": "ROE (rentabilidad del capital)",
+     "valor": "142 %, inflado por recompras",
+     "explicacion": "lo que gana con el dinero de los accionistas",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "Crecimiento del BPA",
+     "valor": "+13,4 % al año (FY23-FY26); +20,4 % en FY26",
+     "explicacion": "si el beneficio crece",
+     "pide": "que crezca",
+     "quien": "Lynch",
+     "cumple": true
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "2,77",
+     "explicacion": "si el crecimiento compensa el precio",
+     "pide": "menos de 1",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Caja neta",
+     "valor": "56.824 M $ (136.935 de caja y valores frente a 80.111 de deuda)",
+     "explicacion": "cuánto depende de la deuda",
+     "pide": "caja neta o poca deuda",
+     "quien": "Taleb",
+     "cumple": true
+    },
+    {
+     "que": "Liquidez corriente",
+     "valor": "1,02",
+     "explicacion": "si cubre lo que vence en un año",
+     "pide": "más de 2",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "2,8 % (136.056 M $)",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "EV/EBIT",
+     "valor": "30,7",
+     "explicacion": "precio de toda la empresa, deuda incluida",
+     "pide": "menos de 8",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "39,73 $ (patrimonio reducido por recompras)",
+     "explicacion": "precio máximo a su manera",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "15,1 % al año del flujo libre durante 5 años (histórico ≈11 %)",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "228,30 $ (182,51 prudente, 284,86 optimista)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 182.51,
+    "base": 228.3,
+    "optimista": 284.86,
+    "margen_pct": -47.9,
+    "supuestos": "DCF del script: flujo libre del año fiscal 2026 de 136.056 M $, crecimiento de cinco años del 4 / 8 / 12 %, 2 % después, descuento del 8 % y caja neta de 56.824 M $; 14.532 M de acciones. Con 2,5 % final: 194,3 / 243,6 / 304,7 $ al 8 %, 237,2 / 299,3 / 376,3 $ al 7 % y 164,7 / 205,2 / 255,2 $ al 9 %.",
+    "crecimiento_que_descuenta_pct": 15.1
+   },
+   "gestor": {
+    "razonado": "Siete en contra, seis a la espera y ninguno a favor. Es un caso de precio, no de calidad: todos reconocen un negocio extraordinario (ROIC del 68 %, flujo libre de 136.056 M $ que supera al beneficio, caja neta de 56.824 M $ y un año récord con ingresos +15 % y BPA +20 %). Pero a 337,76 $ cotiza a 37 veces beneficio, con un PEG de 2,77 y una rentabilidad del flujo libre del 2,8 %. El precio descuenta un crecimiento de la caja del 15 % anual durante cinco años, más que el ≈11 % de FY23-FY26, y parte de un año alto por el ciclo del iPhone y las devoluciones de aranceles. Además, el crecimiento se frena en el 4T y la memoria cara presiona el margen. Convicción media: el veredicto depende de la valoración, y un buen ciclo de IA o de iPhone podría justificar más.",
+    "a_favor": [
+     "ROIC del 68 % y flujo libre de 136.056 M $ (103 % del beneficio).",
+     "Caja neta de 56.824 M $ y recompras de ≈86.000 M $ al año.",
+     "Año fiscal 2026 récord: ingresos +15,1 %, iPhone +21,2 %, servicios +13,0 % y BPA +20,4 %."
+    ],
+    "en_contra": [
+     "PER de 37,1, PEG de 2,77 y rentabilidad del flujo libre del 2,8 %.",
+     "El precio exige un 15,1 % anual de crecimiento de la caja frente al ≈11 % histórico; el valor base es 228 $.",
+     "El crecimiento se frena (4T +12 %, servicios previstos +8-9 %) y la memoria encarece los costes."
+    ],
+    "riesgos": [
+     "Margen bruto más bajo por el coste de la memoria.",
+     "Regulación de los pagos de Google por la búsqueda y de las comisiones de la App Store.",
+     "Base alta tras el ciclo del iPhone de FY26 y pérdida de cuota premium en China.",
+     "Que una corrección del sector tecnológico baje los múltiplos."
+    ],
+    "que_cambiaria": [
+     "Un precio de unos 160-230 $: ahí verían margen Pabrai (160 $), Paramés (183 $), Damodaran y Buffett (≈230 $).",
+     "Que la caja crezca más del 12 % anual de forma sostenida.",
+     "Que el margen bruto aguante por encima del 47 % pese a la memoria.",
+     "Un producto de IA que acelere las ventas sin depender del iPhone."
+    ],
+    "precio_orientativo": "Buffett y Damodaran entrarían hacia 230 $, Paramés hacia 183 $, Pabrai hacia 160 $ y Graham solo a unos 40 $. Según el análisis, la mayoría vería margen por debajo de unos 230 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "finales de 01-2027",
+      "que": "Resultados del 1T FY27 (trimestre de Navidad) y margen bruto con la memoria más cara (fecha por confirmar)"
+     },
+     {
+      "fecha": "06-2027",
+      "que": "WWDC: novedades de IA y software"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": 23.4,
+    "rentabilidad_5a_anual_pct": null,
+    "volatilidad_anual_pct": 24.8,
+    "peor_caida_5a_pct": -27.0,
+    "max_52": 360.83,
+    "min_52": 243.42
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: AAPL (18-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/AAPL/"
+  },
+  {
+   "nombre": "Apple 8-K: resultados del 4T FY26 (2-11-2026)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000024/a8-kex991q4202609262026.htm"
+  },
+  {
+   "nombre": "Apple Newsroom: resultados del 4T",
+   "enlace": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/"
+  },
+  {
+   "nombre": "MacRumors: resultados del 4T 2026",
+   "enlace": "https://www.macrumors.com/2026/11/02/apple-4q-2026-earnings/"
+  },
+  {
+   "nombre": "Motley Fool: acuerdo con Micron (18-12-2026)",
+   "enlace": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/"
+  },
+  {
+   "nombre": "Zacks: PER adelantado y precio objetivo (14-12-2026)",
+   "enlace": "https://www.zacks.com/stock/news/3045261/apple-rises-25-in-a-year-buy-sell-or-hold-the-aapl-stock?cid=CS-ZC-FT-analyst_blog%7Cmost_popular_stocks-3045261"
+  },
+  {
+   "nombre": "24/7 Wall St.: mínimo desde septiembre (17-12-2026)",
+   "enlace": "https://247wallst.com/investing/2026/12/17/apple-stock-sinks-to-its-lowest-since-september/"
+  },
+  {
+   "nombre": "MacTech: cuota premium del 65 % frente al 74 % de 2022",
+   "enlace": "https://www.mactech.com/2026/08/05/apples-premium-segment-share-declined-to-65-in-the-first-half-of-2026-from-74-in-the-first-half-of-2022/"
+  },
+  {
+   "nombre": "9to5Mac: acuerdo Google-Apple y apelación del DOJ",
+   "enlace": "https://9to5mac.com/2026/02/03/apple-search-deal-with-google-could-face-renewed-scrutiny-as-doj-appeals-antitrust-ruling/"
+  },
+  {
+   "nombre": "TIKR: PER adelantado de Microsoft y Alphabet (8-12-2026)",
+   "enlace": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027"
+  }
+ ]
+}
