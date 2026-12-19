@@ -1,0 +1,122 @@
+{
+ "ticker": "AAPL",
+ "nombre": "Apple Inc.",
+ "precio": 337.76,
+ "moneda": "USD",
+ "fecha_precio": "18-12-2026 21:00",
+ "ultimo_ejercicio": "2026-09-30",
+ "banco": false,
+ "descuento_pct": 8.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Precio de cierre del 18-12-2026 (Yahoo vía datos.py). Acciones en circulación 14.532 M (Yahoo); diluidas medias del 4T FY26 14.630 M (8-K). Año fiscal FY26 cerrado el 26-9-2026 (8-K del 2-11-2026): ingresos 478.834 M $, beneficio operativo 158.063 M $, beneficio neto 132.175 M $, BPA 8,98 $. Flujo libre 145.097 − 9.041 = 136.056 M $. Patrimonio 112.093 M $. Deuda 1.997 (papel comercial) + 9.906 + 68.208 = 80.111 M $; caja 36.305 + valores corrientes 20.417 + no corrientes 80.213 = 136.935 M $; caja neta 56.824 M $. Crecimiento de 5 años del 8 % (ingresos FY26 +15 %, BPA +20 %, con el ciclo de renovación del iPhone; prudente)."
+ ],
+ "capitalizacion": 4908415799840.0,
+ "per": 37.1,
+ "bpa": 9.095,
+ "p_vc": 43.79,
+ "vc_por_accion": 7.71,
+ "roe_pct": 142.3,
+ "roe_historico_pct": [
+  156.1,
+  164.6,
+  151.9,
+  117.9
+ ],
+ "roic_pct": 68.3,
+ "anos": [],
+ "crec_beneficio_anual_pct": 10.9,
+ "cambio_acciones_pct": -6.5,
+ "crec_bpa_anual_pct": 13.4,
+ "peg": 2.77,
+ "deuda_neta": -56824000000,
+ "deuda_sobre_patrimonio": 0.71,
+ "liquidez_corriente": 1.02,
+ "ncav_por_accion": -8.16,
+ "rentab_fcf_pct": 2.8,
+ "ev_ebit": 30.7,
+ "fcf_sobre_beneficio_pct": [
+  102.7,
+  116.1,
+  88.2,
+  102.9
+ ],
+ "rentab_dividendo_pct": 0.3,
+ "pay_out_pct": 11.9,
+ "recompras_pct": 1.8,
+ "numero_graham": 39.73,
+ "margen_graham_pct": -750.1,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 4.0,
+   "base": 8.0,
+   "optimista": 12.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 8.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 15.1,
+ "valor_por_accion": {
+  "prudente": 182.51,
+  "base": 228.3,
+  "optimista": 284.86
+ },
+ "margen_seguridad_pct": -47.9,
+ "precio_con_margen_30": 159.81,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 23.4,
+  "rentabilidad_3a_pct": 74.5,
+  "rentabilidad_3a_anual_pct": 20.4,
+  "volatilidad_anual_pct": 24.8,
+  "peor_caida_5a_pct": -27.0,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 02-01-2023"
+ },
+ "rango_52_semanas": [
+  243.42,
+  360.83
+ ],
+ "desde_maximo_52s_pct": -6.4,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 27466000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 42097000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 29578000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 29789000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 30711000000.0
+  }
+ ]
+}
