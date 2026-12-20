@@ -1,0 +1,418 @@
+{
+ "fecha": "20-12-2026",
+ "titulo": "LVMH ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "MC",
+   "nombre": "LVMH Moët Hennessy Louis Vuitton SE",
+   "bolsa": "Euronext París",
+   "sector": "Consumo de lujo",
+   "que_hace": "El mayor grupo de lujo del mundo: más de 75 marcas en moda y marroquinería (Louis Vuitton, Dior), vinos y espirituosos (Moët, Hennessy), perfumes y cosmética, relojes y joyería (Tiffany, Bulgari) y distribución selectiva (Sephora, DFS). Controlado por la familia Arnault.",
+   "precio": 368.05,
+   "moneda": "EUR",
+   "fecha_precio": "18-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "BAJA",
+   "frase": "Marcas únicas y deuda baja a un PER de 17, cerca de mínimos de diez años; pero el beneficio lleva tres años cayendo y la moda se hunde un 5 %: el precio es justo, no una ganga, y casi todos esperan a 280-340 €.",
+   "marcador": {
+    "a_favor": 0,
+    "a_la_espera": 10,
+    "en_contra": 3,
+    "nota": 35
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "A la manera de Graham: el precio, 368,05 €, supera en un 40 % el número de Graham (263,10 €). No hay margen de seguridad.",
+     "razones": [
+      "PER (precio entre beneficio por acción) de 16,8 frente al máximo de 15, y P/VC (precio entre valor contable) de 2,62 frente a 1,5. El producto es 44, el doble del tope de 22,5 (metricas-MC.json).",
+      "Liquidez corriente (activo a corto plazo entre deudas a corto plazo) de 1,58, por debajo de 2. El «net-net» (activo corriente menos todas las deudas) es negativo: −50,18 € por acción (metricas-MC.json).",
+      "Sí cumple dos criterios: beneficio positivo los 4 años (4 de 4) y dividendo de 13 € (3,5 %). Pero el beneficio cae un 8,2 % al año desde 2023 (ficha-MC.md)."
+     ],
+     "cambiaria": "Que el precio bajara a unos 263 € o menos (número de Graham), o que el beneficio por acción se recuperara lo bastante para que PER × P/VC bajara de 22,5.",
+     "precio_que_pagaria": 263.1,
+     "ticker": "MC"
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "A la manera de Buffett: marcas como Louis Vuitton son un foso enorme. Pero el ROE ha caído de 25,6 % a 16,1 % y el margen es solo del 8 %.",
+     "razones": [
+      "Foso: Louis Vuitton, Dior, Hennessy y Tiffany dan poder de precios. La familia Arnault tiene el 50,2 % del capital y el 66,4 % de los votos, y compró acciones en 2026 (Fortune, 28-7-2026; MarketScreener). ROE 25,6 / 24,9 / 18,6 / 16,1 % en 2022-2025, siempre por encima del 15 % pero a la baja (metricas-MC.json).",
+      "Cuentas sanas: deuda financiera neta de 8.245 M € (unas 0,5 veces el EBIT) y deuda sobre patrimonio de 0,53. Cuidado: la deuda neta no incluye los arrendamientos de tiendas, y el flujo libre de Yahoo tampoco los resta. El flujo operativo de LVMH fue de 4.100 M € en el 1S 2026, frente a un beneficio de 5.697 M € (ficha-MC.md).",
+      "Precio: 368,05 € frente a un valor base de 401,40 € (margen del 8,3 %) y 315,12 € en el caso prudente. Hoy el precio solo exige un 2,6 % anual de crecimiento, pero el beneficio lleva tres años cayendo (metricas-MC.json)."
+     ],
+     "cambiaria": "A favor si cotizara hacia 340 € (el valor base al 9 % de descuento, 340,6 €) con el beneficio estabilizado dos trimestres seguidos. En contra si el ROE bajara del 15 %.",
+     "precio_que_pagaria": 340,
+     "ticker": "MC"
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "A la manera de Munger: la calidad salta a la vista, pero con la moda a −5 % y el beneficio −28 % desde 2023, aún no compraría.",
+     "razones": [
+      "Qué la hundiría (1): el ciclo del lujo y la dependencia de China y EE. UU. La moda (≈46 % de las ventas) cayó un 5 % orgánico en el 3T 2026 frente al −1,7 % esperado, y la demanda en EE. UU. se enfría desde mediados de noviembre según Bernstein (ficha-MC.md).",
+      "Qué la hundiría (2): la rentabilidad se erosiona. El beneficio pasó de 15.174 M € en 2023 a 10.877 M € en 12 meses, el ROE bajó de 25,6 % a 16,1 % y el ROIC es del 13,3 % (metricas-MC.json). Y (3): una gobernanza con un solo centro de poder. Arnault, que puede seguir hasta los 85 años, dice que de la sucesión «se hablará en 7-8 años», y los inversores piden claridad (Fortune, La Libre, FashionUnited).",
+      "Precio: un 16,8 PER por un gran negocio no es ninguna locura, pero tampoco hay margen. El valor base es de 401,40 € y el caso prudente de 315,12 €, y el riesgo de aranceles y de coñac en China no está cuantificado (metricas-MC.json; ficha-MC.md)."
+     ],
+     "cambiaria": "A favor si el precio bajara hacia 315 € (caso prudente) o si la moda dejara de caer y el beneficio se estabilizara. En contra si el ROIC bajara del 10 %.",
+     "precio_que_pagaria": null,
+     "ticker": "MC"
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata donde nadie quiere mirar",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Hay miedo (−43,7 % desde máximos), pero la caja libre rinde 6,0 % y el EV/EBIT es 11,0: aún no es ganga.",
+     "razones": [
+      "Rentabilidad del flujo libre (caja que sobra tras invertir): 6,0 % con el flujo prudente de 10.877 M €, lejos del 10 % que pide. El dato de Yahoo (14.255 M €) daría ≈7,8 %, pero no resta alquileres (metricas-MC.json).",
+      "EV/EBIT 11,0 frente a 8 de territorio de ganga. Es optimista, porque la deuda neta (8.245 M €) no incluye arrendamientos de tiendas (ficha-MC.md).",
+      "Sentimiento: −41,7 % en un año, mínimos de 6 años (≈358 € el 16-12), Barclays rebaja el 14-12 y Bernstein baja objetivo a 390 €. Compra la familia Arnault (pasó del 50 % del capital el 19-02-2026, según aviso a la AMF) y no hay ventas de directivos. Deuda neta/EBIT ≈0,5 y recompras de solo 0,9 %."
+     ],
+     "cambiaria": "A favor si cotiza hacia 280 € (rentabilidad del flujo cerca del 8 % y EV/EBIT por debajo de 9), o si el beneficio de 2026 deja de caer. En contra si el flujo libre operativo tras alquileres se hunde.",
+     "precio_que_pagaria": null,
+     "ticker": "MC"
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "El peor caso se aguanta: deuda neta 0,5 veces el EBIT. Pero a 368 € el descuento es 8,3 %, no el 30-50 % que exijo.",
+     "razones": [
+      "Peor caso: sobrevive con holgura. Deuda neta 8.245 M € frente a un EBIT de 17.400 M €, liquidez corriente 1,58 y patrimonio de 69.694 M € (metricas-MC.json). Los arrendamientos son una deuda oculta aún sin cuantificar.",
+      "Descuento: DCF base 401,40 € (margen del 8,3 %), valor prudente 315,12 € (el precio está por encima) y precio con 30 % de margen 280,98 € (metricas-MC.json). Con tipo del 9 % el valor base baja a 340,6 €.",
+      "Negocio sencillo con marcas con poder de precios, pero el beneficio cae tres años seguidos (−28 % desde 2023) y la moda, ≈46 % de ventas, hizo −5 % orgánico en el 3T. El riesgo es de ciclo, no de supervivencia."
+     ],
+     "cambiaria": "Entraría hacia 280 € (30 % bajo el valor base) o a un precio menor si el beneficio de 2026 vuelve a bajar. Con un flujo de partida de 12.500 M € el valor base sería 464 € y el 30 % de margen quedaría en ≈325 €.",
+     "precio_que_pagaria": 281,
+     "ticker": "MC"
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente frente a precio, a 10 años",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Negocio sano y castigado, no de moda. Pero 368 € supera mi valor prudente de 315 €: espero un precio mejor.",
+     "razones": [
+      "Valor prudente (crecimiento 0 %, descuento 8 %) de 315,12 € frente a 368,05 € de precio: la acción cotiza un 17 % por encima (metricas-MC.json). El base, 401,40 €, solo da un 8,3 % de margen.",
+      "Está castigada, no de moda: −43,7 % desde máximos y −12,5 % anual en 5 años. Cotiza a ≈16 veces el beneficio esperado, cerca de su nivel más bajo en más de diez años (Reuters vía Admiral Markets). El PER trasladado es 16,8.",
+      "A 10 años es plausible que siga igual o mejor: Louis Vuitton y Dior, deuda baja (deuda/patrimonio 0,53) y dividendo de 13 € (3,5 %). Preocupan el ciclo a la baja, las divisas (≈−5 puntos en ventas) y la sucesión de Bernard Arnault, sin contrastar."
+     ],
+     "cambiaria": "Entraría por debajo de ≈315 € (valor prudente), o antes si el beneficio se estabiliza y el flujo libre tras alquileres confirma los 10.877 M €.",
+     "precio_que_pagaria": 315,
+     "ticker": "MC"
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Es una cíclica: con el beneficio cayendo un 8 % al año, un PER de 16,8 no dice nada hasta ver el suelo del ciclo.",
+     "razones": [
+      "Categoría: cíclica del lujo, no de crecimiento rápido. El beneficio bajó de 15.174 M € (2023) a 10.878 M € (2025), un −28 %, y el BPA cae un 8,0 % al año (metricas-MC.json).",
+      "El PEG (PER entre crecimiento) no se puede calcular con crecimiento negativo. El PER es 16,8 con un BPA de 21,91 € (metricas-MC.json). Sin beneficio al alza no hay ganga a la manera de Lynch.",
+      "Balance sólido: deuda neta de 8.245 M € frente a un EBIT de 17.400 M € (≈0,5 veces) y dividendo del 3,5 %. Pero en moda, el 46 % de las ventas, el 3T fue −5 % orgánico y las ventas del grupo solo +2 % orgánico en 9 meses (ficha-MC.md, notas de LVMH)."
+     ],
+     "cambiaria": "A FAVOR si el beneficio de 12 meses deja de bajar (moda otra vez en positivo en 2027) con el PER en 16-17. EN CONTRA si el beneficio de 2026 cae otra vez y el precio no baja.",
+     "precio_que_pagaria": null,
+     "ticker": "MC"
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad a muy largo plazo",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Marcas excepcionales y mercado amplio, pero margen operativo en retroceso y sin datos para completar mis 15 puntos: no basta para entrar.",
+     "razones": [
+      "A favor: 75 marcas en 5 divisiones y relojes y joyería +8 % orgánico, vinos +5 % y distribución +6 % en 9 meses. El resultado operativo recurrente del 1S fue de 8.691 M €, con un margen del 22,5 % (ficha-MC.md, notas de LVMH).",
+      "En contra: los márgenes no mejoran. El EBIT bajó de 22.781 M € (2023) a 17.668 M € (2025) y el resultado operativo del 1S 2026 cayó un 4 % (ficha-MC.md). El ROIC es del 13,3 % y el ROE bajó del 25,6 % al 16,1 % en cuatro años (metricas-MC.json).",
+      "Puntos sin dato: gasto en I+D, opiniones de clientes y empleados (scuttlebutt) y calidad de la sucesión. La ficha solo apunta dudas sobre Bernard Arnault, «no contrastado». Solo se sostienen unos 7-8 de 15 puntos, por debajo de los 10 que pide su método. No hice búsquedas adicionales."
+     ],
+     "cambiaria": "A FAVOR si se confirman 10 de 15 puntos: sucesión clara, márgenes estabilizados y buenas opiniones de clientes y empleados. EN CONTRA si el margen operativo del grupo baja de 20 %.",
+     "precio_que_pagaria": null,
+     "ticker": "MC"
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "Lujo tradicional sin disrupción: ventas +2 % orgánico en 9 meses, lejos del 15 % que pido. No es mi tipo de curva.",
+     "razones": [
+      "Crecimiento: ventas de 57.148 M € en 9 meses, −2 % reportado y +2 % orgánico. Las divisas restaron ≈5 puntos (ficha-MC.md, nota del 3T del 12-10-2026). El umbral del método es el 15 %.",
+      "No hay disrupción ni efecto de red: el negocio vive de marcas y tiendas. Moda cayó un 5 % orgánico en el 3T por China y EE. UU. se enfría desde mediados de noviembre (Bernstein, 17-12, citado en la ficha).",
+      "Márgenes sin mejora con la escala: resultado operativo recurrente −4 % en el 1S 2026 con ventas planas (ficha-MC.md). No cumple «márgenes que mejoran al crecer»."
+     ],
+     "cambiaria": "Solo cambiaria si LVMH mostrara un negocio digital o de plataforma con crecimiento por encima del 15 % y márgenes en alza. Hoy no hay dato de eso.",
+     "precio_que_pagaria": null,
+     "ticker": "MC"
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "A la manera de Druckenmiller: moda −5 % en el 3T, peor que el −1,7 % esperado, y el precio aún da por hecho un 2,6 % de crecimiento anual.",
+     "razones": [
+      "La tendencia se frena. Ventas orgánicas +2 % en el 1S y +1 % en el 3T 2026; la moda pasa de −1 % en el 1S a −5 % en el 3T, frente a un consenso de ≈−1,7 %. El resultado operativo recurrente del 1S cayó un 4 % (notas de LVMH del 27-7 y el 12-10-2026; The Impression).",
+      "El precio aún cree en crecimiento. Descuenta un 2,6 % anual del flujo (DCF al revés, metricas-MC.json) con PER 16,8, mientras el beneficio cae un −8,2 % al año en 2022-2025 y el de 2026 podría bajar otra vez (avisos de la ficha).",
+      "El entorno empeora. Barclays rebaja la recomendación (14-12), Bernstein recorta su precio objetivo de 480 a 390 € y dice que la demanda de EE. UU. se enfría desde mediados de noviembre (17-12). La acción cotiza cerca de mínimos de seis años, a unas 16 veces el beneficio esperado (Reuters vía Admiral Markets). La asimetría no es clara: el valor base del DCF de 401 € deja solo un 8,3 % de margen, y la caída hasta el valor prudente de 315 € sería del −14 %."
+     ],
+     "cambiaria": "A LA ESPERA si la moda orgánica vuelve a cero o positivo en el 4T (resultados de enero-febrero de 2027) o si el precio baja a unos 315 € (valor prudente con crecimiento 0 %). A FAVOR si el 4T muestra aceleración y las previsiones de 2027 dejan de bajar.",
+     "precio_que_pagaria": null,
+     "ticker": "MC"
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible, dominante y con palanca",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Negocio dominante y rentable al 6,0 % de caja libre, pero tres años de beneficio a la baja y sin palanca clara.",
+     "razones": [
+      "Sencilla y dominante: sí. Se explica en una frase (marcas de lujo que fijan precio) y tiene ROIC del 13,3 % y margen operativo recurrente del 22,5 % en el 1S 2026. Predecible: ahora menos. Beneficio de 15.174 M € (2023) a 10.877 M €, y el consenso esperaba moda −1,7 % frente al −5 % real en el 3T (The Impression, Fashion Trend Wire).",
+      "Caja: la rentabilidad del flujo libre es del 6,0 % partiendo del beneficio, que es prudente. Yahoo da 14.255 M €, pero no resta alquileres de tiendas; el flujo libre operativo de LVMH fue de 4.100 M € en el 1S 2026. El balance es sano: deuda neta 8.245 M €, ≈0,5 veces el EBIT, antes de arrendamientos.",
+      "Palanca: débil. Las recompras son del 0,9 % al año (metricas-MC.json) y su programa de 1.000 M € acabó en 2025 (LVMH, 28-11-2025). La familia Arnault controla ≈50 % del capital (La Libre, Drinks Business, feb 2026), así que un cambio de gestión forzado desde fuera no es realista. La reestructuración de holdings (Agache SCA, Business Standard con base en Bloomberg, sept 2026) es de una sola fuente: sin confirmar y no cuenta para el voto. Moët Hennessy, con tres años de ventas a la baja, podría ser una pieza que reordenar, pero sin plan anunciado.",
+      "Riesgos que no controla: China (moda), EE. UU. enfriándose desde mediados de noviembre (Bernstein, 17-12-2026), divisas (−5 puntos en ventas), aranceles y sucesión de Bernard Arnault."
+     ],
+     "cambiaria": "A FAVOR si el precio cae por debajo de ≈340 € (flujo libre sobre el 6,5-7 %) con un 4T que muestre estabilización, o si LVMH anuncia una recompra grande o un plan para Moët Hennessy confirmado en fuente oficial.",
+     "precio_que_pagaria": null,
+     "ticker": "MC"
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Que el golpe no te mate",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Taleb: el balance aguanta (deuda neta 8.245 M €), pero un 46 % de ventas en moda y la caída de China son un riesgo concentrado.",
+     "razones": [
+      "Balance robusto: deuda neta de 8.245 M € (30-6-2026), unas 0,5 veces el EBIT, y deuda sobre patrimonio de 0,53 (ficha y metricas-MC.json). Los arrendamientos de tiendas no están en esa cifra, así que la deuda real es mayor y no está cuantificada («sin dato»).",
+      "Fragilidades que sí se ven: la moda pesa ≈46 % de las ventas y cayó −5 % orgánico en el 3T 2026 por China; EE. UU. se enfría desde noviembre; divisas −5 puntos; aranceles y coñac en China sin cuantificar (ficha, notas de LVMH del 12-10-2026 y Bernstein/Admiral Markets del 17-12-2026).",
+      "Historia de golpes: volatilidad anual del 27,8 % y peor caída del −59,2 % (16-04-2023 a 13-12-2026), todavía sin recuperar. El beneficio lleva tres años cayendo, un −28 % desde el máximo de 2023 (Yahoo vía metricas-MC.json). El negocio sufre con el ciclo del lujo, pero no se rompe: sigue ganando 10.877 M €. Es robusta, no antifrágil.",
+      "Los que deciden se juegan su dinero: la familia Arnault controla el grupo. Resta la duda sobre la sucesión de Bernard Arnault, sin contrastar en este análisis."
+     ],
+     "cambiaria": "A FAVOR si el peso de la moda baja o se estabiliza (moda orgánica ≥ 0 %) y se cuantifican los arrendamientos y los aranceles sin sorpresas. EN CONTRA si la deuda neta sube o el beneficio de 2026 cae con fuerza (por debajo de unos 9.500 M €).",
+     "precio_que_pagaria": null,
+     "ticker": "MC"
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "Historia y números (DCF)",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "A 368 € el precio ya descuenta un 2,6 % anual de crecimiento; el valor base es 401 €, pero con un 9 % de descuento baja a 341 €.",
+     "razones": [
+      "Historia en dos frases: LVMH es el mayor grupo de lujo (más de 75 marcas, moda ≈46 % de las ventas) y su beneficio lleva tres años bajando, de 15.174 M € en 2023 a 10.877 M € en 12 meses (ficha-MC.md, Yahoo y nota del 1S 2026). El precio supone que el ciclo toca fondo y el flujo vuelve a crecer.",
+      "Los tres valores del DCF (flujos descontados, 8 %, partiendo de 10.877 M €): 315,12 / 401,40 / 508,56 € con crecimiento del 0 / 4 / 8 % (metricas-MC.json). Margen de seguridad del base: 8,3 %, escaso. Con un 9 % de descuento, 268,6 / 340,6 / 429,8 €: el precio queda por encima del valor base.",
+      "¿Es creíble el 2,6 % anual que descuenta el precio? Parece razonable, no exigente: está por debajo del 4 % de crecimiento de 5 años (supuesto del base) y de las ventas orgánicas de 2026 (+2 % en 9 meses). Pero el beneficio y el BPA caen un 8 % al año en 2022-2025 y la moda hizo −5 % orgánico en el 3T. Es un 2,6 % posible, aún sin visibilidad. El supuesto del base (4 %) no está respaldado por los datos recientes.",
+      "Comprobación con múltiplos: PER 16,8 y EV/EBIT 11,0 (metricas-MC.json); Reuters, citado por Admiral Markets, lo sitúa en unas 16 veces el beneficio esperado, cerca de su mínimo de más de diez años. EV/EBITDA propio: sin dato (no está en los archivos). El EV/EBIT sale más bajo de lo real porque la deuda neta (8.245 M €) no incluye arrendamientos de tiendas.",
+      "Rivales (búsqueda, fuentes no coincidentes): Hermès cotiza muy por encima, con PER de 38-44 y EV/EBITDA de 21-22 según Alphaspread y Affärsvärlden. Kering y Richemont: sin dato fiable (las cifras encontradas se contradicen: Richemont va de 7,6 a 16,9 veces EBITDA). El descuento de LVMH frente a Hermès es grande, pero Hermès tiene más margen y crecimiento, y no sirve para decir que LVMH está barata."
+     ],
+     "cambiaria": "A FAVOR por debajo de ≈340 € (valor base al 9 %, margen real) o si el 4T/1T muestran moda en positivo y el beneficio deja de caer; EN CONTRA si el beneficio de 2026 baja de nuevo y el crecimiento necesario para justificar el precio supera el 4 %.",
+     "precio_que_pagaria": 340,
+     "ticker": "MC"
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "16,8 (≈16 sobre el beneficio esperado, cerca de su mínimo en más de diez años)",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROE (rentabilidad del capital)",
+     "valor": "16,1 % (25,6 % en 2022), a la baja",
+     "explicacion": "lo que gana con el dinero de los accionistas",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "13,3 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento del beneficio",
+     "valor": "−8,2 % al año (2022-2025); ventas orgánicas +2 % en 9 meses de 2026",
+     "explicacion": "si el beneficio crece",
+     "pide": "que crezca",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Moda y marroquinería (3T 2026)",
+     "valor": "−5 % orgánico (consenso ≈−1,7 %)",
+     "explicacion": "si el negocio principal crece",
+     "pide": "que crezca",
+     "quien": "Druckenmiller",
+     "cumple": false
+    },
+    {
+     "que": "Deuda neta",
+     "valor": "8.245 M € (≈0,5 veces el EBIT), sin arrendamientos",
+     "explicacion": "cuánto depende de la deuda",
+     "pide": "menos de 2 veces el EBIT",
+     "quien": "Taleb",
+     "cumple": true
+    },
+    {
+     "que": "Liquidez corriente",
+     "valor": "1,58",
+     "explicacion": "si cubre lo que vence en un año",
+     "pide": "más de 2",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "6,0 % (flujo de partida igual al beneficio)",
+     "explicacion": "caja libre por cada 100 € invertidos",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Dividendo",
+     "valor": "13 € (3,5 %); reparte el 59 % del beneficio",
+     "explicacion": "si la caja cubre lo que reparte",
+     "pide": "cubierto por el flujo libre",
+     "quien": "Ackman",
+     "cumple": true
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "263,10 €",
+     "explicacion": "precio máximo a su manera",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "2,6 % al año del flujo",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": true
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "401,40 € al 8 % (340,6 € al 9 %)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": true
+    }
+   ],
+   "valor": {
+    "prudente": 315.12,
+    "base": 401.4,
+    "optimista": 508.56,
+    "margen_pct": 8.3,
+    "supuestos": "DCF del script con un flujo de partida igual al beneficio de 12 meses (10.877 M €), porque el flujo libre de Yahoo (14.255 M €) no resta los alquileres de tiendas. Crecimiento de cinco años del 0 / 4 / 8 %, 2 % después, descuento del 8 % y deuda financiera neta de 8.245 M € (sin arrendamientos); 496,4 M de acciones. Al 9 %: 268,6 / 340,6 / 429,8 €. Con un flujo de 12.500 M €: 364,6 / 463,8 / 586,9 € al 8 %.",
+    "crecimiento_que_descuenta_pct": 2.6
+   },
+   "gestor": {
+    "razonado": "Diez a la espera, tres en contra (Graham, Wood y Druckenmiller) y ninguno a favor. Es la acción más barata de las grandes de calidad analizadas: PER de 16,8, cerca de su mínimo en más de diez años, deuda neta de solo 0,5 veces el EBIT, dividendo del 3,5 % y un precio que solo descuenta un 2,6 % de crecimiento anual. El valor base (401 €) está un 8 % por encima del precio. Pero el ciclo del lujo sigue a la baja: el beneficio cae tres años seguidos (−28 % desde 2023), la moda hizo −5 % orgánico en el 3T frente al −1,7 % esperado, China está débil, EE. UU. se enfría desde noviembre y los analistas rebajan. Con un descuento del 9 % el valor base cae a 341 €, por debajo del precio. Casi todos quieren un margen mayor o ver el suelo del ciclo. Convicción baja: la distancia entre precio y valor es pequeña en ambos sentidos.",
+    "a_favor": [
+     "Marcas con poder de precios (Louis Vuitton, Dior, Tiffany) y margen operativo del 22,5 % en el 1S 2026.",
+     "PER de 16,8, cerca de su mínimo en más de diez años; el precio solo descuenta un 2,6 % de crecimiento anual.",
+     "Deuda neta de 8.245 M € (≈0,5 veces el EBIT), dividendo del 3,5 % y la familia Arnault comprando hasta superar el 50 %."
+    ],
+    "en_contra": [
+     "Beneficio a la baja tres años seguidos (−28 % desde 2023) y BPA −8 % al año.",
+     "Moda y marroquinería (≈46 % de las ventas) −5 % orgánico en el 3T, peor de lo esperado, por China.",
+     "Margen de seguridad de solo el 8 %; al 9 % de descuento el valor base (341 €) queda por debajo del precio."
+    ],
+    "riesgos": [
+     "Que el beneficio de 2026 caiga por cuarto año y la demanda de EE. UU. siga enfriándose.",
+     "Divisas (≈−5 puntos en ventas), aranceles en EE. UU. y coñac en China.",
+     "Arrendamientos de tiendas fuera de la deuda neta: el endeudamiento real es mayor.",
+     "Sucesión de Bernard Arnault sin plan anunciado."
+    ],
+    "que_cambiaria": [
+     "Un precio de unos 280-340 €: ahí verían margen Pabrai (281 €), Burry (≈280 €), Paramés (315 €), Buffett y Damodaran (≈340 €).",
+     "Que la moda vuelva a crecimiento orgánico en el 4T 2026 o el 1T 2027.",
+     "Que el beneficio de 12 meses deje de bajar.",
+     "Una recompra grande o un plan para Moët Hennessy, confirmados por la empresa."
+    ],
+    "precio_orientativo": "Buffett y Damodaran entrarían hacia 340 €, Paramés hacia 315 €, Pabrai y Burry hacia 280 € y Graham a 263 €. Según el análisis, la mayoría vería margen por debajo de unos 315-340 €. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "finales de 01-2027",
+      "que": "Resultados anuales de 2026: ventas del 4T, beneficio y dividendo (fecha por confirmar)"
+     },
+     {
+      "fecha": "04-2027",
+      "que": "Ventas del 1T 2027: si la moda vuelve a crecer"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -41.7,
+    "rentabilidad_5a_anual_pct": -12.5,
+    "volatilidad_anual_pct": 27.8,
+    "peor_caida_5a_pct": -59.2,
+    "max_52": 654.3,
+    "min_52": 357.15
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: MC.PA (18-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/MC.PA/"
+  },
+  {
+   "nombre": "LVMH: resultados del 1S 2026 (27-7-2026)",
+   "enlace": "https://www.lvmh.com/en/publications/accelerating-growth-in-the-second-quarter---solid-first-half-results"
+  },
+  {
+   "nombre": "GlobeNewswire: resultados del 1S 2026",
+   "enlace": "https://www.globenewswire.com/news-release/2026/07/27/3333733/0/en/lvmh-accelerating-growth-in-the-second-quarter-solid-first-half-results.html"
+  },
+  {
+   "nombre": "LVMH: ventas del 3T 2026 (12-10-2026)",
+   "enlace": "https://www.lvmh.com/en/publications/continued-growth-in-the-third-quarter-of-2026"
+  },
+  {
+   "nombre": "The Impression: resultados del 3T 2026",
+   "enlace": "https://theimpression.com/lvmh-q3-2026-results/"
+  },
+  {
+   "nombre": "Admiral Markets: lujo en mínimos de cuatro años (Reuters, Bernstein)",
+   "enlace": "https://admiralmarkets.com/analytics/traders-blog/luxury-stocks-four-year-low-lvmh-kering-hermes"
+  },
+  {
+   "nombre": "ad-hoc-news: rebaja de Barclays (14-12-2026)",
+   "enlace": "https://www.ad-hoc-news.de/boerse/news/corporate-news/lvmh-stock-barclays-downgrades-luxury-leader-amid-2027-risks/70689197"
+  },
+  {
+   "nombre": "Ideal Investisseur: mínimo de seis años",
+   "enlace": "https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-briefly-fall-below-their-eur381-95-support-before-recovering/31655.html"
+  },
+  {
+   "nombre": "Fortune: sucesión de Arnault (28-7-2026)",
+   "enlace": "https://fortune.com/2026/07/28/bernard-arnault-succession-lvmh-earnings-children-denies-family-rift"
+  },
+  {
+   "nombre": "La Libre: la familia Arnault supera el 50 % del capital",
+   "enlace": "https://www.lalibre.be/economie/entreprises-startup/2026/02/24/la-famille-arnault-detient-desormais-plus-de-50-du-capital-lvmh-MEV3FIQR7FDMJPXYEBNPNVFZGE/"
+  }
+ ]
+}
