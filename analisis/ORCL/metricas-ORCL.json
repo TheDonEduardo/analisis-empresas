@@ -1,0 +1,126 @@
+{
+ "ticker": "ORCL",
+ "nombre": "Oracle Corporation",
+ "precio": 117.587,
+ "moneda": "USD",
+ "fecha_precio": "22-12-2026 20:41",
+ "ultimo_ejercicio": "2026-05-31",
+ "banco": false,
+ "descuento_pct": 11.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Doce meses a 30-11-2026 = FY26 − 6 meses de FY26 + 6 meses de FY27 (10-Q del 15-12-2026 y nota del 14-12-2026). Precio intradía del 22-12-2026. Acciones: 3.150 M diluidas, las que usa la empresa para el 3T FY27. Beneficio para accionistas comunes 17.477 M $. Resultado operativo antes de reestructuración 27.433 M $; EBITDA 40.552 M $. ATENCIÓN: el flujo libre real de 12 meses es de −43.171 M $ (operativo 51.281, con al menos 11.867 de anticipos de clientes; inversión 94.452). Como punto de partida del DCF se usa el resultado operativo menos un 20 % de impuestos (21.946 M $), antes de intereses porque la deuda se resta aparte: supone que la inversión acabará pareciéndose a la amortización y es optimista. Por eso la «rentabilidad por flujo libre» del script no es real. Deuda neta 115.582 M $ = deuda 134.851 + arrendamientos financieros 10.515 + preferentes 4.954 − caja e inversiones 34.738; no incluye arrendamientos operativos (42.488) ni los firmados sin empezar (263.000). Patrimonio de los accionistas comunes, sin preferentes. Crecimiento del 15 % y descuento del 11 %: supuestos propios."
+ ],
+ "capitalizacion": 370399050000.0,
+ "per": 21.2,
+ "bpa": 5.548,
+ "p_vc": 4.86,
+ "vc_por_accion": 24.22,
+ "roe_pct": 54.0,
+ "roe_historico_pct": [
+  792.5,
+  120.3,
+  60.8,
+  40.0
+ ],
+ "roic_pct": 14.3,
+ "anos": [],
+ "crec_beneficio_anual_pct": 25.9,
+ "cambio_acciones_pct": 6.2,
+ "crec_bpa_anual_pct": 23.5,
+ "peg": 0.9,
+ "deuda_neta": 115582000000,
+ "deuda_sobre_patrimonio": 2.05,
+ "deuda_neta_ebitda": 2.85,
+ "liquidez_corriente": 1.12,
+ "ncav_por_accion": -54.65,
+ "rentab_fcf_pct": 5.9,
+ "ev_ebit": 17.7,
+ "ev_ebitda": 12.0,
+ "fcf_sobre_beneficio_pct": [
+  99.6,
+  112.8,
+  -3.2,
+  -139.5
+ ],
+ "rentab_dividendo_pct": 1.7,
+ "pay_out_pct": 34.1,
+ "recompras_pct": 0.1,
+ "numero_graham": 54.98,
+ "margen_graham_pct": -113.9,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 11.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 14.7,
+ "valor_por_accion": {
+  "prudente": 90.7,
+  "base": 120.39,
+  "optimista": 156.51
+ },
+ "margen_seguridad_pct": 2.3,
+ "precio_con_margen_30": 84.27,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -40.6,
+  "rentabilidad_3a_pct": 10.7,
+  "rentabilidad_3a_anual_pct": 3.5,
+  "rentabilidad_5a_pct": 31.1,
+  "rentabilidad_5a_anual_pct": 5.6,
+  "volatilidad_anual_pct": 66.9,
+  "peor_caida_5a_pct": -68.5,
+  "peor_caida_5a_desde_hasta": "15-09-2025 → 07-12-2026"
+ },
+ "rango_52_semanas": [
+  92.27,
+  250.25
+ ],
+ "desde_maximo_52s_pct": -53.0,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-08-31",
+   "valor": 2927000000.0
+  },
+  {
+   "fecha": "2025-11-30",
+   "valor": 6135000000.0
+  },
+  {
+   "fecha": "2026-02-28",
+   "valor": 3699000000.0
+  },
+  {
+   "fecha": "2026-05-31",
+   "valor": 4223000000.0
+  },
+  {
+   "fecha": "2026-08-31",
+   "valor": 4679000000.0
+  }
+ ]
+}
