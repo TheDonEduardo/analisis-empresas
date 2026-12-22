@@ -1,0 +1,126 @@
+{
+ "ticker": "AVGO",
+ "nombre": "Broadcom Inc.",
+ "precio": 388.59,
+ "moneda": "USD",
+ "fecha_precio": "22-12-2026 20:35",
+ "ultimo_ejercicio": "2025-10-31",
+ "banco": false,
+ "descuento_pct": 10.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Ejercicio FY26 (cierre 1-11-2026), nota oficial del 9-12-2026 y 10-K del 16-12-2026; Yahoo aún no lo recoge. Precio intradía del 22-12-2026 (Yahoo vía datos.py). Acciones diluidas del 4T: 4.882 M. Flujo libre real 45.281 M $ (operativo 47.239 menos inversión 1.958); no resta la paga en acciones (8.328 M $). EBITDA = resultado operativo + amortización de intangibles (7.948 M $), sin la depreciación, que la nota no da: queda algo corto. Deuda 57.223 M $ menos caja 28.624 M $. No incluye los avales a clientes (1.500 M $ hoy, ≈50.000 M $ previstos a cierre de FY27). Crecimiento del 20 % anual a 5 años: supuesto propio, por debajo de lo que esperan los analistas (BPA ajustado de 11,72 $ en FY26 a ≈30,70 $ en FY28) porque el gasto en IA es cíclico y está concentrado."
+ ],
+ "capitalizacion": 1897096380000.0,
+ "per": 41.7,
+ "bpa": 9.313,
+ "p_vc": 16.86,
+ "vc_por_accion": 23.04,
+ "roe_pct": 31.0,
+ "roe_historico_pct": [
+  49.4,
+  58.7,
+  8.7,
+  28.4
+ ],
+ "roic_pct": 27.8,
+ "anos": [],
+ "crec_beneficio_anual_pct": 27.3,
+ "cambio_acciones_pct": 13.4,
+ "crec_bpa_anual_pct": 22.0,
+ "peg": 1.89,
+ "deuda_neta": 28599000000,
+ "deuda_sobre_patrimonio": 0.58,
+ "deuda_neta_ebitda": 0.46,
+ "liquidez_corriente": 1.71,
+ "ncav_por_accion": -11.93,
+ "rentab_fcf_pct": 2.4,
+ "ev_ebit": 35.2,
+ "ev_ebitda": 30.7,
+ "fcf_sobre_beneficio_pct": [
+  145.3,
+  125.2,
+  329.3,
+  116.4
+ ],
+ "rentab_dividendo_pct": 0.7,
+ "pay_out_pct": 48.2,
+ "recompras_pct": 0.3,
+ "numero_graham": 69.48,
+ "margen_graham_pct": -459.3,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 16.0,
+   "base": 20.0,
+   "optimista": 24.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 10.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 24.6,
+ "valor_por_accion": {
+  "prudente": 245.93,
+  "base": 304.73,
+  "optimista": 376.03
+ },
+ "margen_seguridad_pct": -27.5,
+ "precio_con_margen_30": 213.31,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 10.4,
+  "rentabilidad_3a_pct": 246.3,
+  "rentabilidad_3a_anual_pct": 51.3,
+  "rentabilidad_5a_pct": 484.5,
+  "rentabilidad_5a_anual_pct": 42.4,
+  "volatilidad_anual_pct": 48.9,
+  "peor_caida_5a_pct": -40.2,
+  "peor_caida_5a_desde_hasta": "20-01-2025 → 31-03-2025"
+ },
+ "rango_52_semanas": [
+  278.0,
+  495.0
+ ],
+ "desde_maximo_52s_pct": -21.5,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-07-31",
+   "valor": 4140000000.0
+  },
+  {
+   "fecha": "2025-10-31",
+   "valor": 8518000000.0
+  },
+  {
+   "fecha": "2026-01-31",
+   "valor": 7349000000.0
+  },
+  {
+   "fecha": "2026-04-30",
+   "valor": 9310000000.0
+  },
+  {
+   "fecha": "2026-07-31",
+   "valor": 13088000000.0
+  }
+ ]
+}
