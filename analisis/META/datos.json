@@ -220,7 +220,7 @@
    "metricas_clave": [
     {
      "que": "PER (años de beneficio)",
-     "valor": "24,8 (beneficio normalizado: 75.000 M $)",
+     "valor": "24,8",
      "explicacion": "cuántos años de beneficio pagas",
      "pide": "menos de 15",
      "quien": "Graham",
@@ -228,7 +228,7 @@
     },
     {
      "que": "ROE (rentabilidad del capital)",
-     "valor": "30,2 % (entre 18,5 y 34,1 % en 2022-2025)",
+     "valor": "30,2 %",
      "explicacion": "lo que gana con el dinero de los accionistas",
      "pide": "más del 15 %",
      "quien": "Buffett",
@@ -244,15 +244,15 @@
     },
     {
      "que": "Crecimiento de los ingresos",
-     "valor": "+26 % en el 3T 2026; +29 % en 9 meses",
+     "valor": "+26 % (3T 2026)",
      "explicacion": "si el negocio crece",
      "pide": "más del 25 %",
      "quien": "Wood",
      "cumple": true
     },
     {
-     "que": "Margen operativo (3T 2026)",
-     "valor": "20 %; ≈35 % sin el cargo legal (40 % un año antes)",
+     "que": "Margen operativo sin cargo legal",
+     "valor": "≈35 % (antes 40 %)",
      "explicacion": "lo que queda de cada venta",
      "pide": "que se mantenga o suba",
      "quien": "Fisher",
@@ -260,7 +260,7 @@
     },
     {
      "que": "PEG (PER entre crecimiento)",
-     "valor": "1,7-2,5 con un crecimiento del 10-15 %",
+     "valor": "1,7-2,5",
      "explicacion": "si pagas de más por crecer",
      "pide": "menos de 1",
      "quien": "Lynch",
@@ -268,7 +268,7 @@
     },
     {
      "que": "Rentabilidad del flujo libre real",
-     "valor": "1,5 % (28.649 M $ en 12 meses)",
+     "valor": "1,5 %",
      "explicacion": "caja libre por cada 100 $ invertidos",
      "pide": "más del 10 %",
      "quien": "Burry",
@@ -276,7 +276,7 @@
     },
     {
      "que": "Inversión frente a amortización",
-     "valor": "104.438 M $: 4,3 veces la amortización",
+     "valor": "4,3 veces",
      "explicacion": "cuánta caja exige crecer",
      "pide": "que sobre caja",
      "quien": "Ackman",
@@ -284,7 +284,7 @@
     },
     {
      "que": "Deuda neta",
-     "valor": "1.220 M $ (32.393 M $ con arrendamientos operativos)",
+     "valor": "1.220 M $",
      "explicacion": "cuánto depende de la deuda",
      "pide": "poca",
      "quien": "Pabrai",
@@ -292,7 +292,7 @@
     },
     {
      "que": "Compromisos fuera de balance",
-     "valor": "≈454.520 M $ en compras y ≈355.730 M $ en arrendamientos por empezar",
+     "valor": "≈810.000 M $",
      "explicacion": "lo que ya ha prometido pagar",
      "pide": "pocos",
      "quien": "Taleb",
@@ -308,7 +308,7 @@
     },
     {
      "que": "Crecimiento que descuenta el precio",
-     "valor": "11,6 % al año del beneficio",
+     "valor": "11,6 % al año",
      "explicacion": "lo que el precio da por hecho",
      "pide": "menos de lo que se espera",
      "quien": "Damodaran",
@@ -316,7 +316,7 @@
     },
     {
      "que": "Valor base (Damodaran)",
-     "valor": "662,77 $ (252,90 $ con el flujo libre real)",
+     "valor": "662,77 $",
      "explicacion": "lo que vale con supuestos a la vista",
      "pide": "por encima del precio",
      "quien": "Damodaran",
