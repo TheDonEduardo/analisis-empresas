@@ -1,0 +1,124 @@
+{
+ "ticker": "MSFT",
+ "nombre": "Microsoft Corporation",
+ "precio": 457.41,
+ "moneda": "USD",
+ "fecha_precio": "22-12-2026 14:36",
+ "ultimo_ejercicio": "2026-06-30",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Precio intradía del 22-12-2026 (Yahoo vía datos.py). Acciones diluidas del 1T FY27: 7.446 M (nota oficial). Beneficio contable de 12 meses a 30-9-2026: 142.631 M $, con ganancias de la participación en OpenAI; se usa el resultado operativo de 12 meses (163.191 M $) menos un impuesto del 20 % (tipo del 1T FY27: 20,3 %) ≈ 130.500 M $. Flujo libre real de 12 meses: 59.957 M $. El DCF usa como flujo «de dueño» el beneficio normalizado, igual que en Google y Meta: supone que la inversión acabará pareciéndose a la amortización y por eso es optimista. Deuda 4.391 + 31.090 = 35.481 M $; arrendamientos financieros ≈71.000 M $ (fuente secundaria que cita el 10-Q); caja e inversiones 64.509 M $; deuda neta 41.972 M $ (caja neta de 29.028 M $ sin arrendamientos). No se suma valor por la participación en OpenAI. Crecimiento del 10 %, el mismo que en Google y Meta: el resultado operativo sube un 21 % en el 1T FY27, pero la amortización también se acelera."
+ ],
+ "capitalizacion": 3405874860000.0,
+ "per": 26.1,
+ "bpa": 17.526,
+ "p_vc": 7.24,
+ "vc_por_accion": 63.19,
+ "roe_pct": 34.0,
+ "roe_historico_pct": [
+  35.1,
+  32.8,
+  29.6,
+  30.2
+ ],
+ "roic_pct": 27.3,
+ "anos": [],
+ "crec_beneficio_anual_pct": 22.7,
+ "cambio_acciones_pct": -0.1,
+ "crec_bpa_anual_pct": 22.8,
+ "peg": 1.15,
+ "deuda_neta": 41972000000,
+ "deuda_sobre_patrimonio": 0.12,
+ "liquidez_corriente": 1.23,
+ "ncav_por_accion": -14.54,
+ "rentab_fcf_pct": 3.8,
+ "ev_ebit": 21.1,
+ "fcf_sobre_beneficio_pct": [
+  82.2,
+  84.0,
+  70.3,
+  50.1
+ ],
+ "rentab_dividendo_pct": 0.8,
+ "pay_out_pct": 19.8,
+ "recompras_pct": 0.7,
+ "numero_graham": 157.85,
+ "margen_graham_pct": -189.8,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 6.0,
+   "base": 10.0,
+   "optimista": 14.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 12.7,
+ "valor_por_accion": {
+  "prudente": 313.9,
+  "base": 393.15,
+  "optimista": 490.56
+ },
+ "margen_seguridad_pct": -16.3,
+ "precio_con_margen_30": 275.2,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -6.2,
+  "rentabilidad_3a_pct": 22.1,
+  "rentabilidad_3a_anual_pct": 6.9,
+  "rentabilidad_5a_pct": 36.7,
+  "rentabilidad_5a_anual_pct": 6.4,
+  "volatilidad_anual_pct": 36.7,
+  "peor_caida_5a_pct": -34.2,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 31-10-2022"
+ },
+ "rango_52_semanas": [
+  349.2,
+  559.15
+ ],
+ "desde_maximo_52s_pct": -18.2,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 27747000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 38458000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 31778000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 35766000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 36629000000.0
+  }
+ ]
+}
