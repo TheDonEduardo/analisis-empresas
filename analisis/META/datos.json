@@ -1,0 +1,411 @@
+{
+ "fecha": "22-12-2026",
+ "titulo": "Meta ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "META",
+   "nombre": "Meta Platforms, Inc.",
+   "bolsa": "Nasdaq",
+   "sector": "Publicidad digital y redes sociales",
+   "que_hace": "Dueña de Facebook, Instagram, WhatsApp, Messenger y Threads, con 3.640 millones de personas activas al día. Casi todo el ingreso es publicidad. Invierte a gran escala en inteligencia artificial y mantiene Reality Labs (gafas y realidad virtual), que pierde dinero. Mark Zuckerberg conserva la mayoría de los votos.",
+   "precio": 722.49,
+   "moneda": "USD",
+   "fecha_precio": "21-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "MEDIA",
+   "frase": "El negocio publicitario crece un 26 %, pero la inversión en IA se come casi toda la caja: el flujo libre real es un 1,5 % del precio y la acción ya cotiza por encima de un valor base optimista.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 7,
+    "en_contra": 5,
+    "nota": 31
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 93,
+     "frase": "A la manera de Graham: pagar 722,49 $ cuando el número de Graham es 263,50 $ es comprar esperanza, no resultados demostrados.",
+     "razones": [
+      "PER (precio entre beneficio por acción) de 24,8 frente al máximo de 15, y P/VC (precio entre valor contable) de 6,82 frente a 1,5. Su producto es ≈169 frente a 22,5 (metricas-META.json, ficha).",
+      "Número de Graham (el precio máximo de su método) de 263,50 $: el precio lo supera en un 174 %. El margen de seguridad es negativo, no un colchón (metricas-META.json).",
+      "Balance: liquidez corriente (activo a corto entre deudas a corto) de 1,9, por debajo del 2 exigido. NCAV (valor de liquidación) por acción de −15,57 $. Sí cumple 4 de 4 años con beneficio y paga dividendo (ficha 30-9-2026; metricas-META.json)."
+     ],
+     "cambiaria": "Solo con un precio cercano a 263,50 $ (número de Graham), o un PER ≤ 15 con P/VC ≤ 1,5. En una empresa así de rentable es casi imposible.",
+     "precio_que_pagaria": 263.5,
+     "ticker": "META"
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 68,
+     "frase": "A la manera de Buffett: negocio extraordinario, con ROE del 30,2 %, pero a 722,49 $ el precio ya supera el valor base de 662,77 $.",
+     "razones": [
+      "Foso (ventaja que protege del rival): ROE de 18,5 %, 25,5 %, 34,1 % y 27,8 % en cuatro años, siempre por encima del 15 %. ROIC de 22,8 %. La deuda sobre patrimonio es 0,31 y la deuda neta 1.220 M $ (metricas-META.json, ficha).",
+      "La caja se debilita: flujo libre real de 28.649 M $ (1,5 % del precio) frente a un beneficio normalizado de 75.000 M $. El capex (inversión en inmovilizado) de 12 meses (104.438 M $) es 4,3 veces la amortización. El margen operativo sin el cargo legal baja de ≈40 % a ≈35 % (ficha, 8-K 3T 2026).",
+      "Reparto del dinero: 0 de recompras en 9M 2026 frente a 26.248 M $ en 9M 2025. La deuda neta emitida en 9 meses es de 24.910 M $. Zuckerberg conserva la mayoría de votos (ficha). El valor base de 662,77 $ parte del beneficio, no del flujo libre, así que es optimista; con 50.000 M $ de partida sale 441,70 $."
+     ],
+     "cambiaria": "Entraría hacia 463,94 $ (valor base con un 30 % de margen), o si el flujo libre real se acerca al beneficio y la inversión en IA se demuestra rentable.",
+     "precio_que_pagaria": 463.94,
+     "ticker": "META"
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 66,
+     "frase": "A la manera de Munger: gran negocio, pero 454.520 M $ de compromisos de compra y un flujo libre del 1,5 % piden quedarse quieto.",
+     "razones": [
+      "Primera forma de hundirla: la apuesta en IA. Capex de 135.000-145.000 M $ en 2026, compromisos de compra no cancelables de ≈454.520 M $ y arrendamientos firmados por empezar de ≈355.730 M $, fuera del balance. Garantías de valor residual de hasta 41.493 M $ (10-Q 3T 2026, leído con resumen automático: comprobar).",
+      "Segunda: litigios y regulación. Acuerdo de menores de hasta ≈18.590 M $ con más juicios abiertos. El IRS (Hacienda de EE. UU.) reclama 15.890 M $ por 2017-2019. Hay multas y expedientes en Europa (ficha).",
+      "Tercera: márgenes y capital. El margen operativo sin el cargo legal baja de ≈40 % a ≈35 %. RBC avisa de que podría hacer falta captar capital con acciones, sin confirmar con una segunda fuente (ficha). Calidad real: ROIC de 22,8 % y ROE de 30,2 %, pero el precio es 6,82 veces el valor contable."
+     ],
+     "cambiaria": "Un precio cerca de 464 $ (valor base con un 30 % de margen), o ver que el flujo libre real sube hacia el beneficio y que el margen se estabiliza en torno al 35 %.",
+     "precio_que_pagaria": null,
+     "ticker": "META"
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata donde nadie quiere mirar",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "Un 1,5 % de flujo libre real y 20,8 veces el beneficio operativo no es ganga, y la acción sube un 15 % en dos semanas.",
+     "razones": [
+      "Rentabilidad del flujo de caja libre (caja que queda tras invertir) real: 28.649 / 1.858.967 M $ = 1,5 %, lejos del 10 % que busca. El 4,0 % del .json usa el beneficio normalizado; manda la ficha (ficha-META.md, Métricas).",
+      "EV/EBIT (valor de empresa entre beneficio operativo) de 20,8, frente a un umbral de ganga de 8. Deuda neta pequeña (1.220 M $), pero con arrendamientos operativos sube a 32.393 M $ (ficha-META.md).",
+      "Sin miedo en el mercado: está a −7,4 % del máximo de 52 semanas y subió de 625,70 a 722,49 $ (+15 %) entre el 4 y el 21-12. Además no recompra: 0 en 9M 2026 frente a 26.248 M $ en 9M 2025, y emitió 24.910 M $ de deuda neta (ficha-META.md). Compras o ventas de directivos: sin dato en los archivos."
+     ],
+     "cambiaria": "Una caída hacia 463,94 $ (30 % de margen sobre el caso base) o una rentabilidad de flujo libre real cercana al 6-10 %, con el mercado asustado y las recompras de vuelta.",
+     "precio_que_pagaria": null,
+     "ticker": "META"
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "Peor caso: sobrevive, con 82.449 M $ de caja. Pero el precio está un 9 % por encima del valor base, y no hay descuento.",
+     "razones": [
+      "Peor caso aguantable pero con mucho peso fuera de balance: compromisos de compra ≈ 454.520 M $, arrendamientos aún no iniciados ≈ 355.730 M $ y garantías de hasta 41.493 M $ (exposición máxima 68.404). Además, acuerdo de menores de hasta ≈ 18.590 M $ y reclamación del IRS de 15.890 M $ (ficha-META.md; el 10-Q se leyó con un resumen automático y hay que comprobarlo en el original).",
+      "Sin margen de seguridad: valor base 662,77 $ frente a precio 722,49 $ (−9,0 %). El 30 % de margen da 463,94 $, un 36 % por debajo del precio. Ese valor parte del beneficio normalizado (75.000 M $), que es optimista. Con el flujo libre real (28.649 M $) el valor base baja a 252,90 $ (ficha-META.md).",
+      "Necesita mucho capital: compras de inmovilizado de 104.438 M $ en 12 meses, 4,3 veces la amortización, y guía de capex de 2026 de 135.000-145.000 M $. El flujo libre cayó de 54.072 M $ (2024) a 28.649 M $ (12 meses)."
+     ],
+     "cambiaria": "Un precio cercano a 463,94 $ (o menor si el flujo libre real no remonta) o pruebas de que la inversión en IA devuelve caja, con capex cayendo hacia la amortización.",
+     "precio_que_pagaria": 463.94,
+     "ticker": "META"
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente frente a precio, a 10 años",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Negocio sano, pero la acción está de moda: 722,49 $ frente a un valor prudente de 530,97 $, un 36 % por encima.",
+     "razones": [
+      "Valor prudente (crecimiento del 6 %, 9 % exigido) de 530,97 $ frente a 722,49 $. Incluso el caso base (662,77 $) queda por debajo del precio, y el valor parte del beneficio normalizado, no de la caja real (ficha-META.md).",
+      "Negocio entendible y con balance sano: ROE de 30,2 %, ROIC de 22,8 %, deuda sobre patrimonio de 0,31 y deuda neta de 1.220 M $. Pero la ventaja de 10 años depende de la IA: la pérdida de Reality Labs es de 4.129 M $ en el trimestre, y hay litigios sobre menores y expedientes en Europa (ficha-META.md).",
+      "No está castigada, sino lo contrario: +15 % en dos semanas, +26,9 % anual en 3 años, y analistas con objetivo medio de 853,55 u 840,28 $ (Benzinga, TradingKey). Eso es consenso y moda, justo lo que evita este método."
+     ],
+     "cambiaria": "Una caída hacia 531 $ o menos, con el mercado de espaldas, o que el flujo libre real recupere niveles de 2024 (54.072 M $) y pruebe que el capex rinde.",
+     "precio_que_pagaria": 530.97,
+     "ticker": "META"
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Categoría y PEG (PER entre crecimiento)",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "A su manera: buen negocio que crece fuerte, pero con un PEG de 1,7 a 2,5 el precio ya paga buena parte de ese crecimiento.",
+     "razones": [
+      "Categoría: crecimiento rápido en ventas (ingresos +26 % en el 3T 2026 y +29 % en 9M; ficha, 8-K), pero el beneficio de un solo año distorsiona la lectura (extraordinarios en 3T 2025 y 3T 2026).",
+      "PEG de 0,99 del json es engañoso: parte del mal año 2022. Con un crecimiento del 10-15 % sale 1,7-2,5, con PER de 24,8 sobre BPA normalizado de 29,15 $ (ficha).",
+      "Deuda neta de solo 1.220 M $ (32.393 M $ con arrendamientos), pero el flujo libre real cae a 28.649 M $ frente a 46.109 M $ en 2025 por un capex de 104.438 M $ (ficha)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si el PEG real bajara de 1,5 (por ejemplo, con el precio cerca de 600 $ y crecimiento del 12-15 %) o si el flujo libre se recuperara con el capex.",
+     "precio_que_pagaria": null,
+     "ticker": "META"
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad de largo plazo (15 puntos)",
+     "voto": "A LA ESPERA",
+     "confianza": 45,
+     "frase": "A su manera: gran recorrido y mucha inversión en producto, pero los márgenes bajan y no puedo comprobar dirección y plantilla.",
+     "razones": [
+      "Recorrido y producto: 3.640 M de personas activas al día (+3 %), impresiones de anuncios +10 %, precio medio +14 % e I+D de 57.372 M $ en 2025 frente a 43.873 M $ en 2024 (ficha).",
+      "Márgenes: el margen operativo sin el cargo legal es ≈ 35 % en el 3T 2026 frente al 40 % de hace un año; Reality Labs pierde 4.129 M $ en el trimestre (ficha).",
+      "Dirección y plantilla: Zuckerberg conserva la mayoría de los votos (acciones B) y hay litigios por menores (≈ 18.590 M $) y 15.890 M $ del IRS; sin dato de opiniones de empleados y clientes (sin búsqueda web)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR si el margen operativo sin extraordinarios volviera hacia el 40 % con el gasto en IA y si el rumor de clientes y empleados confirmara la calidad de la dirección.",
+     "precio_que_pagaria": null,
+     "ticker": "META"
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A FAVOR",
+     "confianza": 60,
+     "frase": "A su manera: plataforma de 3.640 M de personas al día que invierte 135.000-145.000 M $ en IA en 2026; la escala favorece al líder.",
+     "razones": [
+      "Crecimiento por encima de su umbral del 25 %: ingresos +26 % en el 3T 2026 y +29 % en 9M; guía de 73.000-76.000 M $ para el 4T (ficha).",
+      "Efectos de red y plataforma: Facebook, Instagram, WhatsApp, Messenger y Threads con 3.640 M de personas activas al día; Muse, su agente de IA, lanzado en la UE (Trefis, 7-12).",
+      "Compromiso con la IA: capex de 2026 de 135.000-145.000 M $ y objetivos de cómputo cumplidos antes de plazo (TradingKey, 17-12, artículo asistido por IA: sin confirmar), con la guía de 2027 de inversión «agresiva»."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si los márgenes siguieran cayendo con el crecimiento (el operativo sin cargo legal por debajo del 35 %) o si el capex no se tradujera en ingresos nuevos de IA.",
+     "precio_que_pagaria": null,
+     "ticker": "META"
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Dirección del cambio y asimetría",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "A la manera de Druckenmiller: los ingresos aceleran (+26 %), pero margen y caja se frenan, y tras +15 % en dos semanas la asimetría no compensa.",
+     "razones": [
+      "Los ingresos van bien: +26 % en el 3T 2026 (64.601 M $) y +29 % en 9 meses. La guía del 4T es de 73.000-76.000 M $. Pero el margen operativo sin el cargo legal es ≈ 35 %, frente al 40 % de hace un año, y el flujo libre del 3T fue de −2.120 M $ (10.625 M $ un año antes). Fuente: ficha, 8-K 3T 2026.",
+      "El precio descuenta un 11,6 % anual frente al 10 % del caso base. Desde el 4-12 ha subido un 15 % (625,70 → 722,49 $), así que el mercado ya reconoce parte de la aceleración. Fuente: metricas-META.json y ficha.",
+      "Asimetría desfavorable frente al DCF (valor por flujos descontados): prudente 530,97 $ (−26,5 %), base 662,77 $ (−8,3 %), optimista 824,77 $ (+14,2 %). Esos valores parten del beneficio normalizado (75.000 M $), no del flujo libre real, así que son optimistas. Objetivo medio de analistas 840,28-853,55 $. Fuente: ficha."
+     ],
+     "cambiaria": "A FAVOR si el precio bajara hacia 560 $ con ingresos del 4T en la parte alta de la guía (76.000 M $) y margen en recuperación; EN CONTRA si el capex de 2027 supera los 145.000 M $ sin ingresos que lo acompañen.",
+     "precio_que_pagaria": null,
+     "ticker": "META"
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Negocio dominante, pero hoy casi no sobra caja: flujo libre real de 28.649 M $, un 1,5 % del precio, y el capex sigue subiendo.",
+     "razones": [
+      "Dominante: 3.640 M de personas activas al día y 64.158 M $ de ingresos de Family of Apps en el 3T 2026 (+26 % de ingresos del grupo; impresiones +10 %, precio medio +14 %). Pero no es del todo predecible: Reality Labs pierde 4.129 M $ en el trimestre y el cargo legal fue de 9.890 M $ (ficha).",
+      "Caja: el flujo libre real de 12 meses es 28.649 M $ (1,5 % del precio) frente al 4,0 % del json, que usa el beneficio normalizado. En el 3T 2026 fue de −2.120 M $ y el capex de 2026 será de 135.000-145.000 M $ (ficha).",
+      "Palanca: las recompras están en 0 en 9M 2026 (26.248 M $ en 9M 2025) y emitió 24.910 M $ de deuda neta. Una palanca de recortar capex o de reanudar recompras no depende de un accionista externo, porque Zuckerberg conserva la mayoría de los votos con las acciones de clase B. Además hay compromisos fuera de balance de ≈454.520 M $ y 41.493 M $ de garantías de valor residual (10-Q, leído con resumen automático)."
+     ],
+     "cambiaria": "Pasaría A FAVOR si el flujo libre real se acercara al beneficio (rentabilidad por flujo libre sobre el 4 %) o si el precio se acercara a ≈464 $ (valor base con 30 % de margen). Pasaría EN CONTRA si el capex de 2027 supera a 2026 sin ingresos que lo acompañen.",
+     "precio_que_pagaria": null,
+     "ticker": "META"
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Fragilidad y cisnes negros",
+     "voto": "EN CONTRA",
+     "confianza": 72,
+     "frase": "A la manera de Taleb: el balance parece sano, pero 454.520 M $ de compromisos fuera de balance atan a Meta a que la IA rinda.",
+     "razones": [
+      "Compromisos de compra no cancelables ≈ 454.520 M $ y arrendamientos firmados sin empezar ≈ 355.730 M $, ninguno en el balance. Garantías de valor residual de los centros de datos de hasta 41.493 M $ (exposición máxima 68.404 M $). Fuente: ficha, 10-Q 3T 2026 (leído con resumen automático, conviene comprobarlo).",
+      "La deuda neta de 1.220 M $ engaña. Con arrendamientos operativos son 32.393 M $. En 9 meses emitió 24.910 M $ de deuda neta y la liquidez corriente (activo a corto entre deudas a corto) es 1,9. El flujo libre real de 12 meses es 28.649 M $ (1,5 % del precio), con capex de 104.438 M $ frente a una amortización de ≈ 24.226 M $. Fuente: ficha.",
+      "Historial de golpes: volatilidad 46,8 % anual y peor caída de −73,0 % (27-12-2021 → 31-10-2022). Además hay frentes abiertos: acuerdo por menores de hasta ≈ 18.590 M $, reclamación del IRS de 15.890 M $ y expedientes europeos (DMA, Marketplace). Fuente: ficha y metricas-META.json."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si el flujo libre real superara el 4 % del precio sin emitir más deuda, o si se redujeran los compromisos fuera de balance de 454.520 M $.",
+     "precio_que_pagaria": null,
+     "ticker": "META"
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "EN CONTRA",
+     "confianza": 60,
+     "frase": "A 722,49 $ el precio pide un 11,6 % anual durante 5 años sobre un flujo ya optimista; con el flujo libre real vale 252,90 $.",
+     "razones": [
+      "Historia: la mayor red de personas activas (3.640 M al día, +3 %) que vive de la publicidad y ahora apuesta su caja a la IA. Con eso el precio descuenta un 11,6 % anual de crecimiento (metricas-META.json), por encima del caso base del 10 %, que da 662,77 $: el precio queda un 9,0 % por encima del valor base.",
+      "El DCF (flujos de caja descontados) parte del beneficio normalizado de 75.000 M $, no del flujo libre real de 28.649 M $ (ficha, Ajustes). Con 50.000 M $ el valor base cae a 441,70 $ y con 28.649 M $ a 252,90 $ (ficha, Sensibilidad). El valor es muy sensible al punto de partida.",
+      "Los márgenes van en dirección contraria a la historia: margen operativo del 3T 2026 del 20 % (≈35 % sin el cargo legal de 9.890 M $) frente al 40 % de hace un año. El capex de 12 meses (104.438 M $) es 4,3 veces la amortización (≈24.226 M $), y el supuesto de que el capex acabe pareciéndose a la amortización aún no se ve en las cuentas (ficha 3T 2026 y Avisos)."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si el precio bajara hacia 530 $ (caso prudente), o si el flujo libre real se acercara al beneficio al moderarse el capex (guía de 2026: 135.000-145.000 M $).",
+     "precio_que_pagaria": 530.97,
+     "ticker": "META"
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "24,8 (beneficio normalizado: 75.000 M $)",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROE (rentabilidad del capital)",
+     "valor": "30,2 % (entre 18,5 y 34,1 % en 2022-2025)",
+     "explicacion": "lo que gana con el dinero de los accionistas",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "22,8 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": true
+    },
+    {
+     "que": "Crecimiento de los ingresos",
+     "valor": "+26 % en el 3T 2026; +29 % en 9 meses",
+     "explicacion": "si el negocio crece",
+     "pide": "más del 25 %",
+     "quien": "Wood",
+     "cumple": true
+    },
+    {
+     "que": "Margen operativo (3T 2026)",
+     "valor": "20 %; ≈35 % sin el cargo legal (40 % un año antes)",
+     "explicacion": "lo que queda de cada venta",
+     "pide": "que se mantenga o suba",
+     "quien": "Fisher",
+     "cumple": false
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "1,7-2,5 con un crecimiento del 10-15 %",
+     "explicacion": "si pagas de más por crecer",
+     "pide": "menos de 1",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Rentabilidad del flujo libre real",
+     "valor": "1,5 % (28.649 M $ en 12 meses)",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Inversión frente a amortización",
+     "valor": "104.438 M $: 4,3 veces la amortización",
+     "explicacion": "cuánta caja exige crecer",
+     "pide": "que sobre caja",
+     "quien": "Ackman",
+     "cumple": false
+    },
+    {
+     "que": "Deuda neta",
+     "valor": "1.220 M $ (32.393 M $ con arrendamientos operativos)",
+     "explicacion": "cuánto depende de la deuda",
+     "pide": "poca",
+     "quien": "Pabrai",
+     "cumple": true
+    },
+    {
+     "que": "Compromisos fuera de balance",
+     "valor": "≈454.520 M $ en compras y ≈355.730 M $ en arrendamientos por empezar",
+     "explicacion": "lo que ya ha prometido pagar",
+     "pide": "pocos",
+     "quien": "Taleb",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "263,50 $",
+     "explicacion": "precio máximo a su manera",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "11,6 % al año del beneficio",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "662,77 $ (252,90 $ con el flujo libre real)",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 530.97,
+    "base": 662.77,
+    "optimista": 824.77,
+    "margen_pct": -9.0,
+    "supuestos": "DCF con un flujo de partida igual al beneficio normalizado de 12 meses (75.000 M $), no al flujo libre real (28.649 M $): supone que la inversión acabará pareciéndose a la amortización y por eso es optimista. Crecimiento de cinco años del 6 / 10 / 14 %, 2 % al final, descuento del 9 %, deuda neta de 1.220 M $ y 2.573 M de acciones diluidas. Caso base con otros flujos de partida: 441,70 $ con 50.000 M $ y 252,90 $ con el flujo libre real. Caso base al 8 %: 781,60 $; al 10 %: 574,00 $.",
+    "crecimiento_que_descuenta_pct": 11.6
+   },
+   "gestor": {
+    "razonado": "Siete a la espera, cinco en contra (Graham, Burry, Pabrai, Taleb y Damodaran) y uno a favor (Wood). Nadie discute el negocio: los ingresos crecen un 26 %, el ROE es del 30 % y la deuda neta es mínima. Lo que divide es la caja. Meta gastó 104.438 M $ en inmovilizado en 12 meses, 4,3 veces la amortización, y el flujo libre del 3T fue negativo. En 2026 no ha recomprado acciones y ha emitido 24.910 M $ de deuda. Además, tiene unos 810.000 M $ comprometidos en compras y arrendamientos fuera del balance. El valor base (662,77 $) ya da por bueno que esa inversión se normalice, y aun así queda por debajo del precio. Si no se normaliza, el valor es mucho menor. Wood ve en ese gasto la ventaja del líder; el resto quiere ver antes el retorno o pagar menos. Convicción media: el desacuerdo es sobre cuánto rendirá la IA, y todavía no hay cuentas que lo resuelvan.",
+    "a_favor": [
+     "Ingresos +26 % en el 3T 2026, con más anuncios (+10 %) y a mejor precio (+14 %).",
+     "Rentabilidad alta (ROE del 30,2 %, ROIC del 22,8 %) y 82.449 M $ de caja y valores.",
+     "3.640 millones de personas activas al día: una red difícil de copiar."
+    ],
+    "en_contra": [
+     "Flujo libre real de 28.649 M $, un 1,5 % del precio; en el 3T fue de −2.120 M $.",
+     "Margen operativo de ≈35 % sin el cargo legal, frente al 40 % de hace un año, y la amortización sube un 43 %.",
+     "El precio supera en un 9 % un valor base ya optimista, tras subir un 15 % en dos semanas y media."
+    ],
+    "riesgos": [
+     "Que la inversión en IA (135.000-145.000 M $ en 2026) no rinda lo suficiente.",
+     "Compromisos de compra (≈454.520 M $), arrendamientos por empezar (≈355.730 M $) y garantías de hasta 41.493 M $ en centros de datos. Son datos del 10-Q leídos con un resumen automático: conviene comprobarlos.",
+     "Litigios: acuerdo por menores de hasta ≈18.590 M $, más juicios pendientes, y 15.890 M $ que reclama Hacienda de EE. UU.",
+     "Regulación europea y británica (DMA, Servicios Digitales, WhatsApp).",
+     "Poco contrapeso a Zuckerberg, que controla los votos."
+    ],
+    "que_cambiaria": [
+     "Un precio más bajo: Lynch mira hacia 600 $, Druckenmiller hacia 560 $, Paramés y Damodaran hacia 530 $, y Buffett, Munger, Pabrai y Ackman hacia 464 $.",
+     "Que el flujo libre real se acerque al beneficio (más del 4 % del precio).",
+     "Que el margen operativo sin extraordinarios vuelva hacia el 40 %.",
+     "A peor: que la inversión de 2027 supere la de 2026 sin ingresos que la acompañen."
+    ],
+    "precio_orientativo": "Paramés y Damodaran entrarían hacia 531 $; Buffett, Munger, Pabrai y Ackman hacia 464 $, y Graham a 263,50 $. Son precios anteriores al reparto de acciones de clase C (equivale a un split 2 por 1): después habría que dividirlos entre dos. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "19-01-2027",
+      "que": "Fecha prevista del reparto de una acción de clase C por cada A o B (equivale a un split 2 por 1)"
+     },
+     {
+      "fecha": "finales de 01-2027",
+      "que": "Resultados del 4T 2026 y guía de gasto e inversión de 2027 (fecha por confirmar)"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": 8.9,
+    "rentabilidad_5a_anual_pct": 16.6,
+    "volatilidad_anual_pct": 46.8,
+    "peor_caida_5a_pct": -73.0,
+    "max_52": 779.82,
+    "min_52": 520.26
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finance: META (21-12-2026)",
+   "enlace": "https://finance.yahoo.com/quote/META/"
+  },
+  {
+   "nombre": "SEC: 8-K del 3T 2026 (21-10-2026)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm"
+  },
+  {
+   "nombre": "SEC: 10-Q del 3T 2026",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066773/meta-20260930.htm"
+  },
+  {
+   "nombre": "Trefis (8-12-2026)",
+   "enlace": "https://www.trefis.com/stock/meta/articles/632044/buy-sell-or-hold-meta-stock-at-650/2026-12-08"
+  },
+  {
+   "nombre": "24/7 Wall St. (12-12-2026)",
+   "enlace": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/"
+  },
+  {
+   "nombre": "TradingKey (17-12-2026)",
+   "enlace": "https://www.tradingkey.com/news/market-movers/262353238-market-movers-meta-20261217"
+  },
+  {
+   "nombre": "Benzinga (vía buscador)",
+   "enlace": "https://www.benzinga.com/markets/tech/26/12/64352097/whats-going-on-with-meta-platforms-stock-monday-4"
+  }
+ ]
+}
