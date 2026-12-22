@@ -1,0 +1,427 @@
+{
+ "fecha": "22-12-2026",
+ "titulo": "Broadcom ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "AVGO",
+   "nombre": "Broadcom Inc.",
+   "bolsa": "Nasdaq",
+   "sector": "Semiconductores y software",
+   "que_hace": "Diseña chips a medida para inteligencia artificial y redes para los gigantes de la nube, además de otros semiconductores. También vende software de infraestructura para empresas, sobre todo VMware.",
+   "precio": 388.59,
+   "moneda": "USD",
+   "fecha_precio": "22-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "MEDIA",
+   "frase": "El beneficio se duplica, pero a 388,59 $ el precio supera hasta el escenario optimista (376 $) y cinco clientes son la mitad de los ingresos.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 7,
+    "en_contra": 5,
+    "nota": 32
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 90,
+     "frase": "A la manera de Graham: 388,59 $ frente a un número de Graham de 69,48 $. Se paga esperanza muy por encima de lo demostrado.",
+     "razones": [
+      "PER (precio entre beneficio por acción) 41,7 frente a un máximo de 15, y P/VC (precio entre valor contable) 16,86 frente a 1,5. El producto ronda 703, con un límite de 22,5 (metricas-AVGO.json, precio del 22-12-2026).",
+      "Balance mixto: liquidez corriente (activo entre pasivo a corto) 2,94, que aprueba. Pero la deuda de 57.223 M$ supera el capital circulante de 44.216 M$ y el patrimonio sin fondo de comercio ni intangibles es negativo (ficha, FY26).",
+      "Aprueba en continuidad: beneficio y dividendos todos los años de FY22 a FY26, con 45.466 M$ de beneficio en FY26. Son cinco años, menos de los que pide el método, y el dividendo solo renta un 0,7 % (ficha)."
+     ],
+     "cambiaria": "Un precio de 69,48 $ o menos (su número de Graham actual), o beneficios y patrimonio tan superiores que ese número se acercara a la cotización.",
+     "precio_que_pagaria": 69.48,
+     "ticker": "AVGO"
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "A la manera de Buffett: un negocio que gana 45.466 M$ es magnífico, pero a 388,59 $ el precio exige que casi todo salga bien.",
+     "razones": [
+      "Indicios de foso: ROE (rentabilidad sobre el patrimonio) de 49,4, 58,7, 8,7, 28,4 y 31,0 %, con la caída ligada a la compra de VMware. El software tiene un margen operativo del 81 % (ficha y metricas). Counterpoint estima un 60 % de cuota en diseño de chips de IA a medida para 2027.",
+      "Cuentas y reparto sólidos: deuda neta de 0,46 veces el EBITDA (beneficio antes de amortizaciones) y flujo libre (caja tras invertir) de 45.281 M$. En FY26 pagó 12.390 M$ en dividendos, recompró 8.450 M$ y devolvió 12.780 M$ de deuda. En contra, las acciones subieron un 13,4 % entre FY22 y FY25 (ficha).",
+      "Sin margen de seguridad: el valor base por flujos descontados es 304,73 $, y 247,60 $ si se resta la paga en acciones. El precio descuenta un 24,6 % de crecimiento anual durante 5 años (ficha). Los chips a medida para IA, además, quedan al límite de lo que este método da por comprensible."
+     ],
+     "cambiaria": "Un precio de 247,60 $ o menos (valor base descontando la paga en acciones), con los avales a clientes acotados y sin perder clientes principales.",
+     "precio_que_pagaria": 247.6,
+     "ticker": "AVGO"
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "A la manera de Munger: cinco clientes son la mitad de las ventas y además se les avala. Al montón de demasiado difícil.",
+     "razones": [
+      "Qué la hundiría, primero: que un gran cliente recorte gasto en IA o cambie de diseñador. Los cinco mayores son ≈50 % de ingresos (≈40 % en FY25) y un distribuidor el 49 % (10-K, ficha). En Google compite con MediaTek y, según prensa, con Marvell.",
+      "Segundo y tercero: avales a clientes que pasarían de ≈1.500 M$ a ≈50.000 M$ en FY27 (fuente secundaria), y márgenes que ceden al pesar más los chips de IA. El margen bruto ajustado previsto es ≈71 % frente al 73 % del 4T (ficha).",
+      "La calidad es alta: ROIC (rentabilidad sobre el capital invertido) del 27,8 %. Pero el PER de 41,7 y los flujos descontados piden cumplir las previsiones hasta FY28 y seguir creciendo cerca del 10 % anual después (ficha)."
+     ],
+     "cambiaria": "Ver el importe y las condiciones de los avales en documento oficial y que se queden acotados, menos peso de los cinco mayores clientes y márgenes estables con un crecimiento exigido bastante menor que el 24,6 % actual.",
+     "precio_que_pagaria": null,
+     "ticker": "AVGO"
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Valor donde el mercado no mira",
+     "voto": "EN CONTRA",
+     "confianza": 80,
+     "frase": "Un 2,4 % de flujo libre (caja tras invertir) sobre lo que cuesta en bolsa no es una ganga. Restando la paga en acciones, 1,9 %.",
+     "razones": [
+      "Rentabilidad por flujo libre del 2,4 %, y del 1,9 % restando los 8.328 M $ de paga en acciones; el método busca más de un 10 % (ficha).",
+      "EV/EBIT (empresa con deuda entre beneficio operativo) de 35,2, muy por encima del 8 que marca una ganga. La deuda es llevadera: neta de 28.599 M $, 0,46 veces el EBITDA (ficha).",
+      "El mercado no le ha dado la espalda: está un 21,5 % bajo máximos, sube un 10,4 % en un año y 33 de 39 analistas dicen comprar [S]. Las recompras de 8.450 M $ son un 0,4 % de la capitalización (ficha)."
+     ],
+     "cambiaria": "Que el flujo libre rinda un 8-10 % sobre la capitalización, por caída del precio o salto de la caja, con los avales a clientes aclarados y sin activarse.",
+     "precio_que_pagaria": null,
+     "ticker": "AVGO"
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "EN CONTRA",
+     "confianza": 78,
+     "frase": "Primero el peor caso: sobrevive, pero mi dinero sufre. Pago 388,59 $ por algo que, con prudencia, vale 245,93 $.",
+     "razones": [
+      "Peor caso de la empresa aguantable: caja de 28.624 M $, liquidez corriente (activo entre deudas a corto) de 2,94 y flujo libre de 45.281 M $ (ficha).",
+      "Riesgo de pérdida real: un distribuidor es el 49 % de los ingresos y los avales pasarían de unos 1.500 M $ a unos 50.000 M $ al cierre de FY27 [S] (ficha).",
+      "Sin descuento: cotiza un 27,5 % por encima del valor base de 304,73 $. El método pide comprar al 50-70 % de lo que vale (ficha)."
+     ],
+     "cambiaria": "Un precio de 172 $ o menos (70 % del valor prudente de 245,93 $), sin que los avales ni los pedidos de IA hayan empeorado.",
+     "precio_que_pagaria": 172,
+     "ticker": "AVGO"
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor paciente y lejos de las modas",
+     "voto": "EN CONTRA",
+     "confianza": 72,
+     "frase": "Buen negocio, pero en plena moda de la inteligencia artificial: pide crecer un 24,6 % anual cinco años. No pago eso.",
+     "razones": [
+      "El precio de 388,59 $ está un 58 % por encima del valor prudente de 245,93 $, y de 199,60 $ si se resta la paga en acciones (ficha).",
+      "La visibilidad a 10 años es baja: la IA ya es el 63 % de los ingresos del 4T [S] y los cinco mayores clientes finales, cerca del 50 % (ficha). El software, con 81 % de margen, da un colchón.",
+      "No está castigada: subió un 42,4 % anual en 5 años y cayó de máximos solo un 21,5 %. Hay dudas por la financiación a clientes, pero no pánico que abarate el precio (ficha)."
+     ],
+     "cambiaria": "Un precio de 199,60 $ o menos (valor prudente restando la paga en acciones), con ingresos de IA sostenidos y menos dependencia de pocos clientes.",
+     "precio_que_pagaria": 199.6,
+     "ticker": "AVGO"
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Crecimiento a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Crecedora rápida, con ciclo dentro: PEG 1,89 mirando atrás, 0,54 si se cumplen previsiones. La mitad de las ventas depende de cinco clientes.",
+     "razones": [
+      "Categoría: crecimiento rápido con riesgo cíclico. Ventas FY26 (ejercicio cerrado el 1-11-2026) 106.531 M $ (+67 %) y beneficio neto 45.466 M $ (+97 %), según la nota oficial del 9-12-2026.",
+      "PER (precio entre beneficio anual) 41,7. El PEG (PER entre crecimiento) es 1,89 con el 22 % histórico del script. Con el BPA ajustado previsto, de 11,72 $ a ≈30,70 $ en FY28, sería ≈0,54 (cálculo propio; previsión de fuente secundaria).",
+      "Poca deuda: la neta es 0,46 veces el EBITDA (beneficio antes de amortizaciones). Pero los cinco mayores clientes finales pesan ≈50 %, frente a ≈40 % en FY25 (10-K)."
+     ],
+     "cambiaria": "A favor si las cuentas de marzo de 2027 confirman ≈38.700 M $ de ingresos en el 1T FY27 y los ≈50.000 M $ de avales previstos no dan problemas. En contra si se frena la IA o baja la previsión de 125.000 M $ para FY27.",
+     "precio_que_pagaria": null,
+     "ticker": "AVGO"
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad a muy largo plazo",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Producto y márgenes excelentes, pero solo doy por cumplidos 8 de mis 15 puntos: plantilla y trato con clientes me dejan dudas.",
+     "razones": [
+      "Cumple 8 de 15, según juicio propio: mercado, productos nuevos, eficacia del desarrollo, márgenes, control de costes, ventaja propia del sector, visión a largo plazo y crecer sin pedir capital. No cumple relaciones laborales. Quedan 6 dudosos o sin dato.",
+      "Margen operativo contable de 51,4 % frente a 39,9 % en FY25, e I+D (investigación y desarrollo) de 11.826 M $ (cálculo sobre la ficha). La I+D baja de ≈17 % a ≈11 % de las ventas, y la empresa prevé que el margen bruto ajustado pase de 73 % a ≈71 % (fuente secundaria).",
+      "Glassdoor: 3,3 sobre 5 y 51 % la recomendaría, con quejas de despidos (datos hasta mediados de 2026). En VMware, el 88 % de 302 responsables de informática teme más subidas y el 86 % reduce su uso (encuesta CloudBolt, enero de 2026)."
+     ],
+     "cambiaria": "A favor si se confirman al menos 10 puntos: pruebas de buena relación con plantilla y clientes, equipo directivo con relevo y detalle claro de los ≈50.000 M $ de avales previstos.",
+     "precio_que_pagaria": null,
+     "ticker": "AVGO"
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A FAVOR",
+     "confianza": 68,
+     "frase": "La IA cambia la informática y Broadcom pone chips y redes: de 58.000 a 125.000 millones de dólares previstos en un año.",
+     "razones": [
+      "Ingresos de IA de 58.000 M $ en FY26 (+188 %) y 22.300 M $ en el 4T (+245 %), el 63 % del total. La empresa prevé 125.000 M $ en FY27 (llamada, fuente secundaria).",
+      "Los chips a medida (XPU) crecieron ≈270 % en el 4T y son ≈75 % de la IA. En redes, se adelanta el chip Tomahawk 7 a finales de 2027 (resúmenes de la llamada, sin comprobar en documento oficial). Tamaño total del mercado: sin dato.",
+      "La escala mejora las cuentas: ventas +67 % y resultado operativo de 25.484 a 54.742 M $ (nota oficial). Riesgo: pocos clientes; un solo distribuidor supone el 49 % de los ingresos (10-K)."
+     ],
+     "cambiaria": "Pasaría a la espera si la previsión de IA de FY27 baja de 125.000 M $, si un gran cliente recorta o diseña sus chips sin Broadcom, o si los avales a clientes empiezan a ejecutarse.",
+     "precio_que_pagaria": null,
+     "ticker": "AVGO"
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio",
+     "voto": "A LA ESPERA",
+     "confianza": 58,
+     "frase": "A la manera de Druckenmiller: ingresos al +97 %, previsión del +100 %. La ola sigue, pero con tipos subiendo y margen bajando no apuesto fuerte.",
+     "razones": [
+      "Acelera en interanual: ingresos del 4T 35.442 M $ (+97 %) y previsión del 1T FY27 ≈38.700 M $ (+100 %). La IA prevista para FY27 sube de 115.000 a 125.000 M $ (nota oficial y llamada). En trimestre sobre trimestre, el avance previsto baja de +19,8 % a ≈+9 %.",
+      "Vientos en contra: margen bruto ajustado previsto ≈71 % frente al 73 % del 4T (llamada). La Reserva Federal subió tipos al 4-4,25 % el 9-12-2026 (fuente secundaria). Se admiten posibles retrasos de despliegues en FY27 (prensa sobre la llamada), y varios analistas bajaron su precio objetivo.",
+      "Asimetría poco clara: el PER (precio entre beneficio) con lo previsto para FY27 es ≈19,7. Pero el precio pide cumplir hasta FY28 y después crecer cerca del 10 % anual. Si el flujo cae un 10 % anual tras FY28, el valor es 181,10 $ frente a 388,59 $ (ficha)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR con otra subida de la previsión de IA para FY27 (más de 125.000 M $), margen bruto estabilizado en ≈71 % o más y avales sin crecer sobre lo anunciado. Pasaría a EN CONTRA si un gran cliente aplaza pedidos o se recorta esa previsión.",
+     "precio_que_pagaria": null,
+     "ticker": "AVGO"
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "Máquina de caja, 45.281 M $ libres, pero menos predecible de lo que parece: pocos clientes, avales enormes y un precio completo.",
+     "razones": [
+      "Dominante y genera caja: flujo libre (caja tras inversiones) de 45.281 M $, +68 %, con solo 1.958 M $ de inversión. Software con margen operativo del 81 % y semiconductores del 61 % (nota oficial, 9-12-2026).",
+      "Predecibilidad floja: un distribuidor es el 49 % de los ingresos y los cinco mayores clientes finales cerca del 50 % (10-K). Avales a clientes de ≈1.500 M $, con ≈50.000 M $ previstos al cierre de FY27 (fuente secundaria: prensa que cita a la directora financiera).",
+      "Palanca pequeña: recompra autorizada de 20.000 M $ hasta el 31-12-2027, ≈1 % del valor en bolsa. La caja libre rinde un 2,4 % sobre ese valor, 1,9 % restando la paga en acciones (ficha). No encontré venta de divisiones ni cambio de dirección anunciados."
+     ],
+     "cambiaria": "Pasaría a favor con una caída que dejara un rendimiento de caja libre claramente mayor que el 2,4 % actual, y con el importe y las condiciones de los avales publicados y acotados. En contra, si los avales se activaran o un gran cliente recortara pedidos.",
+     "precio_que_pagaria": null,
+     "ticker": "AVGO"
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Evitar la fragilidad",
+     "voto": "EN CONTRA",
+     "confianza": 70,
+     "frase": "A la manera de Taleb: frágil. Avales de 1.500 hacia 50.000 millones, justo para los clientes de los que depende. No entro.",
+     "razones": [
+      "Dependencia: un distribuidor es el 49 % de los ingresos (32 % en FY25) y los cinco mayores clientes finales, cerca del 50 % (10-K, ficha). La IA fue el 63 % del 4T (fuente secundaria).",
+      "Riesgo encadenado: la exposición a avales (cubrir el valor de equipos financiados a clientes) pasaría de ≈1.500 M $ a ≈50.000 M $ al cierre de FY27 (directora financiera, según varios medios). Equivale a ≈1,1 años de flujo libre (caja tras invertir: 45.281 M $).",
+      "La deuda hoy aguanta (deuda neta 0,46 veces el beneficio bruto operativo, EBITDA; liquidez 2,94). Pero la volatilidad es del 48,9 % y la peor caída en 5 años, del −40,2 % (ficha y métricas). No es antifrágil: un frenón de la IA golpea ventas y avales a la vez."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA si los avales quedaran acotados muy por debajo de los 50.000 M $ previstos y la concentración bajara: distribuidor principal otra vez cerca del 32 % y cinco mayores clientes cerca del 40 %.",
+     "precio_que_pagaria": null,
+     "ticker": "AVGO"
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "La historia es magnífica, pero a 388,59 $ pagas más que mi escenario optimista, 376,03 $. Demasiado depende de lo que ocurra después de 2028.",
+     "razones": [
+      "Historia: Broadcom diseña chips de IA y redes para pocos gigantes y suma software muy rentable (VMware). Ingresos FY26 (cerrado en noviembre de 2026): 106.531 M $, +67 % (nota oficial, 9-12-2026).",
+      "DCF (valor hoy de la caja futura), al 10 %: 245,93 / 304,73 / 376,03 $. El precio exige que la caja libre (tras inversiones) crezca un 24,6 % anual cinco años, hasta unos 136.000 M $. Creció cerca del 29 % anual en FY22-FY26, con VMware comprada por medio, así que es posible, pero exigente (ficha y métricas).",
+      "PER (precio entre beneficio anual) 41,7; adelantado, sobre beneficio previsto, 27,0 frente a Nvidia 13,4 y AMD 51,9 (XTB, 9-12). EV/EBITDA (valor con deuda entre beneficio operativo bruto) ≈30,7 frente a Marvell 31,7 (multiples.vc, 1-12; otra base). Nvidia: sin dato."
+     ],
+     "cambiaria": "Entraría a 304,73 $ o menos, el valor base. También revisaría al alza si las cuentas mostraran que la caja libre puede seguir creciendo cerca del 10 % anual después de FY28, con los avales acotados.",
+     "precio_que_pagaria": 304.73,
+     "ticker": "AVGO"
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "41,7",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "27,8 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": true
+    },
+    {
+     "que": "Deuda neta entre EBITDA",
+     "valor": "0,46 veces",
+     "explicacion": "años de beneficio bruto para pagar la deuda",
+     "pide": "poca",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "Ingresos de IA",
+     "valor": "+245 % (4T)",
+     "explicacion": "si la plataforma crece",
+     "pide": "más del 25 %",
+     "quien": "Wood",
+     "cumple": true
+    },
+    {
+     "que": "Margen operativo",
+     "valor": "51,4 % (antes 39,9 %)",
+     "explicacion": "lo que queda de cada venta",
+     "pide": "que se mantenga o suba",
+     "quien": "Fisher",
+     "cumple": true
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "1,89",
+     "explicacion": "si pagas de más por crecer (22 % histórico)",
+     "pide": "menos de 1",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "2,4 %",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Cinco mayores clientes",
+     "valor": "50 % (antes 40 %)",
+     "explicacion": "ingresos que dependen de pocos",
+     "pide": "pocos",
+     "quien": "Taleb",
+     "cumple": false
+    },
+    {
+     "que": "Avales a clientes",
+     "valor": "1.500 M $",
+     "explicacion": "serían 50.000 M $ a cierre de FY27 (prensa)",
+     "pide": "acotados",
+     "quien": "Ackman",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "69,48 $",
+     "explicacion": "precio máximo a su manera",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "24,6 % al año",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "304,73 $",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 245.93,
+    "base": 304.73,
+    "optimista": 376.03,
+    "margen_pct": -27.5,
+    "supuestos": "DCF con el flujo libre real del FY26 (45.281 M $), que crece un 16 / 20 / 24 % cinco años y acaba en el 2 %. Descuento del 10 % (en Google, Meta y Microsoft se usó el 9 %) por la concentración de clientes y los avales. Deuda neta de 28.599 M $ y 4.882 M de acciones. Caso base al 9 %: 356,30 $; restando la paga en acciones: 247,60 $. Con las previsiones de los analistas hasta FY28 y un 10 % anual después: 384 $; si después se queda plano: 263,80 $.",
+    "crecimiento_que_descuenta_pct": 24.6
+   },
+   "gestor": {
+    "razonado": "Siete a la espera, cinco en contra y solo Wood a favor. El negocio impresiona: en FY26 los ingresos subieron un 67 % y el beneficio un 97 %, con una deuda ya cómoda. El problema es lo que pide el precio: que se cumplan las previsiones hasta FY28 y que después la caja siga creciendo cerca de un 10 % anual. A eso se suma que cinco clientes son la mitad de los ingresos y que Broadcom ha empezado a avalar a algunos: si la IA se frena, sufrirían a la vez las ventas y los avales. Convicción media: casi nadie ve margen de seguridad, pero si el ritmo actual dura varios años el valor cambia mucho.",
+    "a_favor": [
+     "Ingresos del 4T +97 % y previsión de +100 % para el 1T FY27.",
+     "Flujo libre de 45.281 M $ (+68 %) con solo 1.958 M $ de inversión.",
+     "Software con un 81 % de margen operativo, menos expuesto al ciclo de la IA."
+    ],
+    "en_contra": [
+     "El precio supera el caso optimista (376,03 $) y está un 27,5 % por encima del base.",
+     "Cinco clientes son el 50 % de los ingresos (40 % un año antes).",
+     "Avales de 1.500 M $ que pasarían a unos 50.000 M $ a cierre de FY27 (prensa, citando a la directora financiera)."
+    ],
+    "riesgos": [
+     "Un frenazo del gasto en IA: si la caja cayera un 10 % anual tras FY28, el valor sería de 181 $.",
+     "Que un gran cliente recorte pedidos o reparta sus chips con otro diseñador.",
+     "Margen bruto ajustado a la baja: del 73 % al 71 % previsto (llamada con analistas).",
+     "Descontento de los clientes de VMware con los precios (encuestas).",
+     "Sin confirmar: el FT dice que Broadcom respaldará la financiación del chip de OpenAI. No ha contado para los votos."
+    ],
+    "que_cambiaria": [
+     "Un precio más bajo: Damodaran entraría a 304,73 $; Buffett, a 247,60 $.",
+     "Que se publiquen y acoten las condiciones de los avales.",
+     "Otra subida de la previsión de IA para FY27 (125.000 M $) con el margen bruto estable.",
+     "A peor: que un gran cliente aplace pedidos o que algún aval se active."
+    ],
+    "precio_orientativo": "Damodaran entraría a 304,73 $; Buffett, a 247,60 $; Paramés, a 199,60 $; Pabrai, a 172 $, y Graham, a 69,48 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "31-12-2026",
+      "que": "Pago del dividendo trimestral de 0,72 $"
+     },
+     {
+      "fecha": "Marzo de 2027",
+      "que": "Resultados del 1T FY27 (sin fecha confirmada): ingresos frente a 38.700 M $ e IA frente a 26.000 M $"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": 10.4,
+    "rentabilidad_5a_anual_pct": 42.4,
+    "volatilidad_anual_pct": 48.9,
+    "peor_caida_5a_pct": -40.2,
+    "max_52": 495.0,
+    "min_52": 278.0
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Nota oficial 4T FY26",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+  },
+  {
+   "nombre": "10-K FY26",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/avgo-20261101.htm"
+  },
+  {
+   "nombre": "Llamada con analistas (Investing.com, 10-12-2026)",
+   "enlace": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5749875"
+  },
+  {
+   "nombre": "Avales y OpenAI (Blockonomi, 22-12-2026, cita al FT)",
+   "enlace": "https://blockonomi.com/broadcom-avgo-stock-slides-as-openai-financing-risks-and-us-chip-restrictions-rattle-investors/"
+  },
+  {
+   "nombre": "24/7 Wall St. (21-12-2026)",
+   "enlace": "https://247wallst.com/investing/2026/12/21/broadcom-is-reportedly-co-signing-openais-chip-bill/"
+  },
+  {
+   "nombre": "Rebajas de objetivo (Benzinga)",
+   "enlace": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64027253/these-analysts-cut-their-forecasts-on-broadcom-following-q4-results"
+  },
+  {
+   "nombre": "Previsiones de BPA (GNG Research)",
+   "enlace": "https://www.gngresearch.com/stock/AVGO/forecast/"
+  },
+  {
+   "nombre": "Comparación de semiconductores (XTB, 9-12-2026)",
+   "enlace": "https://www.xtb.com/en/market-analysis/are-semiconductor-stocks-cheap-13-leaders-compared"
+  },
+  {
+   "nombre": "Yahoo Finance",
+   "enlace": "https://finance.yahoo.com/quote/AVGO/"
+  },
+  {
+   "nombre": "The Next Platform (11-12-2026)",
+   "enlace": "https://www.nextplatform.com/compute/2026/12/11/the-ai-xpu-business-is-still-accelerating-at-broadcom/5315969"
+  },
+  {
+   "nombre": "TrendForce: competencia por los chips de Google (20-8-2026)",
+   "enlace": "https://www.trendforce.com/news/2026/08/20/news-marvell-amd-reportedly-shake-up-google-tpu-race-putting-broadcom-mediatek-under-pressure/"
+  },
+  {
+   "nombre": "Encuesta CloudBolt sobre VMware",
+   "enlace": "https://www.channelinsider.com/infrastructure/cloudbolt-vmware-survey-reducing-usage/"
+  },
+  {
+   "nombre": "Múltiplos de Marvell (multiples.vc)",
+   "enlace": "https://multiples.vc/public-comps/marvell-technology-valuation-multiples"
+  }
+ ]
+}
