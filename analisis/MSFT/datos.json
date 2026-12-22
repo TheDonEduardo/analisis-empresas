@@ -1,0 +1,419 @@
+{
+ "fecha": "22-12-2026",
+ "titulo": "Microsoft ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "MSFT",
+   "nombre": "Microsoft Corporation",
+   "bolsa": "Nasdaq",
+   "sector": "Software y nube",
+   "que_hace": "Software y nube para empresas: Azure, Microsoft 365 y su asistente Copilot, Windows, LinkedIn y Xbox. Tiene cerca de un 24 % de OpenAI, que además es un gran cliente de Azure. Invierte a gran escala en centros de datos para inteligencia artificial.",
+   "precio": 457.41,
+   "moneda": "USD",
+   "fecha_precio": "22-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "MEDIA",
+   "frase": "Azure crece un 48 % y el margen aguanta cerca del 50 %, pero la inversión en IA deja un flujo libre del 1,8 % del precio. Nueve de trece prefieren esperar.",
+   "marcador": {
+    "a_favor": 2,
+    "a_la_espera": 9,
+    "en_contra": 2,
+    "nota": 48
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "A 457,41 $ se paga esperanza: mi techo aritmético es 157,85 $. El negocio es excelente; el margen de seguridad, inexistente.",
+     "razones": [
+      "PER (precio entre beneficio anual) 26,1 frente a un máximo de 15, y precio/valor contable 7,24 frente a 1,5 (metricas-MSFT.json). El producto ronda 189, lejos de 22,5.",
+      "Liquidez corriente (lo que vence a corto, cubierto) 1,22 frente a 2 exigido (ficha, balance a 30-9-2026). La deuda a largo, 31.090 M $, queda algo por debajo del capital circulante, 34.169 M $, sin contar arrendamientos.",
+      "Beneficio en 4 de 4 años, pero la fuente no permite comprobar los 10 que pide el método. El número de Graham (precio máximo prudente) es 157,85 $ (ficha)."
+     ],
+     "cambiaria": "Entraría a 157,85 $ o menos, su número de Graham.",
+     "precio_que_pagaria": 157.85,
+     "ticker": "MSFT"
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 70,
+     "frase": "Es una tienda magnífica, pero hoy casi toda la caja se va en ampliar el local. A 457,41 $ prefiero esperar a 313,90 $.",
+     "razones": [
+      "Foso (ventaja difícil de copiar): base instalada de software en las empresas y la nube Azure. ROE (beneficio sobre patrimonio) 34,0 %, entre 29,6 % y 35,1 % en 4 años; margen operativo 49,8 % (ficha y json).",
+      "La caja libre (la que sobra tras invertir) es de 59.957 M $, solo el 1,8 % del precio. Cayó de 74.071 M $ en FY24 pese a subir el beneficio (ficha).",
+      "Valor base 393,15 $, un 16,3 % por debajo del precio, y parte de un flujo optimista de 130.500 M $. Con la caja libre real serían 177,60 $ (ficha)."
+     ],
+     "cambiaria": "Entraría a 313,90 $ o menos, el valor del caso prudente. Revisaría al alza ese precio si la caja libre volviera a crecer y a acercarse al beneficio.",
+     "precio_que_pagaria": 313.9,
+     "ticker": "MSFT"
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "Primero, qué la hunde: invertir sin retorno. El capex es 3,2 veces la amortización. Gran negocio; el precio exige creer demasiado.",
+     "razones": [
+      "Hundimiento 1: la inversión en IA no rinde. Compras de inmovilizado de 135.921 M $ en 12 meses, unas 3,2 veces la amortización, y 364.600 M $ en alquileres firmados aún sin empezar [S] (ficha).",
+      "Hundimiento 2: OpenAI falla, con un 10,8 % de los ingresos, 7.200 M $ por cobrar y 250.000 M $ comprometidos [S]. Hundimiento 3: nube y Copilot se frenan; la cartera contratada está plana desde junio, 677.000 M $ [S] (ficha).",
+      "Calidad clara: ROIC (rendimiento del capital invertido) 27,3 % y deuda sobre patrimonio 0,12 (json). Pero el precio descuenta un 12,7 % anual de crecimiento, frente al 10 % del caso base (ficha)."
+     ],
+     "cambiaria": "Pasaría a favor si el precio dejara de exigir más que el 10 % de crecimiento del caso base y la caja libre se recuperase con el ROIC estable. Pasaría en contra si el ROIC se erosionara o OpenAI incumpliera.",
+     "precio_que_pagaria": null,
+     "ticker": "MSFT"
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Valor donde nadie quiere mirar",
+     "voto": "EN CONTRA",
+     "confianza": 80,
+     "frase": "El flujo de caja libre, lo que sobra tras invertir, renta un 1,8 %. Ahí no veo ganga, veo una factura enorme de centros de datos.",
+     "razones": [
+      "Flujo libre real de 59.957 M $, un 1,8 % del precio, lejos del 10 % atractivo. El 3,8 % del json usa beneficio normalizado, no caja (ficha).",
+      "EV/EBIT (valor de empresa entre beneficio operativo) de 21,1, muy por encima de 8. Las recompras son solo el 0,7 % de la capitalización (json).",
+      "Hay dudas, pero no abandono: está un 18,2 % bajo el máximo y ha rebotado un 8 % desde el 15-12. Citi mantiene compra [S] (ficha)."
+     ],
+     "cambiaria": "Que el flujo libre real dejara de caer (18.633 M $ en el 1T FY27, −27 %) y que precio y caja llevaran su rentabilidad hacia el 10 %, con EV/EBIT cercano a 8.",
+     "precio_que_pagaria": null,
+     "ticker": "MSFT"
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 70,
+     "frase": "Sobrevivir, sobrevive. Pero quiero descuento, y hoy pago 457,41 $ por algo que mi cuenta base valora en 393,15 $.",
+     "razones": [
+      "Peor caso aguantable: deuda sobre patrimonio de 0,12 (json), 64.509 M $ en caja e inversiones y resultado operativo de 163.191 M $ en 12 meses (ficha).",
+      "No hay margen de seguridad: −16,3 % sobre el valor base, que además parte de un flujo optimista. Con el flujo libre real el valor sería 177,60 $ (ficha).",
+      "Ahora exige mucho capital: 135.921 M $ de compras de inmovilizado en 12 meses, más 364.600 M $ en alquileres firmados sin empezar [S] (ficha)."
+     ],
+     "cambiaria": "Entraría a 275,20 $ o menos (valor base con un 30 % de margen), siempre que Azure siga creciendo y OpenAI no falle en sus pagos.",
+     "precio_que_pagaria": 275.2,
+     "ticker": "MSFT"
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Inversión en valor a largo plazo",
+     "voto": "A LA ESPERA",
+     "confianza": 70,
+     "frase": "Buen negocio para diez años, pero mi valor prudente es 313,90 $. La inteligencia artificial está de moda y la factura aún no ha dado cuentas.",
+     "razones": [
+      "El precio, 457,41 $, supera con claridad el valor prudente de 313,90 $ y también el base de 393,15 $ (ficha).",
+      "Negocio sólido y con poca deuda: ROE (rentabilidad sobre el patrimonio) del 34,0 %, entre 30 % y 35 % en 4 años, y deuda sobre patrimonio de 0,12 (ficha y json).",
+      "El precio pide crecer un 12,7 % anual y depende de una inversión en IA unas 3,2 veces la amortización; castigo moderado, −18,2 % desde el máximo (ficha)."
+     ],
+     "cambiaria": "Entraría a 313,90 $ o menos. También revisaría el valor al alza si el flujo libre real se acercara al beneficio normalizado de 130.500 M $.",
+     "precio_que_pagaria": 313.9,
+     "ticker": "MSFT"
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Crecimiento a precio razonable (categoría: robusta que hoy crece como rápida)",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Negocio de casa y oficina, excelente; pero el PEG de 1,15 mira atrás: con un 12-15 % de crecimiento sale 1,7 a 2,2.",
+     "razones": [
+      "PER (precio entre beneficio anual) 26,1 y PEG 1,15 con crecimiento histórico; con un 12-15 % sería de 1,7 a 2,2, ya cerca de caro (ficha).",
+      "La historia se ve en las cuentas: 1T FY27 con ingresos +19 %, beneficio sin OpenAI +18 % y margen operativo de 48,9 % a 49,8 % (nota oficial, 28-10-2026).",
+      "Poca deuda (0,12 sobre patrimonio), pero el flujo libre real de 12 meses, la caja tras inversiones, es 59.957 M $: solo un 1,8 % del precio (ficha)."
+     ],
+     "cambiaria": "A favor si el crecimiento del beneficio sin OpenAI se mantiene en torno al 20 % varios trimestres y el flujo libre vuelve a subir. En contra si el crecimiento se frena hacia el 10 % con el PER actual.",
+     "precio_que_pagaria": null,
+     "ticker": "MSFT"
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad y crecimiento a muy largo plazo",
+     "voto": "A FAVOR",
+     "confianza": 70,
+     "frase": "Cumple 10 de mis 15 puntos: mercado amplio, productos nuevos y 35.562 M $ en investigación; vigilaría la dirección de equipos y Copilot.",
+     "razones": [
+      "10 puntos cumplidos: recorrido, productos nuevos, I+D, fuerza comercial, margen, profundidad directiva, control de costes, ventajas del sector, visión larga y sin dilución (acciones -0,1 %). Valoración cualitativa propia.",
+      "I+D (investigación y desarrollo) de 27.195 M $ en FY23 a 35.562 M $ en FY26; resultado operativo +20,6 % anual en esos años (ficha).",
+      "4 puntos mixtos: sostener márgenes con este capex (inversión en equipos y centros), clima laboral y mandos (despidos, encuestas internas filtradas) y claridad sobre Copilot, del que no dio la cifra reciente. La integridad queda sin dato."
+     ],
+     "cambiaria": "A la espera si el margen operativo cae con claridad desde el 49,8 %, si se confirma el frenazo de Copilot de pago o si empeora el clima interno más allá de Xbox.",
+     "precio_que_pagaria": null,
+     "ticker": "MSFT"
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A FAVOR",
+     "confianza": 62,
+     "frase": "La inteligencia artificial cambia el software de empresa, y Azure creciendo un 48 % muestra quién pone la plataforma.",
+     "razones": [
+      "Azure 33.165 M $, +48 % en el 1T FY27, con guía de +49-50 % a tipo constante para el 2T (ficha; guía de fuente secundaria).",
+      "Plataforma con efecto escala: cartera contratada pendiente de facturar de 677.000 M $ (+73 % anual), aunque plana frente a junio (ficha).",
+      "Los ingresos totales crecen un 19 %: pasa del 15 % que pide el método, pero no llega al 25 %; el segmento de dispositivos y consumo cae un 3 % (ficha)."
+     ],
+     "cambiaria": "A la espera si Azure baja claramente del ritmo de 48 %, si la cartera contratada sigue sin crecer o si OpenAI recorta compras.",
+     "precio_que_pagaria": null,
+     "ticker": "MSFT"
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Dirección del cambio y entorno",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "El negocio va fuerte, con Azure al +48 %, pero la caja libre baja un 27 % y los tipos suben. Todavía no apuesto fuerte.",
+     "razones": [
+      "La tendencia operativa aguanta: en el 1T FY27 los ingresos suben un 19 % y el resultado operativo un 21 %. La guía (previsión de la empresa) para Azure es +49-50 % [S]. El beneficio sin OpenAI sube un 18 %. El beneficio neto trimestral (31.778, 35.766 y 36.629 M $) crece en los dos últimos trimestres, pero sigue por debajo de los 38.458 de diciembre de 2025.",
+      "El entorno y la caja frenan: la Reserva Federal subió los tipos al 4-4,25 % [S]. El flujo libre de 12 meses es 59.957 M $, solo un 1,8 % del precio, frente a 71.611 en el FY25. La cartera contratada (ventas firmadas pendientes) sube un 73 % anual, pero está plana frente a junio: 677.000 frente a 678.000 M $ [S].",
+      "Asimetría no clara: el precio descuenta un 12,7 % de crecimiento anual, partiendo de un beneficio normalizado optimista y no de la caja real. El PER adelantado (precio entre beneficio esperado) es ≈22 frente a ≈29 de media en 5 años [S]. El valor por flujos descontados va de 313,90 a 490,56 $, con el precio en 457,41 $."
+     ],
+     "cambiaria": "A favor: los resultados previstos el 27-1-2027 (sin confirmar) muestran Azure en +49 % o más, la cartera contratada vuelve a crecer frente al trimestre anterior y el flujo libre deja de caer. En contra: Azure se frena por debajo de la guía, o la inversión sigue subiendo con la cartera plana.",
+     "precio_que_pagaria": null,
+     "ticker": "MSFT"
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Negocio dominante, con margen operativo del 49,8 %, pero la caja libre rinde solo un 1,8 % sobre el precio.",
+     "razones": [
+      "Calidad alta: ROE (rentabilidad sobre patrimonio) 34 %, ROIC (sobre capital invertido) 27,3 % y 677.000 M $ de cartera contratada, aunque plana desde junio [S] (ficha).",
+      "Previsibilidad en duda: la caja libre cae de 74.071 M $ (FY24) a 59.957 M $ (últimos 12 meses), y OpenAI aporta un 10,8 % de los ingresos trimestrales [S].",
+      "Palanca débil: recompras de 21.000 M $ con acciones casi sin cambios (−0,1 %). La palanca posible es moderar el capex: 135.921 M $ en 12 meses."
+     ],
+     "cambiaria": "A favor si la caja libre vuelve a crecer con el capex moderándose y Azure mantiene su ritmo (guía +49-50 % a tipo constante [S]). En contra si OpenAI falla en sus compromisos.",
+     "precio_que_pagaria": null,
+     "ticker": "MSFT"
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Evitar la fragilidad",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Sobrevivir, sobrevive. Pero 364.600 millones en alquileres firmados y aún sin empezar son rigidez: robusta en el núcleo, frágil en la apuesta de IA.",
+     "razones": [
+      "Balance robusto: deuda sobre patrimonio (deuda frente a fondos propios) 0,12. La deuda neta de 41.972 M $ (deuda menos caja) es 0,26 veces el resultado operativo de 163.191 M $. La liquidez corriente, activo frente a pasivo a corto, es solo 1,22 (ficha, 30-9-2026).",
+      "Fragilidad que crece: hay 364.600 M $ en arrendamientos firmados fuera de balance, frente a 106.200 un año antes [S]. OpenAI supone el 10,8 % de los ingresos del trimestre y tiene comprometidos 250.000 M $ de compras de Azure [S]: un cliente pesa demasiado.",
+      "Los golpes existen: volatilidad (cuánto oscila el precio) del 36,7 % anual y peor caída en 5 años del −34,2 %. No es antifrágil: el flujo libre (caja tras inversiones) cayó un 27 % en el 1T FY27, y la inversión de 12 meses es unas 3,2 veces la amortización (desgaste contable). Que los directivos arriesguen su dinero: sin dato."
+     ],
+     "cambiaria": "A favor: los arrendamientos pendientes dejan de crecer, el peso de OpenAI baja y el flujo libre vuelve a subir. En contra: OpenAI incumple o recorta sus compromisos, o los arrendamientos siguen creciendo mientras el flujo libre cae.",
+     "precio_que_pagaria": null,
+     "ticker": "MSFT"
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "El precio pide crecer un 12,7 % anual; mi caso base da 393 $, y parte de un flujo de caja optimista.",
+     "razones": [
+      "Historia: líder de nube y software que invierte muchísimo en IA. Vale 457 $ si esa inversión acaba dando caja; Azure crece un 48 % (ficha, 1T FY27).",
+      "El DCF (valor de la caja futura, hoy) da 314 / 393 / 491 $. Justificar 457 $ exige un 12,7 % anual, creíble frente al +20,6 % del resultado operativo FY23-FY26.",
+      "El riesgo está en la reinversión. Con la caja libre real (59.957 M $) en vez del beneficio normalizado (130.500 M $), el valor baja de 393 a 178 $."
+     ],
+     "cambiaria": "Entraría a 393,15 $ o menos (valor base). También revisaría el voto si la caja libre se acercara al beneficio al moderarse el capex (inversión en activos).",
+     "precio_que_pagaria": 393.15,
+     "ticker": "MSFT"
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "26,1",
+     "explicacion": "cuántos años de beneficio pagas, sin contar OpenAI",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROE (rentabilidad del capital)",
+     "valor": "34,0 %",
+     "explicacion": "lo que gana con el dinero de los accionistas",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "27,3 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": true
+    },
+    {
+     "que": "Crecimiento de Azure",
+     "valor": "+48 % (1T FY27)",
+     "explicacion": "si la plataforma crece",
+     "pide": "más del 25 %",
+     "quien": "Wood",
+     "cumple": true
+    },
+    {
+     "que": "Margen operativo",
+     "valor": "49,8 % (antes 48,9 %)",
+     "explicacion": "lo que queda de cada venta",
+     "pide": "que se mantenga o suba",
+     "quien": "Fisher",
+     "cumple": true
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "1,7-2,2",
+     "explicacion": "si pagas de más por crecer (12-15 % anual)",
+     "pide": "menos de 1",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Rentabilidad del flujo libre real",
+     "valor": "1,8 %",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Inversión frente a amortización",
+     "valor": "3,2 veces",
+     "explicacion": "cuánta caja exige crecer",
+     "pide": "que sobre caja",
+     "quien": "Ackman",
+     "cumple": false
+    },
+    {
+     "que": "Deuda sobre patrimonio",
+     "valor": "0,12",
+     "explicacion": "cuánto depende de la deuda",
+     "pide": "poca",
+     "quien": "Pabrai",
+     "cumple": true
+    },
+    {
+     "que": "Alquileres firmados sin empezar",
+     "valor": "364.600 M $",
+     "explicacion": "lo que ya ha prometido pagar, fuera del balance",
+     "pide": "pocos",
+     "quien": "Taleb",
+     "cumple": false
+    },
+    {
+     "que": "Número de Graham",
+     "valor": "157,85 $",
+     "explicacion": "precio máximo a su manera",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "12,7 % al año",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "393,15 $",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 313.9,
+    "base": 393.15,
+    "optimista": 490.56,
+    "margen_pct": -16.3,
+    "supuestos": "DCF con un flujo de partida igual al beneficio normalizado de 12 meses (130.500 M $), no al flujo libre real (59.957 M $): supone que la inversión acabará pareciéndose a la amortización y es un punto de partida optimista. Crecimiento de cinco años del 6 / 10 / 14 % (el 10 % es prudente frente al +21 % del último trimestre), 2 % al final, descuento del 9 %, deuda neta de 41.972 M $ con arrendamientos financieros y 7.446 M de acciones diluidas. No suma nada por OpenAI. Caso base con el flujo libre real: 177,60 $. Caso base al 8 %: 464,60 $; al 10 %: 339,80 $. Con un crecimiento del 12 %: 439,40 $.",
+    "crecimiento_que_descuenta_pct": 12.7
+   },
+   "gestor": {
+    "razonado": "Nueve a la espera, dos a favor (Fisher y Wood) y dos en contra (Graham y Burry). La calidad casi no se discute: ROE del 34 %, margen operativo del 49,8 % y resultado operativo un 21 % arriba. La duda es cuánta caja quedará. En 12 meses Microsoft ha invertido 135.921 M $, 3,2 veces la amortización, y el flujo libre baja desde el FY24 aunque el beneficio sube. Además tiene 364.600 M $ en alquileres firmados que aún no están en el balance y depende bastante de OpenAI. El precio pide un crecimiento del 12,7 % anual: es alcanzable vistos los últimos años, pero no deja margen de seguridad. Fisher y Wood creen que la plataforma lo merece; la mayoría quiere pagar menos o ver que la caja se recupera. Convicción media: la mayoría es clara, pero el resultado cambia bastante con supuestos algo más generosos.",
+    "a_favor": [
+     "Azure +48 % en el 1T FY27 y resultado operativo +21 %, con un margen del 49,8 %.",
+     "Rentabilidad muy alta (ROE del 34 %, ROIC del 27,3 %) y poca deuda.",
+     "Cotiza un 18 % por debajo de su máximo, a unas 22 veces el beneficio esperado, frente a una media de ≈29 en cinco años."
+    ],
+    "en_contra": [
+     "Flujo libre real de 59.957 M $, un 1,8 % del precio, y bajando desde el FY24.",
+     "364.600 M $ en alquileres firmados sin empezar, 3,4 veces más que hace un año.",
+     "El precio supera el valor base (393 $), que ya parte de un flujo optimista."
+    ],
+    "riesgos": [
+     "Que la inversión en IA no rinda lo suficiente.",
+     "OpenAI: ≈10,8 % de los ingresos del trimestre, 7.200 M $ por cobrar y un compromiso de compra de 250.000 M $ (fuente secundaria).",
+     "Freno de Copilot de pago y fallos de servicio como el de Outlook en noviembre (prensa, sin confirmar por la empresa).",
+     "El cambio de amortización de los edificios, de 15 a 25 años, complica comparar beneficio e inversión.",
+     "Tipos de interés más altos: con un descuento del 10 %, el valor base baja a 340 $."
+    ],
+    "que_cambiaria": [
+     "Un precio más bajo: Damodaran entraría a 393 $; Buffett y Paramés, a 314 $; Pabrai, a 275 $.",
+     "Que el flujo libre vuelva a crecer y se acerque al beneficio.",
+     "Que la cartera contratada (677.000 M $) vuelva a crecer; desde junio está plana.",
+     "A peor: que Azure se frene por debajo de la guía o que OpenAI recorte sus compromisos."
+    ],
+    "precio_orientativo": "Damodaran entraría a 393,15 $; Buffett y Paramés, a 313,90 $; Pabrai, a 275,20 $, y Graham, a 157,85 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "27-01-2027",
+      "que": "Resultados del 2T FY27 (fecha prevista, sin confirmar): Azure frente a la guía de +49-50 %, inversión y flujo libre"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -6.2,
+    "rentabilidad_5a_anual_pct": 6.4,
+    "volatilidad_anual_pct": 36.7,
+    "peor_caida_5a_pct": -34.2,
+    "max_52": 559.15,
+    "min_52": 349.2
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Nota oficial 1T FY27",
+   "enlace": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+  },
+  {
+   "nombre": "10-Q (30-9-2026)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0000789019/000119312526436133/msft-20260930.htm"
+  },
+  {
+   "nombre": "Yahoo Finance",
+   "enlace": "https://finance.yahoo.com/quote/MSFT/"
+  },
+  {
+   "nombre": "CNBC (28-10-2026)",
+   "enlace": "https://www.cnbc.com/amp/2026/10/28/microsoft-msft-q1-earnings-report-2027.html"
+  },
+  {
+   "nombre": "Marvin Labs",
+   "enlace": "https://app.marvin-labs.com/agent-result/msft-1q27-azure-reaches-48-as-capex-gets-harder-to-read/"
+  },
+  {
+   "nombre": "Metirai",
+   "enlace": "https://www.metirai.com/blog/microsoft-q1-fy2027-azure-48-percent-capex-lease-shift-2026"
+  },
+  {
+   "nombre": "The Optimist",
+   "enlace": "https://theoptimist.news/microsoft-stock-price-forecast/"
+  },
+  {
+   "nombre": "Foreign Policy Journal (19-12-2026)",
+   "enlace": "https://www.foreignpolicyjournal.com/2026/12/19/microsoft-nasdaq-msft-stock-price-trades-at-a-five-year-valuation-low-even-as-citi-sees-44-upside-to-650/"
+  },
+  {
+   "nombre": "aktiencheck (22-12-2026)",
+   "enlace": "https://aktiencheck.de/en/artikel/microsoft-aktie-prognose-2027-22-12-2026"
+  },
+  {
+   "nombre": "MarketBeat (18-12-2026)",
+   "enlace": "https://www.marketbeat.com/instant-alerts/analyst-microsoft-nasdaq-msft-stock-price-target-lowered-at-citigroup-2026-12-18/"
+  }
+ ]
+}
