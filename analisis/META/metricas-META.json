@@ -1,0 +1,124 @@
+{
+ "ticker": "META",
+ "nombre": "Meta Platforms, Inc.",
+ "precio": 722.49,
+ "moneda": "USD",
+ "fecha_precio": "21-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Precio de cierre del 21-12-2026 (Yahoo vía datos.py). Acciones diluidas medias del 3T 2026: 2.573 M (8-K); en circulación 2.556 M al 16-10-2026 (10-Q). Beneficio contable de 12 meses 75.249 M $ (60.458 − 37.690 + 52.481): incluye un cargo legal de 9.890 M $ (3T 2026) y un beneficio fiscal extraordinario de 8.030 M $ (1T 2026), que casi se compensan. EBIT de 12 meses 79.380 + 9.890 = 89.270 M $; con un impuesto del 16 % (guía del 4T: 15-17 %) ≈ 75.000 M $, que es el beneficio normalizado usado. Flujo libre real de 12 meses: 28.649 M $ (133.087 − 104.438), o unos 25.100 M $ tras el principal de arrendamientos financieros. El DCF usa como flujo «de dueño» el beneficio normalizado, igual que en Google: supone que la inversión acabará pareciéndose a la amortización y por eso es optimista. Deuda 80.922 + 2.747 = 83.669 M $; caja y valores 82.449 M $; deuda neta 1.220 M $ (32.393 M $ con arrendamientos operativos). Crecimiento del 10 %: ingresos +26 % en el 3T 2026, pero la amortización sube un 43 % y el negocio madura."
+ ],
+ "capitalizacion": 1858966770000.0,
+ "per": 24.8,
+ "bpa": 29.149,
+ "p_vc": 6.82,
+ "vc_por_accion": 105.86,
+ "roe_pct": 30.2,
+ "roe_historico_pct": [
+  18.5,
+  25.5,
+  34.1,
+  27.8
+ ],
+ "roic_pct": 22.8,
+ "anos": [],
+ "crec_beneficio_anual_pct": 37.6,
+ "cambio_acciones_pct": -3.2,
+ "crec_bpa_anual_pct": 39.1,
+ "peg": 0.99,
+ "deuda_neta": 1220000000,
+ "deuda_sobre_patrimonio": 0.31,
+ "liquidez_corriente": 2.6,
+ "ncav_por_accion": -15.57,
+ "rentab_fcf_pct": 4.0,
+ "ev_ebit": 20.8,
+ "fcf_sobre_beneficio_pct": [
+  83.1,
+  112.7,
+  86.7,
+  76.3
+ ],
+ "rentab_dividendo_pct": 0.3,
+ "pay_out_pct": 8.8,
+ "recompras_pct": 1.4,
+ "numero_graham": 263.5,
+ "margen_graham_pct": -174.2,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 6.0,
+   "base": 10.0,
+   "optimista": 14.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 11.6,
+ "valor_por_accion": {
+  "prudente": 530.97,
+  "base": 662.77,
+  "optimista": 824.77
+ },
+ "margen_seguridad_pct": -9.0,
+ "precio_con_margen_30": 463.94,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 8.9,
+  "rentabilidad_3a_pct": 104.4,
+  "rentabilidad_3a_anual_pct": 26.9,
+  "rentabilidad_5a_pct": 115.5,
+  "rentabilidad_5a_anual_pct": 16.6,
+  "volatilidad_anual_pct": 46.8,
+  "peor_caida_5a_pct": -73.0,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 31-10-2022"
+ },
+ "rango_52_semanas": [
+  520.26,
+  779.82
+ ],
+ "desde_maximo_52s_pct": -7.4,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2709000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 22768000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 26773000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 15848000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 9860000000.0
+  }
+ ]
+}
