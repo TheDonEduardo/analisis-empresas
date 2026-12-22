@@ -18,19 +18,19 @@ Haces en unos minutos lo que a un analista le lleva una tarde: bajas las cuentas
 ## 2. Fase 1 · Los datos, comprobados (tú, rápido)
 1. **Baja los datos** (cotización, 5 años de precios, dividendos y las cuentas anuales y trimestrales; sin claves):
    ```bash
-   python3 <carpeta de esta skill>/scripts/datos.py TICKER
+   python3 <carpeta de esta skill>/scripts/datos.py TICKER analisis/TICKER
    ```
-   Escribe `empresa-TICKER.json` en la carpeta de trabajo. Si falla (red, ticker), prueba otra vez o busca el ticker correcto.
+   Crea `analisis/TICKER/`, donde van todos los archivos de la empresa, y escribe ahí `empresa-TICKER.json`. Si falla (red, ticker), prueba otra vez o busca el ticker correcto.
 2. **Contrasta tres cifras** con una segunda fuente (1-3 búsquedas: la web de inversores de la empresa, la CNMV o la SEC, o un medio económico): el precio, el beneficio del último año y la deuda neta. Y mira si la empresa **ha presentado resultados después** del último dato de `empresa-TICKER.json` (`ultimo_ejercicio` y `trimestres`). Si hay cifras más nuevas o alguna no cuadra, escríbelas en `ajustes-TICKER.json` (formato en `referencias/formato-datos.md`) con su fuente. Si todo cuadra, no hace falta.
 3. **Las métricas**:
    ```bash
-   python3 <carpeta de esta skill>/scripts/metricas.py empresa-TICKER.json --ajustes ajustes-TICKER.json
+   python3 <carpeta de esta skill>/scripts/metricas.py analisis/TICKER/empresa-TICKER.json --ajustes analisis/TICKER/ajustes-TICKER.json
    ```
    Sin `--ajustes` si no lo has creado. Añade `--banco` si es un banco o una aseguradora (se valoran con el ROE, no con el flujo de caja) y `--descuento 10` (u 11) si es una empresa con más riesgo de lo normal (mucha deuda, un solo producto, país con riesgo). Escribe `metricas-TICKER.json` con cada cifra y su cuenta.
-4. Monta la **ficha** para los agentes: qué hace la empresa (una frase), sector, precio y fecha, las cifras contrastadas, lo que salió de `metricas.py` (copia la tabla) y sus avisos, y las rutas de los dos `.json`. Si hay dos empresas, repite los pasos 1-3 con la segunda y van las dos en la misma ficha.
+4. Escribe la **ficha** para los agentes en `ficha-TICKER.md`: qué hace la empresa (una frase), sector, precio y fecha, las cifras contrastadas, lo que salió de `metricas.py` (copia la tabla) y sus avisos, y las rutas de los dos `.json`. Si hay dos empresas, repite los pasos 1-3 con la segunda y van las dos en la misma ficha.
 
 ## 3. Fase 2 · Los 13 inversores, en 5 agentes a la vez
-Lanza **los 5 en un solo mensaje** con la herramienta de agentes (Agent/Task), en paralelo y con el modelo `sonnet` (leen, buscan y razonan; así gastan menos de tu plan). No esperes a uno para lanzar el siguiente. A cada uno le das la ficha completa y su encargo de `referencias/agentes.md`, con las reglas comunes al final y la ruta de `referencias/inversores.md`:
+Lanza **los 5 en un solo mensaje** con la herramienta de agentes (Agent/Task), en paralelo y con el modelo `sonnet` (leen, buscan y razonan; así gastan menos de tu plan). No esperes a uno para lanzar el siguiente. A cada uno le das las rutas absolutas de la ficha, de los `.json` y de `referencias/inversores.md` (que los lea él) y su encargo de `referencias/agentes.md`, con las reglas comunes al final:
 
 | Agente | Inversores |
 |---|---|
@@ -50,9 +50,9 @@ Cada agente devuelve un bloque ```json con un voto por inversor (A FAVOR, A LA E
 5. Si son **dos empresas**, añade la comparación: cuál prefiere el consejo, por cuántos votos y por qué.
 6. Escribe `datos.json` **con la herramienta de escribir archivos** (formato en `referencias/formato-datos.md`; no hace falta leer `informe.py`) y crea el informe:
    ```bash
-   python3 <carpeta de esta skill>/scripts/informe.py datos.json informe-inversores.pdf
+   python3 <carpeta de esta skill>/scripts/informe.py analisis/TICKER/datos.json analisis/TICKER/informe-inversores-TICKER.pdf
    ```
-   Hace un PDF A4 (portada con el veredicto y el marcador, los 13 votos, los números frente a lo que pide cada uno, las fichas de los 13, el gestor y las fuentes) con Chrome, Edge, Brave o Chromium. Si no hay ninguno, deja el HTML y di que se abra y se guarde como PDF desde Imprimir. No hace falta abrirlo para revisarlo.
+   Hace un PDF A4 (portada con el veredicto y el marcador, los 13 votos, los números frente a lo que pide cada uno, las fichas de los 13, el gestor y las fuentes) con Chrome, Edge, Brave o Chromium. Si no hay ninguno, deja el HTML y di que se abra y se guarde como PDF desde Imprimir. Las páginas tienen alto fijo y lo que no cabe se corta: pon cortos los `valor` de `metricas_clave` y mira la página de los números antes de entregarlo.
 7. **En el chat**, corto: el veredicto y el marcador en la primera línea, una tabla de los 13 (inversor · voto · su frase), lo que cambiaría el veredicto, la ruta del PDF y el aviso de que no es asesoramiento.
 
 ## Reglas

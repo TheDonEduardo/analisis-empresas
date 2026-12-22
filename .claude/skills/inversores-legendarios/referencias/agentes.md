@@ -1,6 +1,6 @@
 # Los 5 agentes y lo que se le dice a cada uno
 
-Se lanzan **los 5 a la vez**, en un solo mensaje, con el modelo `sonnet`. A cada uno se le pasa: la **ficha** de la empresa (o de las dos, si es una comparación), las rutas de `empresa-TICKER.json` y `metricas-TICKER.json` (para que los lea con Read), la ruta de `referencias/inversores.md` (solo sus apartados) y su encargo, copiado de abajo con las **reglas comunes** al final.
+Se lanzan **los 5 a la vez**, en un solo mensaje, con el modelo `sonnet`. A cada uno se le pasa: la ruta de la **ficha** (con las dos empresas, si es una comparación), las rutas de `empresa-TICKER.json` y `metricas-TICKER.json` (para que los lea con Read), la ruta de `referencias/inversores.md` (solo sus apartados) y su encargo, copiado de abajo con las **reglas comunes** al final.
 
 | Agente | Inversores | Por qué juntos |
 |---|---|---|

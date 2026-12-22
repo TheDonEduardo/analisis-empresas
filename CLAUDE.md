@@ -15,4 +15,3 @@ Análisis fundamental y técnico de empresas, lista de observación y niveles pa
 
 ## Convenciones de `analisis/TICKER/`
 - `empresa-`, `ajustes-`, `metricas-` y `ficha-TICKER.md`, `datos.json` e `informe-inversores-TICKER.pdf/.html`.
-- Antes de cada commit, borra `.claude/skills/inversores-legendarios/scripts/__pycache__` (lo crea importar `metricas.py`).
