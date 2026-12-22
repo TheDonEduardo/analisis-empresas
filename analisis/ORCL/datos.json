@@ -1,0 +1,431 @@
+{
+ "fecha": "22-12-2026",
+ "titulo": "Oracle ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "ORCL",
+   "nombre": "Oracle Corporation",
+   "bolsa": "NYSE",
+   "sector": "Software y nube",
+   "que_hace": "Vende bases de datos y programas de gestión para empresas. Ahora también construye y alquila centros de datos con chips de inteligencia artificial, con OpenAI como gran cliente según la prensa.",
+   "precio": 117.59,
+   "moneda": "USD",
+   "fecha_precio": "22-12-2026",
+   "veredicto": "NO PASA EL FILTRO",
+   "conviccion": "MEDIA",
+   "frase": "Crece un 38 %, pero en doce meses gastó 43.171 M $ más de los que generó: depende de prestamistas, accionistas y un gran cliente.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 5,
+    "en_contra": 7,
+    "nota": 22
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 90,
+     "frase": "A 117,59 $ se paga más del doble de los 54,98 $ que justifican beneficios y patrimonio. Eso es pagar esperanza.",
+     "razones": [
+      "PER (precio entre beneficio anual) de 21,2, sobre un tope de 15; precio/valor contable (precio entre patrimonio) de 4,86, sobre 1,5. El producto ronda 103, frente a 22,5 (ficha y metricas, 22-12-2026).",
+      "Balance débil: liquidez corriente (activo entre pasivo a corto) de 0,97, cuando pide 2. El capital circulante es de −2.050 M $ y la deuda, de 134.851 M $ (ficha, 30-11-2026).",
+      "Hay beneficio en los 4 años disponibles (8.503 a 16.984 M $), pero el flujo libre (caja tras invertir) de 12 meses es de −43.171 M $. No hay datos de 10 años."
+     ],
+     "cambiaria": "Un precio de 54,98 $ o menos (su número de Graham, el máximo que pagaría). Para pasar a favor haría falta además reparar el balance, con liquidez claramente superior a 0,97.",
+     "precio_que_pagaria": 54.98,
+     "ticker": "ORCL"
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "EN CONTRA",
+     "confianza": 72,
+     "frase": "Un buen negocio de programas se está jugando la casa en centros de datos: 43.171 M $ de caja negativa en doce meses.",
+     "razones": [
+      "La rentabilidad sobre el patrimonio es del 22,9 % (ficha, corregida), buena. Pero la deuda equivale a 1,77 veces el patrimonio, sobre un tope de 0,5, y hay 263.000 M $ en alquileres firmados sin empezar.",
+      "El foso de bases de datos y gestión convive con un negocio de nube que exige mucho capital: inversión de 94.452 M $, 7,2 veces la amortización (desgaste contable). Gartner muestra a Oracle cediendo cuota en bases de datos (The Register, 2026, fuente secundaria).",
+      "Las acciones en circulación subieron un 9 % en medio año, con 29.786 M $ vendidos (ficha). El valor base de 120,39 $ apenas deja un 2,3 % de margen y parte de un supuesto optimista."
+     ],
+     "cambiaria": "Un precio de 84,27 $ o menos (valor base con un 30 % de descuento) junto con señales de que el flujo libre vuelve a ser positivo, previsto por la empresa desde el segundo semestre de FY28.",
+     "precio_que_pagaria": 84.27,
+     "ticker": "ORCL"
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Primero, qué la mata: un cliente con cerca de la mitad de 638.000 M $ contratados. Esto va al montón de demasiado difícil.",
+     "razones": [
+      "Puede hundirla: (1) que OpenAI no pague, con unos 300.000 M $ de cartera estimados por la prensa; Oracle no publica ese peso (ficha, fuente secundaria).",
+      "(2) Que se cierre o encarezca el crédito: deuda neta de 2,85 veces el EBITDA (beneficio antes de amortizaciones), bonos nuevos al 7-8,65 % y S&P en BBB-. (3) Que la nube de IA acabe en guerra de precios, con Oracle en torno al 3 % del mercado frente a gigantes (Nasdaq/Yahoo, fuente secundaria).",
+      "La rentabilidad sobre el capital invertido es de un 11,4 % (ficha), correcta pero no extraordinaria. Ellison tiene cerca del 38-40 % de las acciones, así que se juega su dinero, aunque ha pignorado (dado en garantía) hasta 413 M de ellas (Forbes, fuente secundaria)."
+     ],
+     "cambiaria": "Que Oracle publique cuánto depende de OpenAI y que esa dependencia baje, y que el flujo libre pase de −43.171 M $ a positivo sin más deuda ni acciones nuevas.",
+     "precio_que_pagaria": null,
+     "ticker": "ORCL"
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata donde nadie mira",
+     "voto": "EN CONTRA",
+     "confianza": 80,
+     "frase": "El mercado la castiga, pero la caja no está barata: se van 43.171 millones más de los que entran en doce meses.",
+     "razones": [
+      "El flujo de caja libre (dinero que sobra tras invertir) es de −43.171 M $ en 12 meses, un −11,7 % sobre la capitalización. El +5,9 % del script no es real (ficha, 10-Q del 15-12-2026).",
+      "El EV/EBIT (precio total, con deuda, entre beneficio operativo) es 17,7, lejos del 8 de una ganga. La deuda neta es de 115.582 M $, 2,85 veces el EBITDA (beneficio antes de amortizaciones), sin contar arrendamientos operativos (ficha).",
+      "Ha caído un 53 % desde el máximo, pero no recompra: las acciones en circulación pasaron de 2.880 M a 3.139 M en medio año, un 9 % más (ficha). La compra de un consejero, unos 3,5 M $, es pequeña y solo está vista en agregadores."
+     ],
+     "cambiaria": "Que el flujo libre pase a positivo en cifras de 12 meses y deje de emitir acciones. La empresa lo prevé desde el 2.º semestre de FY28 (año fiscal que acaba en mayo de 2028), con más de 30.000 M $ en FY29 (ficha).",
+     "precio_que_pagaria": null,
+     "ticker": "ORCL"
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "EN CONTRA",
+     "confianza": 82,
+     "frase": "Primero el peor caso: si el plan se cumple a medias, el valor ronda 52,60 dólares y hoy cuesta 117,59.",
+     "razones": [
+      "Peor caso: con la mitad del flujo de caja previsto, el valor es de 52,60 $ por acción, un 55 % por debajo del precio (ficha, supuestos propios sobre el plan de la empresa).",
+      "Riesgo de fragilidad: 134.851 M $ de deuda y 263.000 M $ de arrendamientos firmados fuera de balance, con OpenAI en cerca de la mitad de la cartera contratada según estimaciones de prensa (ficha). Hoy hay 34.738 M $ en caja e inversiones frente a 9.924 M $ de deuda a corto.",
+      "No es sencilla ni ligera en capital: invirtió 94.452 M $ en 12 meses, 7,2 veces la amortización (desgaste contable de los activos). El margen sobre el valor base de 120,39 $ es solo del 2,3 % (ficha)."
+     ],
+     "cambiaria": "Un precio de 60 $ o menos (la mitad del valor base de 120,39 $), y además flujo libre camino de positivo y menos dependencia de OpenAI.",
+     "precio_que_pagaria": 60,
+     "ticker": "ORCL"
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente y paciencia, sin deuda",
+     "voto": "EN CONTRA",
+     "confianza": 72,
+     "frase": "Castigada sí, barata no: el valor prudente es 90,70 dólares, y una deuda de 134.851 millones deja poco sitio para esperar.",
+     "razones": [
+      "El precio de 117,59 $ está un 30 % por encima del valor prudente de 90,70 $. Ese cálculo ya es optimista, porque parte del beneficio operativo tras impuestos y no del flujo libre real, que es negativo (ficha).",
+      "La deuda aprieta: 2,85 veces el EBITDA, unas 3,9 con arrendamientos operativos, y calificación S&P BBB-, el último escalón antes de bono basura (ficha; la calificación es de fuente secundaria).",
+      "El negocio de bases de datos y gestión es conocido, pero el futuro depende de centros de datos de IA, un sector de moda. El software cayó un 4 % y la infraestructura en la nube creció un 146 % (2T FY27, ficha), así que es difícil saber cómo será en 10 años."
+     ],
+     "cambiaria": "Un precio de 63 $ o menos (un 30 % por debajo del valor prudente de 90,70 $; el margen lo pongo yo), junto con deuda estable o a la baja.",
+     "precio_que_pagaria": 63,
+     "ticker": "ORCL"
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Crecimiento a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Las ventas suben un 38 %, estupendo; pero una tienda que amplía debiendo 134.851 millones me quita el sueño.",
+     "razones": [
+      "Categoría: de crecimiento rápido por ventas (+38 % en el 2T FY27), aunque su historial es de robusta, con ventas de +17 % en FY26. Fuentes: ficha y nota oficial FY26.",
+      "El PEG (precio-beneficio entre crecimiento) es 0,90 según el script, inflado por ganancias extraordinarias. Con el resultado operativo FY23-FY26 (+17,7 % anual, cálculo propio) sube a cerca de 1,2: razonable, no ganga.",
+      "Falla en deuda y caja: deuda neta 2,85 veces el EBITDA (beneficio antes de amortizaciones) y flujo libre (caja tras invertir) de −43.171 M $ en 12 meses (ficha)."
+     ],
+     "cambiaria": "A favor: flujo libre positivo, previsto por la empresa desde el 2S FY28, sin más acciones nuevas y manteniendo ventas por encima del 20 %. En contra: que se frene OCI (su nube de infraestructura) o que OpenAI incumpla pagos.",
+     "precio_que_pagaria": null,
+     "ticker": "ORCL"
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad a muy largo plazo",
+     "voto": "A LA ESPERA",
+     "confianza": 58,
+     "frase": "Mercado y producto convencen; márgenes, plantilla y dilución no. Cuento 7 de 15 puntos, y pido 10.",
+     "razones": [
+      "Cumple 7: recorrido de mercado, productos nuevos, investigación, ventas, margen (operativo 33,6 %), ventaja en bases de datos y visión larga. Investiga 10.272 M $, un 15 % de las ventas FY26.",
+      "Falla 3: márgenes a la baja (coste de nube y software +95 %), trato a la plantilla (de 162.000 a 141.000 empleados) y financiación con dilución (+9 % de acciones en medio año).",
+      "Dudosos o sin dato 5: relación entre directivos, relevo, control de costes, franqueza e integridad. Hay demandas sin resolver por la información sobre OpenAI. Glassdoor: cerca de 3,5 sobre 5."
+     ],
+     "cambiaria": "Llegar a 10 de 15: margen operativo estable o al alza durante varios trimestres, fin de las ampliaciones de capital, transparencia sobre el peso de OpenAI y mejores señales de empleados y clientes.",
+     "precio_que_pagaria": null,
+     "ticker": "ORCL"
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A FAVOR",
+     "confianza": 52,
+     "frase": "La inteligencia artificial está rehaciendo la nube, y Oracle crece un 146 % en infraestructura. Apuesta de alto riesgo, pero dentro.",
+     "razones": [
+      "Está en el cambio de sector: OCI unos 10.000 M $ (+146 %), nube total +80 % e ingresos +38 % en el 2T FY27, muy por encima del 25 % que pide el método (ficha).",
+      "Hay recorrido: cartera contratada de 638.000 M $ y meta de ingresos de 225.000 M $ o más en FY30, frente a 67.400 en FY26. Cuota de nube de solo 3 % (Synergy, 2T 2025).",
+      "Reservas: el coste de nube sube más que las ventas (+95 %), cerca de la mitad de la cartera sería OpenAI (prensa) y Oracle no domina el mercado."
+     ],
+     "cambiaria": "Pasaría a la espera o en contra si OCI creciera por debajo del 50 %, la cartera siguiera cayendo (−26.000 M $ frente a agosto), OpenAI recortara compromisos o el margen no mejorase al ganar escala.",
+     "precio_que_pagaria": null,
+     "ticker": "ORCL"
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Tendencia y ciclo",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Los ingresos aceleran hasta el 38 %, pero nadan contra tipos al alza y crédito caro. Quiero ver girar el crédito antes de apostar fuerte.",
+     "razones": [
+      "Hay aceleración: ingresos de cerca del +30 % en el 1T a +38 % en el 2T (cálculo sobre la ficha), infraestructura en la nube +146 % y previsión de +36-40 % para el 3T (nota del 14-12-2026).",
+      "El entorno pesa: la Reserva Federal subió a 4-4,25 % y apunta a más subidas en 2027. El seguro de impago a 5 años (coste de cubrir su deuda) ronda 380 puntos básicos frente a 58 en octubre de 2025 (ficha, fuente secundaria).",
+      "La asimetría no compensa: con el precio en 117,59 $, los flujos descontados (caja futura traída a hoy) dan 133,10 $ si cumple el plan (+13 %), 176,10 si lo supera (+50 %) y 52,60 si se queda a medias (−55 %). Son supuestos en parte propios de la ficha."
+     ],
+     "cambiaria": "A favor: seguro de impago bajando con claridad, 3T (marzo de 2027) en la parte alta de la previsión con margen operativo sostenido y flujo libre del 2S FY27 no peor que los −5.000 M $ previstos. En contra: ingresos que se frenan, OpenAI que recorta o aplaza contratos, o rebaja de calificación.",
+     "precio_que_pagaria": null,
+     "ticker": "ORCL"
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "EN CONTRA",
+     "confianza": 72,
+     "frase": "Busco caja previsible y aquí faltan 43.171 M $ en doce meses. Eso hoy es una apuesta de construcción, no una máquina de efectivo.",
+     "razones": [
+      "No genera caja: flujo libre (lo que queda tras invertir) de −43.171 M $ en 12 meses, con inversión de 94.452 M $, 7,2 veces la amortización (desgaste contable de activos). La empresa no lo espera positivo hasta el 2S FY28 (ficha, 10-Q del 15-12-2026).",
+      "No es predecible ni de bajo riesgo: deuda neta 115.582 M $, 2,85 veces el EBITDA; cartera contratada de 638.000 M $, cerca de la mitad de OpenAI según Bloomberg y otros medios (dato que Oracle no publica).",
+      "La palanca va al revés: en vez de recomprar, emitió acciones por 29.786 M $ y el número de acciones subió un 9 % en medio año. No he hallado anuncio de recompra, venta de división ni cambio de dirección nuevo (búsqueda, 22-12-2026). Sí es dominante en bases de datos, pero el software cae un 4 %."
+     ],
+     "cambiaria": "Pasaría a la espera con flujo libre positivo varios trimestres seguidos, deuda a la baja sin más emisiones de acciones y una cartera menos dependiente de un solo cliente. También ayudaría que frenara la inversión o repartiera el riesgo con socios y clientes.",
+     "precio_que_pagaria": null,
+     "ticker": "ORCL"
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Antifragilidad y supervivencia",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "Esto es frágil: quema 43.171 millones de caja en doce meses y necesita que clientes, prestamistas y accionistas sigan poniendo dinero.",
+     "razones": [
+      "Deuda neta de 2,85 veces el EBITDA (beneficio antes de intereses y amortizaciones), unas 3,9 con arrendamientos operativos. Aparte, hay 263.000 M $ en alquileres firmados sin empezar, de 15 a 19 años (10-Q a 30-11-2026).",
+      "Dependencia: OpenAI sería cerca de la mitad de los 638.000 M $ de cartera contratada (contratos aún sin facturar), unos 300.000. Es estimación de Bloomberg y otros medios; Oracle no publica ese peso.",
+      "Historial de golpes: volatilidad (vaivén anual del precio) del 66,9 % y peor caída del 68,5 % entre septiembre de 2025 y diciembre de 2026. El software, que daría robustez, cae un 4 % en el trimestre (ficha, 22-12-2026)."
+     ],
+     "cambiaria": "Flujo libre (caja que queda tras invertir) positivo sin emitir más acciones ni bonos, deuda neta claramente por debajo de 2,85 veces el EBITDA y ningún cliente con un peso dominante en la cartera, publicado por Oracle. Una simple bajada del precio no arregla la fragilidad.",
+     "precio_que_pagaria": null,
+     "ticker": "ORCL"
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "A 117,59 $ pagas casi mi valor base, 120,39 $, que ya da por hecho que la inversión se normaliza. Margen: apenas 2,3 %.",
+     "razones": [
+      "Historia: una firma de bases de datos y gestión se endeuda para alquilar centros de datos de IA. El precio exige crecer 14,7 % anual 5 años; el resultado operativo creció ≈17,7 % anual FY23-FY26 (ficha; cálculo propio). Es creíble, pero no basta.",
+      "DCF (flujos futuros traídos a hoy), al 11 %: 90,70 / 120,39 / 156,51 $. Parte de beneficio operativo tras impuestos (21.946 M $), no del flujo libre (caja tras invertir) real, −43.171 M $. Si el plan de caja se queda a la mitad: 52,60 $ (ficha).",
+      "PER (precio entre beneficio anual) 21,2 y EV/EBITDA (valor con deuda entre beneficio bruto operativo) 12,0, frente a SAP 26,4 y 17,0, y Microsoft 23,6 y 15,6 (multiples.vc y GNG Research, 10-12-2026). El descuento es menor de lo que parece: fuera quedan arrendamientos firmados sin empezar por 263.000 M $."
+     ],
+     "cambiaria": "A favor si la acción baja a 90,70 $ (mi valor prudente) sin que empeore el plan, o si el flujo libre real demuestra que va hacia los más de 30.000 M $ prometidos para FY29. En contra si la cartera de OpenAI falla o el plan de caja se retrasa.",
+     "precio_que_pagaria": 90.7,
+     "ticker": "ORCL"
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "Flujo de caja libre (12 meses)",
+     "valor": "−43.171 M $",
+     "explicacion": "caja que queda tras invertir",
+     "pide": "positivo",
+     "quien": "Ackman",
+     "cumple": false
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "−11,7 %",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "21,2",
+     "explicacion": "cuántos años de beneficio pagas",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Liquidez corriente",
+     "valor": "0,97",
+     "explicacion": "activo entre pasivo a corto plazo",
+     "pide": "2 o más",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Deuda entre patrimonio",
+     "valor": "1,77 veces",
+     "explicacion": "cuánto debe por lo que tiene",
+     "pide": "menos de 0,5",
+     "quien": "Buffett",
+     "cumple": false
+    },
+    {
+     "que": "Deuda neta entre EBITDA",
+     "valor": "2,85 veces",
+     "explicacion": "años de beneficio bruto para pagarla",
+     "pide": "poca",
+     "quien": "Taleb",
+     "cumple": false
+    },
+    {
+     "que": "ROE (rentabilidad del patrimonio)",
+     "valor": "22,9 %",
+     "explicacion": "lo que gana con el dinero del accionista",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "Ingresos de infraestructura",
+     "valor": "+146 % (2T)",
+     "explicacion": "si la plataforma crece",
+     "pide": "más del 25 %",
+     "quien": "Wood",
+     "cumple": true
+    },
+    {
+     "que": "Acciones en circulación",
+     "valor": "+9 % en medio año",
+     "explicacion": "si te diluyen",
+     "pide": "que bajen",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Puntos de Fisher",
+     "valor": "7 de 15",
+     "explicacion": "calidad del negocio y la dirección",
+     "pide": "10 o más",
+     "quien": "Fisher",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "14,7 % al año",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": true
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "120,39 $",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "muy por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 90.7,
+    "base": 120.39,
+    "optimista": 156.51,
+    "margen_pct": 2.3,
+    "supuestos": "DCF que NO parte del flujo libre real, porque es negativo, sino del resultado operativo tras impuestos (21.946 M $). Es optimista: supone que la inversión acabará pareciéndose a la amortización. Crece un 11 / 15 / 19 % cinco años y acaba en el 2 %. Descuento del 11 % por la deuda. Deuda neta de 115.582 M $, sin alquileres operativos ni los 263.000 M $ firmados sin empezar. Con el plan de caja de la empresa y supuestos propios: 133,10 $ si lo cumple, 176,10 $ si lo supera y 52,60 $ si se queda a la mitad.",
+    "crecimiento_que_descuenta_pct": 14.7
+   },
+   "gestor": {
+    "razonado": "Siete en contra, cinco a la espera y solo Wood a favor, con poca convicción. No es que el precio sea disparatado: ronda el valor base. El problema es que ese valor solo existe si sale bien un plan enorme. Oracle invierte 94.452 M $ al año, 7,2 veces su amortización, y lo paga con deuda, acciones nuevas y anticipos de clientes. Cerca de la mitad de sus contratos sería de OpenAI, según la prensa. Si el plan se cumple, el valor ronda los 133 $; si se queda a la mitad, unos 53 $. Se arriesga más de lo que se puede ganar. Convicción media: si la caja gira como promete la empresa, el veredicto quedaría viejo.",
+    "a_favor": [
+     "Ingresos +38 % e infraestructura en la nube +146 % en el 2T FY27.",
+     "Cartera contratada de 638.000 M $, con 42.000 M $ nuevos de Google, Meta y otros.",
+     "Cotiza un 53 % por debajo de su máximo, a 14,4 veces el beneficio ajustado previsto para FY27."
+    ],
+    "en_contra": [
+     "Flujo libre de −43.171 M $ en doce meses; la empresa no lo espera positivo hasta el 2S FY28.",
+     "Deuda de 134.851 M $ y otros 263.000 M $ en alquileres firmados sin empezar.",
+     "Un 9 % más de acciones en medio año, y bonos nuevos al 7-8,65 %."
+    ],
+    "riesgos": [
+     "Que OpenAI pague menos o más tarde: sería cerca de la mitad de la cartera (prensa; Oracle no lo publica).",
+     "Una rebaja a bono basura: S&P la tiene en BBB-, el último escalón, y Moody's en perspectiva negativa (prensa).",
+     "Márgenes: el coste de nube y software sube un 95 %.",
+     "Más ampliaciones de capital si el plan de caja se retrasa.",
+     "Demandas de accionistas y bonistas por la información sobre OpenAI e infraestructura."
+    ],
+    "que_cambiaria": [
+     "Flujo libre positivo sin emitir más acciones ni deuda.",
+     "Que Oracle publique cuánto depende de OpenAI y que ese peso baje.",
+     "Un precio más bajo: Damodaran entraría a 90,70 $; Buffett, a 84,27 $ si además gira la caja.",
+     "A peor: rebaja de calificación, otra ampliación o un gran contrato aplazado."
+    ],
+    "precio_orientativo": "Damodaran entraría a 90,70 $; Buffett, a 84,27 $; Paramés, a 63 $; Pabrai, a 60 $, y Graham, a 54,98 $. Casi todos piden además que mejore la caja o la deuda. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "25-1-2027",
+      "que": "Pago del dividendo trimestral de 0,50 $"
+     },
+     {
+      "fecha": "Marzo de 2027",
+      "que": "Resultados del 3T FY27 (sin fecha confirmada): ingresos +36-40 % y flujo libre del semestre frente a −5.000 M $"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -40.6,
+    "rentabilidad_5a_anual_pct": 5.6,
+    "volatilidad_anual_pct": 66.9,
+    "peor_caida_5a_pct": -68.5,
+    "max_52": 250.25,
+    "min_52": 92.27
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "10-Q a 30-11-2026",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+  },
+  {
+   "nombre": "Nota oficial 2T FY27 (8-K)",
+   "enlace": "https://www.stocktitan.net/sec-filings/ORCL/8-k-oracle-corp-reports-material-event-7922cf997b4f.html"
+  },
+  {
+   "nombre": "Llamada con analistas (Yahoo/Motley Fool)",
+   "enlace": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-q2-2027-earnings-151552801.html"
+  },
+  {
+   "nombre": "OpenAI y la cartera (BigGo Finance)",
+   "enlace": "https://finance.biggo.com/news/bf4ebb47-89fd-48d1-ab0b-0e967d0b3f57"
+  },
+  {
+   "nombre": "Demanda de bonistas (Yahoo Finance)",
+   "enlace": "https://finance.yahoo.com/markets/stocks/articles/oracle-face-bondholders-hid-openai-123832245.html"
+  },
+  {
+   "nombre": "Calificaciones (Global Data Center Hub)",
+   "enlace": "https://www.globaldatacenterhub.com/p/oracle-q2-fy27-abilene-ai-data-center-funding"
+  },
+  {
+   "nombre": "Bonos y calificación (Edge Consultancy)",
+   "enlace": "https://edgeconsultancykw.com/oracle-10bn-notes-rated-fitch-bbb-moodys-baa2-sp-bbb-minus/"
+  },
+  {
+   "nombre": "Previsiones de BPA (Seeking Alpha)",
+   "enlace": "https://seekingalpha.com/symbol/ORCL/earnings"
+  },
+  {
+   "nombre": "Precios objetivo (Finbold)",
+   "enlace": "https://finbold.com/wall-street-analysts-update-oracle-stock-price-targets-after-earnings/"
+  },
+  {
+   "nombre": "Yahoo Finance",
+   "enlace": "https://finance.yahoo.com/quote/ORCL/"
+  },
+  {
+   "nombre": "Dealroom: seguro de impago y OpenAI",
+   "enlace": "https://dealroom.co/news/179191-oracle-debt-insurance-hits-record-385bp-as-openai-growth-stalls/"
+  },
+  {
+   "nombre": "Múltiplos de SAP (multiples.vc)",
+   "enlace": "https://multiples.vc/public-comps/sap-valuation-multiples"
+  },
+  {
+   "nombre": "TechRepublic: recortes de plantilla",
+   "enlace": "https://www.techrepublic.com/article/news-oracle-cuts-21000-jobs-rebuilds-around-ai/"
+  },
+  {
+   "nombre": "KPMG: Reserva Federal, diciembre de 2026",
+   "enlace": "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html"
+  }
+ ]
+}

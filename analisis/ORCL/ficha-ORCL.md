@@ -104,7 +104,7 @@ Es decir: el precio ronda el valor **si el plan se cumple**, y se reduce a menos
 
 ## Avisos
 - No se pudieron leer los vencimientos de la deuda ni si el 10-Q da datos de concentración de clientes.
-- Precio intradía. Larry Ellison tiene cerca del 40 % de las acciones [S]; un plan de venta de hasta 50 M de acciones llegaba hasta el 24 de octubre [S].
+- Precio intradía. Larry Ellison tiene cerca del 40 % de las acciones [S]; su plan de venta de hasta 50 M de acciones se habría cancelado el 12-9-2026 sin vender ninguna, según una nota de Oracle que apareció en el buscador pero no se pudo abrir (error 403) [S].
 - Reserva Federal: tipos al 4-4,25 % desde el 9-12-2026 [S].
 - Próximos resultados: marzo de 2027 (sin fecha confirmada).
 
