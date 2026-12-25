@@ -1,0 +1,125 @@
+{
+ "ticker": "CRM",
+ "nombre": "Salesforce, Inc.",
+ "precio": 156.67,
+ "moneda": "USD",
+ "fecha_precio": "24-12-2026 18:00",
+ "ultimo_ejercicio": "2026-01-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Doce meses a 31-10-2026 = FY26 − 9 meses de FY26 + 9 meses de FY27 (notas oficiales del 4T FY26 y del 3T FY27). Precio: último cierre, 24-12-2026. Acciones: 807 M diluidas, las que usa la empresa para el 4T FY27. Beneficio SIN ganancias por inversiones: 9.610 M $ contables menos 4.464 M $ de ganancias en inversiones estratégicas netas de un 23,5 % de impuestos = 6.195 M $. Flujo libre de 12 meses 14.443 M $; para el DCF se resta la compensación en acciones (3.836 M $) y se suman unos 1.000 M $ de intereses netos de impuestos, porque la deuda se resta aparte: 11.607 M $. Deuda neta 31.969 M $ = deuda 39.295 − caja y valores 7.326. No incluye compras pendientes o cerradas tras el trimestre (≈10.600 M $) ni resta las inversiones estratégicas (12.226 M $), que se compensan aproximadamente. Crecimiento del 8 % y descuento del 9 %: supuestos propios.",
+  "El beneficio por acción ha crecido un 236 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %."
+ ],
+ "capitalizacion": 126432690000.0,
+ "per": 20.4,
+ "bpa": 7.677,
+ "p_vc": 3.09,
+ "vc_por_accion": 50.76,
+ "roe_pct": 12.4,
+ "roe_historico_pct": [
+  0.4,
+  6.9,
+  10.1,
+  12.6
+ ],
+ "roic_pct": 9.8,
+ "anos": [],
+ "crec_beneficio_anual_pct": 229.7,
+ "cambio_acciones_pct": -5.3,
+ "crec_bpa_anual_pct": 235.8,
+ "peg": 0.82,
+ "deuda_neta": 31969000000,
+ "deuda_sobre_patrimonio": 0.42,
+ "deuda_neta_ebitda": 2.42,
+ "liquidez_corriente": 0.76,
+ "ncav_por_accion": -30.91,
+ "rentab_fcf_pct": 9.2,
+ "ev_ebit": 17.2,
+ "ev_ebitda": 12.0,
+ "fcf_sobre_beneficio_pct": [
+  3035.1,
+  229.6,
+  200.6,
+  193.1
+ ],
+ "rentab_dividendo_pct": 1.1,
+ "pay_out_pct": 21.3,
+ "recompras_pct": 10.0,
+ "numero_graham": 93.63,
+ "margen_graham_pct": -67.3,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 4.0,
+   "base": 8.0,
+   "optimista": 12.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 0.8,
+ "valor_por_accion": {
+  "prudente": 194.89,
+  "base": 253.44,
+  "optimista": 325.58
+ },
+ "margen_seguridad_pct": 38.2,
+ "precio_con_margen_30": 177.41,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -41.1,
+  "rentabilidad_3a_pct": -40.5,
+  "rentabilidad_3a_anual_pct": -15.9,
+  "volatilidad_anual_pct": 51.0,
+  "peor_caida_5a_pct": -58.1,
+  "peor_caida_5a_desde_hasta": "02-12-2024 → 15-06-2026"
+ },
+ "rango_52_semanas": [
+  146.32,
+  269.11
+ ],
+ "desde_maximo_52s_pct": -41.8,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-07-31",
+   "valor": 1887000000.0
+  },
+  {
+   "fecha": "2025-10-31",
+   "valor": 2086000000.0
+  },
+  {
+   "fecha": "2026-01-31",
+   "valor": 1943000000.0
+  },
+  {
+   "fecha": "2026-04-30",
+   "valor": 2107000000.0
+  },
+  {
+   "fecha": "2026-07-31",
+   "valor": 3526000000.0
+  }
+ ]
+}
