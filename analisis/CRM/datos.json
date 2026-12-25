@@ -1,0 +1,427 @@
+{
+ "fecha": "25-12-2026",
+ "titulo": "Salesforce ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "CRM",
+   "nombre": "Salesforce, Inc.",
+   "bolsa": "NYSE",
+   "sector": "Software empresarial",
+   "que_hace": "Vende programas en la nube para gestionar ventas, atención al cliente y marketing, además de Slack, Tableau e Informatica. Cobra sobre todo por suscripción y por usuario, y ahora también ofrece agentes de inteligencia artificial.",
+   "precio": 156.67,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026",
+   "veredicto": "EL CONSEJO SE DIVIDE",
+   "conviccion": "BAJA",
+   "frase": "El precio solo descuenta crecer un 0,8 % al año, pero la deuda casi se ha triplicado y no se sabe si la IA ayuda o resta.",
+   "marcador": {
+    "a_favor": 3,
+    "a_la_espera": 8,
+    "en_contra": 2,
+    "nota": 52
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 84,
+     "frase": "A la manera de Graham: pago como mucho 93,63 $ por lo demostrado; a 156,67 $ estaría pagando esperanza.",
+     "razones": [
+      "PER (precio dividido entre beneficio anual) de 20,4, sin ganancias por inversiones, sobre un máximo de 15. P/VC (precio frente a patrimonio contable) de 3,09 sobre 1,5. Fuente: ficha, 24-12-2026.",
+      "Balance flojo para este método: liquidez corriente (activo a corto entre deudas a corto) de 0,73 frente a 2 exigido. La deuda pasó de 14.439 M $ en enero a 39.295 M $ a 31-10-2026. Fuente: ficha.",
+      "El número de Graham (precio máximo por beneficio y patrimonio) es 93,63 $, un 40 % por debajo de la cotización. El patrimonio tangible es negativo: −28.937 M $. Fuentes: métricas y ficha."
+     ],
+     "cambiaria": "Un precio de 93,63 $ o menos cumpliría la prueba de precio. Para pasar a favor sin reservas también tendrían que bajar la deuda y mejorar la liquidez.",
+     "precio_que_pagaria": 93.63,
+     "ticker": "CRM"
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio con foso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 58,
+     "frase": "A la manera de Buffett: líder con 20 % de cuota, pero con la IA y tanta deuda nueva quiero entrar a 136,42 $.",
+     "razones": [
+      "Hay indicios de foso: primera en programas de gestión de clientes con un 20,0 % de cuota en 2025, frente a 20,7 % en 2024 (IDC, citado por DigitalToday y Salesforce). Genera 14.443 M $ de flujo libre (caja que sobra tras invertir) en 12 meses.",
+      "La rentabilidad sobre el patrimonio (ROE) es del 15,1 % y solo ahora llega al listón del 15 %; la serie anterior era mucho menor. La deuda es 0,96 veces el patrimonio, por encima de 0,5. Fuentes: ficha y métricas.",
+      "El precio está por debajo del valor prudente de 194,89 $ (crecimiento del 4 %, exigiendo un 9 %). Pero la recompra con deuda se hizo a 187,91 $ de media y quedan unos 10.600 M $ de compras por pagar. Fuente: ficha."
+     ],
+     "cambiaria": "Un precio de 136,42 $ o menos (valor prudente de 194,89 $ con un 30 % de margen). Sin bajar el precio, haría falta crecimiento sin adquisiciones de al menos 9 % y deuda en descenso.",
+     "precio_que_pagaria": 136.42,
+     "ticker": "CRM"
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Primero, qué la mata. Con un 9,7 % sobre el capital y la IA sin resolver, va al montón de demasiado difícil.",
+     "razones": [
+      "Puede hundirla que la IA reduzca las licencias por usuario o que los clientes se hagan sus herramientas. Aplicaciones aún crece un 9,1 %, pero la empresa dejó de publicar los ingresos anualizados de Agentforce, su producto de agentes de IA (ficha, dato secundario).",
+      "Puede hundirla el crecimiento comprado con deuda: sin Informatica los ingresos suben 8,8 % (cálculo de la ficha), la deuda es de 39.295 M $ y el fondo de comercio e intangibles (lo pagado de más al comprar) suman 69.900 M $.",
+      "Puede hundirla un mal reparto del dinero: rentabilidad sobre el capital invertido (ROIC) de 9,7 %, 3.836 M $ de paga en acciones en 12 meses y una recompra de 25.000 M $ con bonos. El precio, que solo exige crecer 0,8 % al año, no es absurdo."
+     ],
+     "cambiaria": "A favor: varios trimestres con crecimiento propio de 9 % o más, datos claros de ingresos de la IA sin pérdida de licencias y menos deuda. En contra: Aplicaciones estancada o flujo libre cayendo.",
+     "precio_que_pagaria": null,
+     "ticker": "CRM"
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata que el mercado rechaza",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "Caja libre al 11,4 %, 8,4 % descontando pagos en acciones, y la cotización 41,8 % bajo máximos. Entraría, vigilando la deuda.",
+     "razones": [
+      "Flujo de caja libre (caja que sobra tras invertir): 14.443 M$ a doce meses, 11,4 % de la capitalización y 8,4 % restando la paga en acciones (ficha, a 31-10-2026).",
+      "Hay rechazo: −41,8 % desde el máximo de 52 semanas y peor caída en 5 años de −58,1 % (ficha). El temor es que la IA reduzca las licencias; KeyBanc rebajó la recomendación en diciembre (prensa).",
+      "En contra: EV/EBIT (precio con deuda entre beneficio operativo) de 17,2, lejos de 8; la deuda pasó de 14.439 a 39.295 M$. Recompró 133 M de acciones a 187,91 $ de media (ficha)."
+     ],
+     "cambiaria": "Pasaría a en contra si el flujo libre de 12 meses cayera con claridad (el del 3T FY27 bajó un 33 %) o si la deuda neta superara 3 veces el EBITDA (hoy 2,42; ≈3,2 con las compras pendientes).",
+     "precio_que_pagaria": null,
+     "ticker": "CRM"
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "La empresa sobrevive, pero en el peor caso valdría 101 $. Para mi margen, esperaría a 126,72 $, la mitad del valor base.",
+     "razones": [
+      "Peor caso de supervivencia aguantable: 14.443 M$ de flujo libre a doce meses, intereses de 467 M$ en el 3T, resultado operativo 5,7 veces esos intereses y ningún vencimiento hasta FY29 (ficha).",
+      "Peor caso de precio: si la caja cae un 5 % anual, vale ≈101 $ (−35 %); si se estanca, ≈148 $ (−6 %) (ficha, descuento del 9 %).",
+      "El margen sobre el valor base de 253,44 $ es del 38,2 %, por debajo del 50 % que pide este método. Además, el patrimonio tangible es de −28.937 M$ (ficha)."
+     ],
+     "cambiaria": "Entraría con la acción en 126,72 $ o menos (50 % del valor base de 253,44 $), siempre que el flujo libre se mantenga.",
+     "precio_que_pagaria": 126.72,
+     "ticker": "CRM"
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor a largo plazo, sin modas y con poca deuda",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Está castigada, pero no sé bien cómo será en diez años y ahora debe más. Pediría 136,42 $.",
+     "razones": [
+      "El valor prudente (caja creciendo un 4 % anual) es 194,89 $ frente a 156,67 $: hay descuento, pero con un 10 % de rentabilidad exigida baja a 165,00 $ (ficha).",
+      "La deuda neta es de 31.969 M$, 2,42 veces el EBITDA (≈3,2 con las compras pendientes), y S&P rebajó la nota de A+ a A (ficha; la rebaja, fuente secundaria).",
+      "A diez años hay dudas: sin Informatica los ingresos crecen un 8,8 % (cálculo de la ficha), el orgánico es algo menor, la IA puede reducir licencias y la empresa dejó de publicar los ingresos anualizados de Agentforce."
+     ],
+     "cambiaria": "Entraría a 136,42 $ o menos (valor prudente de 194,89 $ con un 30 % de margen). También revisaría el voto si bajara la deuda y el crecimiento sin compras se sostuviera en torno al 9 % o más.",
+     "precio_que_pagaria": 136.42,
+     "ticker": "CRM"
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Crecimiento a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Es una robusta, no una rápida: sin compras crece 8,8 %. Con PER 20,4, la historia todavía no está regalada.",
+     "razones": [
+      "Categoría robusta, frenándose: ingresos FY26 +10 % y 3T FY27 +13,4 %, pero 8,8 % sin Informatica (ficha; cálculo propio, y el orgánico real es algo menor).",
+      "PEG (PER, veces el beneficio, entre crecimiento) de 2,0-2,6 con PER 20,4 sin ganancias por inversiones; 1,1-1,4 con PER ajustado 11,3 (ficha). El 0,82 del script no sirve.",
+      "La caja se ve: flujo libre (dinero sobrante tras invertir) de 14.443 M $ en 12 meses; pero la deuda subió de 14.439 a 39.295 M $ para recomprar acciones (ficha)."
+     ],
+     "cambiaria": "A favor si el crecimiento sin compras supera el 10 % varios trimestres con margen estable, lo que acercaría el PEG a 1. En contra si baja del 6 % o el cRPO (contratos pendientes a 12 meses, +14 %) se frena con fuerza.",
+     "precio_que_pagaria": null,
+     "ticker": "CRM"
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad a muy largo plazo",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Cuento 8 de mis 15 puntos: invierte 14,4 % en desarrollo, pero quiero más franqueza y prueba de que sus agentes venden.",
+     "razones": [
+      "Cumple 8 de 15 (juicio propio): mercado por crecer, productos nuevos, ventas, margen, mejora del margen, clientes difíciles de perder, visión a largo plazo y crecimiento sin emitir acciones. Desarrollo: 5.993 M $, 14,4 % de ingresos FY26 (nota oficial 4T FY26).",
+      "Falla 2: clima laboral (reseñas sobre despidos repetidos, aunque Glassdoor da 4,0 sobre 5; reseñas anónimas de enero-junio 2026) y franqueza (dejó de publicar los ingresos anualizados de Agentforce [S]).",
+      "Quedan 5 dudosos o sin dato: eficacia del desarrollo (orgánico bajo 9 %), relación entre directivos, relevo en la dirección, control de costes y honradez, con demandas por Backpage sin resolver (10-Q)."
+     ],
+     "cambiaria": "A favor con 10 de 15 puntos: que vuelva a publicar ingresos de Agentforce, que muestre clientes usándolo a gran escala y que el crecimiento orgánico supere el 10 %. En contra si hay más salidas o despidos y la adopción se estanca.",
+     "precio_que_pagaria": null,
+     "ticker": "CRM"
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A LA ESPERA",
+     "confianza": 40,
+     "frase": "Los agentes de IA cambian el sector, pero con 8,8 % sin compras aún no veo si Salesforce lidera la ola o la sufre.",
+     "razones": [
+      "Crece por debajo del 15 % que pide el método: +13,4 % en el 3T FY27, 8,8 % sin Informatica; el objetivo de 63.000 M $ en FY30 [S] supone ≈10,8 % anual (ficha).",
+      "Hay tracción: más de 29.000 acuerdos de Agentforce desde su lanzamiento, +50 % en el trimestre (nota oficial 4T FY26); Datos y plataforma crece 25,3 %, con ayuda de Informatica (ficha).",
+      "Adopción en duda: KeyBanc estima unos 23.000 de 150.000 clientes usándolo, muchos en pruebas (CIO y TechRadar). Aplicaciones, el grueso, crece 9,1 %. Tamaño y ritmo del mercado: sin dato."
+     ],
+     "cambiaria": "A favor si el crecimiento orgánico pasa del 15 % con ingresos de Agentforce publicados y en fuerte subida. En contra si los clientes recortan licencias por usuario por la IA y Aplicaciones deja de crecer.",
+     "precio_que_pagaria": null,
+     "ticker": "CRM"
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio y la asimetría",
+     "voto": "A LA ESPERA",
+     "confianza": 58,
+     "frase": "El precio solo pide un 0,8 % de crecimiento, pero los contratos a doce meses pasan del 14 % al 9 %: espero el giro.",
+     "razones": [
+      "Sin aceleración propia: ingresos del 3T +13,4 %, pero +8,8 % sin Informatica. Previsión del 4T: +8-10 %, y cRPO (contratos por cobrar en doce meses) ≈+9 % frente al +14 % actual (ficha; nota oficial del 2-12-2026).",
+      "Asimetría favorable: el DCF (valor de la caja futura) da 253,44 $ en el caso base frente a 156,67 $ de precio. Si la caja cae un 5 % anual, ≈101 $ (−35 %). Son supuestos propios del análisis (ficha).",
+      "Entorno en contra: la Reserva Federal subió tipos al 4-4,25 % en diciembre y apunta más subidas en 2027 (prensa, búsqueda del 25-12-2026). Salesforce tiene 6.000 M $ de deuda a tipo variable (ficha)."
+     ],
+     "cambiaria": "A FAVOR si en los resultados de finales de febrero o principios de marzo de 2027 la guía de FY28 muestra que el crecimiento sin compras se acelera por encima del 10 %. EN CONTRA si el cRPO baja del 9 % o el flujo libre vuelve a caer (3T: −33 %).",
+     "precio_que_pagaria": null,
+     "ticker": "CRM"
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "Suscripciones y 14.443 millones de caja libre: el motor está. La palanca ahora es dejar de comprar empresas y pagar deuda.",
+     "razones": [
+      "Sencilla y bastante predecible: cobra por suscripción y tiene 33.600 M $ contratados a 12 meses (+14 %; nota oficial del 2-12-2026). Cuota de mercado y poder de subir precios: sin dato comprobado, así que el dominio queda sin medir.",
+      "Caja libre (la que sobra tras invertir): 14.443 M $ en 12 meses, un 11,4 % de la capitalización, u 8,4 % restando la paga en acciones (ficha). Pero en el 3T cayó un 33 % y la nota no explica por qué.",
+      "La palanca de la recompra ya se usó: 133 M de acciones a 187,91 $, y quedan 22.900 M $ autorizados. La deuda pasó de 14.439 a 39.295 M $; la deuda neta es 2,42 veces el EBITDA (≈3,2 con compras pendientes). Queda frenar compras y desapalancar."
+     ],
+     "cambiaria": "Pasaría a la espera o en contra con otra compra grande a deuda, con el flujo libre anual bajando en vez de subir el 4-5 % previsto para FY27, o con pruebas de que la IA reduce licencias (Aplicaciones crece hoy un 9,1 %).",
+     "precio_que_pagaria": null,
+     "ticker": "CRM"
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Antifragilidad: primero, que el golpe no te mate",
+     "voto": "EN CONTRA",
+     "confianza": 62,
+     "frase": "Pedir prestado para recomprar acciones fabrica fragilidad: la deuda pasó de 14.439 a 39.295 millones en nueve meses.",
+     "razones": [
+      "Menos colchón: deuda neta (deuda menos caja) de 31.969 M $, 2,42 veces el EBITDA (beneficio antes de amortizaciones), ≈3,2 con compras pendientes. Patrimonio tangible: −28.937 M $ (ficha, a 31-10-2026).",
+      "Historia de golpes: volatilidad (vaivén anual del precio) del 51 % y peor caída en 5 años del −58,1 % (2-12-2024 a 15-6-2026; metricas-CRM.json).",
+      "Frágil en balance, aunque la caja resiste: flujo libre (caja que sobra) de 14.443 M $ en 12 meses y sin vencimientos hasta FY29. Pero quedan ≈10.600 M $ de compras por pagar y la IA amenaza el cobro por usuario (ficha)."
+     ],
+     "cambiaria": "Pasaría a A LA ESPERA con deuda neta por debajo de 1,5 veces el EBITDA, sin más compras ni recompras financiadas con deuda, y pruebas de que la IA aumenta los ingresos en vez de reducir licencias.",
+     "precio_que_pagaria": null,
+     "ticker": "CRM"
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A FAVOR",
+     "confianza": 62,
+     "frase": "A 156,67 $ el mercado pide solo un 0,8 % de crecimiento anual de caja; mi historia no necesita ser brillante, solo que no encoja.",
+     "razones": [
+      "La historia: un proveedor maduro de programas de gestión por suscripción, que crece comprando empresas y se ha endeudado para recomprar. La IA puede encogerle las licencias o darle ventas nuevas: 3T FY27 +13,4 % en total, +8,8 % sin Informatica (ficha, cálculo propio).",
+      "Flujos descontados (DCF: la caja futura traída a hoy), al 9 % exigido y 2 % final, a 5 años: 194,89 $ creciendo 4 %, 253,44 $ al 8 % y 325,58 $ al 12 %. El precio descuenta un 0,8 %, creíble frente a lo crecido. El 8 % es generoso, porque parte se compra y esa inversión no está restada. Con 11 % exigido y 4 %, vale 141,80 $; si la caja cae 5 % anual al 9 %, 101,30 $.",
+      "Múltiplos: PER (precio entre beneficio) 20,4 sin ganancias por inversiones y EV/EBITDA (valor con deuda entre beneficio bruto) 12,0 (ficha). 24/7 Wall St. (14-12-2026, otra base) da PER pasado y futuro: Salesforce 18 y 11, Oracle 15 y 12, ServiceNow 54 y 19, Adobe 11 y 8. No es la más barata. EV/EBITDA: Oracle 10,2 (multiples.vc, 4-12-2026); Adobe ≈9,6 (StockAnalysis, sin fecha); ServiceNow, fuentes contradictorias."
+     ],
+     "cambiaria": "Por encima de 177,41 $ (valor base de 253,44 $ menos un 30 % de margen) pasaría a la espera. También si el crecimiento sin compras o el cRPO (contratos por cobrar en 12 meses, hoy +14 %) se frenan hasta apuntar a caja estancada: vale 147,60 $.",
+     "precio_que_pagaria": 177.41,
+     "ticker": "CRM"
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "11,4 %",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": true
+    },
+    {
+     "que": "La misma, sin la paga en acciones",
+     "valor": "8,4 %",
+     "explicacion": "descontando lo que da a la plantilla",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "20,4",
+     "explicacion": "sin ganancias por inversiones",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Liquidez corriente",
+     "valor": "0,73",
+     "explicacion": "activo entre pasivo a corto plazo",
+     "pide": "2 o más",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROE (rentabilidad del patrimonio)",
+     "valor": "15,1 %",
+     "explicacion": "lo que gana con el dinero del accionista",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "Deuda entre patrimonio",
+     "valor": "0,96 veces",
+     "explicacion": "cuánto debe por lo que tiene",
+     "pide": "menos de 0,5",
+     "quien": "Buffett",
+     "cumple": false
+    },
+    {
+     "que": "Deuda neta entre EBITDA",
+     "valor": "2,42 veces",
+     "explicacion": "años de beneficio bruto para pagarla",
+     "pide": "menos de 1,5",
+     "quien": "Taleb",
+     "cumple": false
+    },
+    {
+     "que": "ROIC (rentabilidad del capital invertido)",
+     "valor": "9,7 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento sin Informatica",
+     "valor": "8,8 % (3T)",
+     "explicacion": "si crece por sí misma",
+     "pide": "más del 15 %",
+     "quien": "Wood",
+     "cumple": false
+    },
+    {
+     "que": "Puntos de Fisher",
+     "valor": "8 de 15",
+     "explicacion": "calidad del negocio y la dirección",
+     "pide": "10 o más",
+     "quien": "Fisher",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta el precio",
+     "valor": "0,8 % al año",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": true
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "253,44 $",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": true
+    }
+   ],
+   "valor": {
+    "prudente": 194.89,
+    "base": 253.44,
+    "optimista": 325.58,
+    "margen_pct": 38.2,
+    "supuestos": "DCF con 11.607 M $ de partida: flujo libre de doce meses (14.443 M $), menos la paga en acciones (3.836 M $), más unos 1.000 M $ de intereses netos, porque la deuda se resta aparte. Crece un 4 / 8 / 12 % cinco años y acaba en el 2 %. Descuento del 9 %. Deuda neta de 31.969 M $ y 807 M de acciones. Al 10 %, el caso base baja a 214,80 $. Si la caja se estanca: 147,60 $; si cae un 5 % anual: 101,30 $.",
+    "crecimiento_que_descuenta_pct": 0.8
+   },
+   "gestor": {
+    "razonado": "Tres a favor, ocho a la espera y dos en contra. A diferencia de Oracle o Broadcom, aquí el precio exige poco: basta con que la caja no se encoja. Los que votan a favor se apoyan en eso; entre los que esperan, Buffett, Pabrai y Paramés piden más margen y el resto duda de la dirección. Sin Informatica los ingresos crecen un 8,8 %, la previsión se frena y la empresa ha dejado de publicar los ingresos de Agentforce, justo el dato que diría si la IA suma o resta. Además ha cambiado colchón por deuda: 25.000 M $ para recomprar acciones a 187,91 $, un 20 % por encima del precio actual. Convicción baja: la pregunta decisiva todavía no tiene respuesta en las cuentas.",
+    "a_favor": [
+     "Flujo libre de 14.443 M $, el 11,4 % de lo que vale en bolsa.",
+     "El precio solo descuenta un crecimiento del 0,8 % anual.",
+     "33.600 M $ contratados a doce meses (+14 %) y sin vencimientos de deuda hasta FY29."
+    ],
+    "en_contra": [
+     "La deuda pasó de 14.439 a 39.295 M $ en nueve meses.",
+     "Crece un 8,8 % sin Informatica y prevé un 8-10 % en el 4T, compras incluidas.",
+     "Dejó de publicar los ingresos anualizados de Agentforce (prensa)."
+    ],
+    "riesgos": [
+     "Que la IA reduzca las licencias por usuario: con la caja cayendo un 5 % anual valdría unos 101 $.",
+     "Más compras: unos 10.600 M $ por salir de caja entre Braze, Cresta y Listen Labs.",
+     "El flujo libre del 3T cayó un 33 % y la nota oficial no lo explica.",
+     "Demandas por Backpage, con importe sin estimar (10-Q).",
+     "Conflicto de interés: este análisis lo hace Claude, de Anthropic. Salesforce es accionista y socio de Anthropic, cuya IA también se cita como amenaza para su negocio."
+    ],
+    "que_cambiaria": [
+     "Crecimiento sin compras por encima del 10 %, con la previsión de FY28 como primera prueba.",
+     "Que vuelva a publicar los ingresos de Agentforce y que suban con fuerza.",
+     "Menos deuda y ninguna otra compra grande.",
+     "A peor: que Aplicaciones (+9,1 %) se estanque o que el flujo libre anual baje."
+    ],
+    "precio_orientativo": "Damodaran entra hasta 177,41 $. Buffett y Paramés entrarían a 136,42 $; Pabrai, a 126,72 $, y Graham, a 93,63 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "12-1-2027",
+      "que": "Los accionistas de Braze votan la compra (prensa)"
+     },
+     {
+      "fecha": "Feb.-marzo de 2027",
+      "que": "Resultados del 4T FY27 y previsión de FY28 (sin fecha confirmada)"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -41.1,
+    "rentabilidad_3a_anual_pct": -15.9,
+    "volatilidad_anual_pct": 51.0,
+    "peor_caida_5a_pct": -58.1,
+    "max_52": 269.11,
+    "min_52": 146.32
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Nota oficial 3T FY27",
+   "enlace": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+  },
+  {
+   "nombre": "10-Q a 31-10-2026 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000260/crm-20261031.htm"
+  },
+  {
+   "nombre": "Nota oficial 4T FY26 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000056/crm-q4fy26xexhibit991.htm"
+  },
+  {
+   "nombre": "Resumen de la llamada (BigGo Finance)",
+   "enlace": "https://finance.biggo.com/news/US_CRM_2026-12-02"
+  },
+  {
+   "nombre": "Agentforce sin ingresos anualizados (Signal)",
+   "enlace": "https://www.readsignal.io/article/salesforce-dropped-agentforce-arr-q3-fy2027-agentic-work-units"
+  },
+  {
+   "nombre": "Rebaja de S&P (TIKR)",
+   "enlace": "https://www.tikr.com/blog/salesforce-sinks-as-sp-cuts-its-rating-to-a-on-deals-and-a-25-billion-buyback"
+  },
+  {
+   "nombre": "Participación en Anthropic (FourWeekMBA)",
+   "enlace": "https://fourweekmba.com/ai-salesforces-anthropic-stake-hit-5-1b-42-of-its-bets/"
+  },
+  {
+   "nombre": "Precio antes de resultados (Fair Price Index)",
+   "enlace": "https://www.fairpriceindex.com/stock/CRM/reports/2026-12-02"
+  },
+  {
+   "nombre": "Precios objetivo (The Cerbat Gem)",
+   "enlace": "https://www.thecerbatgem.com/2026/12/24/erste-group-bank-forecasts-stronger-earnings-for-salesforce.html"
+  },
+  {
+   "nombre": "Yahoo Finance",
+   "enlace": "https://finance.yahoo.com/quote/CRM/"
+  },
+  {
+   "nombre": "Comparación con rivales (24/7 Wall St.)",
+   "enlace": "https://247wallst.com/investing/2026/12/14/salesforce-is-now-the-cheapest-stock-in-its-peer-group-is-it-time-to-buy/"
+  },
+  {
+   "nombre": "Dudas sobre Agentforce (CIO)",
+   "enlace": "https://cio.com/article/4198127/salesforces-agentforce-product-maturity-questioned-as-keybanc-cites-weak-customer-traction.html"
+  },
+  {
+   "nombre": "Cuota de mercado según IDC (DigitalToday)",
+   "enlace": "https://www.digitaltoday.co.kr/en/view/74831/salesforce-tops-idc-global-crm-market-share-for-13th-straight-year"
+  }
+ ]
+}
