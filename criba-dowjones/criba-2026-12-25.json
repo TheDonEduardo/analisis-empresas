@@ -1,0 +1,2238 @@
+{
+ "fecha": "2026-12-25",
+ "descuento_pct": 9.0,
+ "resultados": [
+  {
+   "ticker": "CRM",
+   "nombre": "Salesforce, Inc.",
+   "precio": 156.67,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 7,
+   "suspenden": 6,
+   "sin_dato": 0,
+   "quienes_aprueban": [
+    "Burry",
+    "Pabrai",
+    "Paramés",
+    "Lynch",
+    "Druckenmiller",
+    "Ackman",
+    "Damodaran"
+   ],
+   "margen_seguridad_pct": 51.4,
+   "per": 15.1,
+   "roe_pct": 12.4,
+   "rentab_fcf_pct": 10.4,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -28.4 %); liquidez corriente 0.76 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([0.4, 6.9, 10.1, 12.6]); deuda/patrimonio 0.29 (pide < 0,5); caja/beneficio medio 915 % (pide ≈ 100); precio ≤ valor base (margen 51.4 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 9.5 % (pide ≥ 15); margen operativo último 21.5 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen 51.4 %)"
+    },
+    "Burry": {
+     "ok": true,
+     "motivo": "flujo libre 10.4 % (pide ≥ 10) o EV/EBIT 17.2 (pide < 8); deuda neta/EBITDA 0.59 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": true,
+     "motivo": "margen de seguridad 51.4 % (pide ≥ 30); deuda neta/EBITDA 0.59 (pide < 2); inversión/ventas 1.4 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": true,
+     "motivo": "precio 156.67 ≤ valor prudente 256.68; deuda neta/EBITDA 0.59 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": true,
+     "motivo": "PEG 0.6 (pide < 1); ventas creciendo (9.8 %/año); deuda neta/EBITDA 0.59 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 9.8 %/año (pide ≥ 10); margen operativo 5.9 → 21.5 %; margen operativo 21.5 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 9.8 %/año (pide ≥ 15); margen operativo 5.9 → 21.5 %"
+    },
+    "Druckenmiller": {
+     "ok": true,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta -2.6 %/año y las ventas crecen 9.8 %/año"
+    },
+    "Ackman": {
+     "ok": true,
+     "motivo": "flujo libre 10.4 % (pide ≥ 5); caja/beneficio medio 915 % (pide ≥ 80); margen operativo 21.5 % (pide ≥ 15); deuda neta/EBITDA 0.59 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 0.59 (pide < 1); peor caída en 5 años -58.1 % (pide > -40); volatilidad 51.0 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": true,
+     "motivo": "valor base ≥ precio (margen 51.4 %); crecimiento que descuenta el precio -2.6 % ≤ el que ha tenido 9.8 %"
+    }
+   },
+   "avisos": [
+    "El beneficio por acción ha crecido un 236 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %."
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "nombre": "NVIDIA Corporation",
+   "precio": 141.83,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 5,
+   "suspenden": 8,
+   "sin_dato": 0,
+   "quienes_aprueban": [
+    "Munger",
+    "Lynch",
+    "Fisher",
+    "Wood",
+    "Druckenmiller"
+   ],
+   "margen_seguridad_pct": -8.0,
+   "per": 15.2,
+   "roe_pct": 101.5,
+   "rentab_fcf_pct": 4.3,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -285.2 %); liquidez corriente 3.91 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([19.8, 69.2, 91.9, 76.3]); más caja que deuda; caja/beneficio medio 86 % (pide ≈ 100); precio ≤ valor base (margen -8.0 %)"
+    },
+    "Munger": {
+     "ok": true,
+     "motivo": "ROIC 72.6 % (pide ≥ 15); margen operativo último 60.4 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -8.0 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 4.3 % (pide ≥ 10) o EV/EBIT 24.0 (pide < 8); más caja que deuda"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -8.0 % (pide ≥ 30); más caja que deuda; inversión/ventas 2.8 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 141.83 ≤ valor prudente 106.09; más caja que deuda"
+    },
+    "Lynch": {
+     "ok": true,
+     "motivo": "PEG 0.61 (pide < 1); ventas creciendo (100.0 %/año); más caja que deuda"
+    },
+    "Fisher": {
+     "ok": true,
+     "motivo": "ventas 100.0 %/año (pide ≥ 10); margen operativo 20.7 → 60.4 %; margen operativo 60.4 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": true,
+     "motivo": "ventas 100.0 %/año (pide ≥ 15); margen operativo 20.7 → 60.4 %"
+    },
+    "Druckenmiller": {
+     "ok": true,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 16.4 %/año y las ventas crecen 100.0 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 4.3 % (pide ≥ 5); caja/beneficio medio 86 % (pide ≥ 80); margen operativo 60.4 % (pide ≥ 15); más caja que deuda"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "más caja que deuda; peor caída en 5 años -61.8 % (pide > -40); volatilidad 49.0 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -8.0 %); crecimiento que descuenta el precio 16.4 % ≤ el que ha tenido 100.0 %"
+    }
+   },
+   "avisos": [
+    "El beneficio por acción ha crecido un 203 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %."
+   ]
+  },
+  {
+   "ticker": "GOOGL",
+   "nombre": "Alphabet Inc.",
+   "precio": 292.91,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 3,
+   "suspenden": 6,
+   "sin_dato": 4,
+   "quienes_aprueban": [
+    "Lynch",
+    "Fisher",
+    "Druckenmiller"
+   ],
+   "margen_seguridad_pct": null,
+   "per": 15.0,
+   "roe_pct": 35.7,
+   "rentab_fcf_pct": 0.6,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -138.8 %); liquidez corriente 2.01 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": null,
+     "motivo": "ROE ≥ 15 % todos los años ([23.4, 26.0, 30.8, 31.8]); más caja que deuda; caja/beneficio medio 81 % (pide ≈ 100); precio ≤ valor base (margen None %): sin dato"
+    },
+    "Munger": {
+     "ok": null,
+     "motivo": "ROIC 28.7 % (pide ≥ 15); margen operativo último 32.0 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen None %): sin dato"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 0.6 % (pide ≥ 10) o EV/EBIT 21.8 (pide < 8); más caja que deuda"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad None % (pide ≥ 30): sin dato; más caja que deuda; inversión/ventas 22.7 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": null,
+     "motivo": "precio 292.91 ≤ valor prudente None: sin dato; más caja que deuda"
+    },
+    "Lynch": {
+     "ok": true,
+     "motivo": "PEG 0.6 (pide < 1); ventas creciendo (12.5 %/año); más caja que deuda"
+    },
+    "Fisher": {
+     "ok": true,
+     "motivo": "ventas 12.5 %/año (pide ≥ 10); margen operativo 26.5 → 32.0 %; margen operativo 32.0 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 12.5 %/año (pide ≥ 15); margen operativo 26.5 → 32.0 %"
+    },
+    "Druckenmiller": {
+     "ok": true,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); PEG 0.6 (pide ≤ 1,5)"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 0.6 % (pide ≥ 5); caja/beneficio medio 81 % (pide ≥ 80); margen operativo 32.0 % (pide ≥ 15); más caja que deuda"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "más caja que deuda; peor caída en 5 años -40.2 % (pide > -40); volatilidad 36.9 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": null,
+     "motivo": "valor base ≥ precio (margen None %): sin dato; sin DCF al revés"
+    }
+   },
+   "avisos": [
+    "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+   ]
+  },
+  {
+   "ticker": "GS",
+   "nombre": "The Goldman Sachs Group, Inc.",
+   "precio": 819.19,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": true,
+   "aprueban": 3,
+   "suspenden": 7,
+   "sin_dato": 3,
+   "quienes_aprueban": [
+    "Graham",
+    "Lynch",
+    "Druckenmiller"
+   ],
+   "margen_seguridad_pct": -63.9,
+   "per": 11.4,
+   "roe_pct": 13.2,
+   "rentab_fcf_pct": null,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": true,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen 0.8 %); banco: sin liquidez corriente"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([9.2, 6.8, 11.1, 13.0]); banco; banco; precio ≤ valor base (margen -63.9 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "banco: ROE ≥ 15 % todos los años ([9.2, 6.8, 11.1, 13.0]); banco; precio no desorbitado: ≤ 1,15 × valor base (margen -63.9 %)"
+    },
+    "Burry": {
+     "ok": null,
+     "motivo": "no aplica a bancos (sin flujo de caja libre ni deuda/EBITDA)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -63.9 % (pide ≥ 30); banco; banco"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 819.19 ≤ valor prudente 379.23; banco"
+    },
+    "Lynch": {
+     "ok": true,
+     "motivo": "PEG 0.58 (pide < 1); ventas creciendo (7.2 %/año); banco"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 7.2 %/año (pide ≥ 10); márgenes: sin dato; margen: sin dato"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 7.2 %/año (pide ≥ 15); márgenes: sin dato"
+    },
+    "Druckenmiller": {
+     "ok": true,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); PEG 0.58 (pide ≤ 1,5)"
+    },
+    "Ackman": {
+     "ok": null,
+     "motivo": "no aplica a bancos (sin flujo de caja libre ni deuda/EBITDA)"
+    },
+    "Taleb": {
+     "ok": null,
+     "motivo": "bancos: la fragilidad está en el apalancamiento, se juzga en el análisis completo"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -63.9 %); sin DCF al revés"
+    }
+   },
+   "avisos": [
+    "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "nombre": "Microsoft Corporation",
+   "precio": 466.63,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 3,
+   "suspenden": 7,
+   "sin_dato": 3,
+   "quienes_aprueban": [
+    "Fisher",
+    "Wood",
+    "Druckenmiller"
+   ],
+   "margen_seguridad_pct": null,
+   "per": 24.3,
+   "roe_pct": 34.0,
+   "rentab_fcf_pct": 1.7,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -190.9 %); liquidez corriente 1.23 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([35.1, 32.8, 29.6, 30.2]); más caja que deuda; caja/beneficio medio 72 % (pide ≈ 100); precio ≤ valor base (margen None %): sin dato"
+    },
+    "Munger": {
+     "ok": null,
+     "motivo": "ROIC 28.2 % (pide ≥ 15); margen operativo último 46.8 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen None %): sin dato"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 1.7 % (pide ≥ 10) o EV/EBIT 20.4 (pide < 8); más caja que deuda"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad None % (pide ≥ 30): sin dato; más caja que deuda; inversión/ventas 34.9 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": null,
+     "motivo": "precio 466.63 ≤ valor prudente None: sin dato; más caja que deuda"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 1.07 (pide < 1); ventas creciendo (16.1 %/año); más caja que deuda"
+    },
+    "Fisher": {
+     "ok": true,
+     "motivo": "ventas 16.1 %/año (pide ≥ 10); margen operativo 41.8 → 46.8 %; margen operativo 46.8 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": true,
+     "motivo": "ventas 16.1 %/año (pide ≥ 15); margen operativo 41.8 → 46.8 %"
+    },
+    "Druckenmiller": {
+     "ok": true,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); PEG 1.07 (pide ≤ 1,5)"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 1.7 % (pide ≥ 5); caja/beneficio medio 72 % (pide ≥ 80); margen operativo 46.8 % (pide ≥ 15); más caja que deuda"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "más caja que deuda; peor caída en 5 años -34.2 % (pide > -40); volatilidad 36.8 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": null,
+     "motivo": "valor base ≥ precio (margen None %): sin dato; sin DCF al revés"
+    }
+   },
+   "avisos": [
+    "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+   ]
+  },
+  {
+   "ticker": "UNH",
+   "nombre": "UnitedHealth Group Incorporated",
+   "precio": 350.35,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 3,
+   "suspenden": 9,
+   "sin_dato": 1,
+   "quienes_aprueban": [
+    "Pabrai",
+    "Paramés",
+    "Damodaran"
+   ],
+   "margen_seguridad_pct": 34.5,
+   "per": 20.0,
+   "roe_pct": 12.9,
+   "rentab_fcf_pct": 7.2,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -73.0 %); liquidez corriente 0.79 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([25.9, 25.2, 15.5, 12.8]); deuda/patrimonio 0.83 (pide < 0,5); caja/beneficio medio 127 % (pide ≈ 100); precio ≤ valor base (margen 34.5 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 9.4 % (pide ≥ 15); margen operativo último 4.2 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen 34.5 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 7.2 % (pide ≥ 10) o EV/EBIT 19.7 (pide < 8); deuda neta/EBITDA 1.78 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": true,
+     "motivo": "margen de seguridad 34.5 % (pide ≥ 30); deuda neta/EBITDA 1.78 (pide < 2); inversión/ventas 0.8 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": true,
+     "motivo": "precio 350.35 ≤ valor prudente 418.06; deuda neta/EBITDA 1.78 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": null,
+     "motivo": "PEG None (pide < 1): sin dato; ventas creciendo (11.4 %/año); deuda neta/EBITDA 1.78 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 11.4 %/año (pide ≥ 10); margen operativo 8.8 → 4.2 %; margen operativo 4.2 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 11.4 %/año (pide ≥ 15); margen operativo 8.8 → 4.2 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 4.6 %/año y las ventas crecen 11.4 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 7.2 % (pide ≥ 5); caja/beneficio medio 127 % (pide ≥ 80); margen operativo 4.2 % (pide ≥ 15); deuda neta/EBITDA 1.78 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 1.78 (pide < 1); peor caída en 5 años -61.4 % (pide > -40); volatilidad 39.4 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": true,
+     "motivo": "valor base ≥ precio (margen 34.5 %); crecimiento que descuenta el precio 4.6 % ≤ el que ha tenido 11.4 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "JPM",
+   "nombre": "JPMorgan Chase & Co.",
+   "precio": 311.5,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": true,
+   "aprueban": 2,
+   "suspenden": 7,
+   "sin_dato": 4,
+   "quienes_aprueban": [
+    "Lynch",
+    "Druckenmiller"
+   ],
+   "margen_seguridad_pct": -20.4,
+   "per": 13.0,
+   "roe_pct": 15.7,
+   "rentab_fcf_pct": null,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -15.8 %); banco: sin liquidez corriente"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([12.3, 14.6, 16.5, 15.4]); banco; banco; precio ≤ valor base (margen -20.4 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "banco: ROE ≥ 15 % todos los años ([12.3, 14.6, 16.5, 15.4]); banco; precio no desorbitado: ≤ 1,15 × valor base (margen -20.4 %)"
+    },
+    "Burry": {
+     "ok": null,
+     "motivo": "no aplica a bancos (sin flujo de caja libre ni deuda/EBITDA)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -20.4 % (pide ≥ 30); banco; banco"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 311.5 ≤ valor prudente 220.35; banco"
+    },
+    "Lynch": {
+     "ok": true,
+     "motivo": "PEG 0.68 (pide < 1); ventas creciendo (12.5 %/año); banco"
+    },
+    "Fisher": {
+     "ok": null,
+     "motivo": "ventas 12.5 %/año (pide ≥ 10); márgenes: sin dato; margen: sin dato"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 12.5 %/año (pide ≥ 15); márgenes: sin dato"
+    },
+    "Druckenmiller": {
+     "ok": true,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); PEG 0.68 (pide ≤ 1,5)"
+    },
+    "Ackman": {
+     "ok": null,
+     "motivo": "no aplica a bancos (sin flujo de caja libre ni deuda/EBITDA)"
+    },
+    "Taleb": {
+     "ok": null,
+     "motivo": "bancos: la fragilidad está en el apalancamiento, se juzga en el análisis completo"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -20.4 %); sin DCF al revés"
+    }
+   },
+   "avisos": [
+    "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+   ]
+  },
+  {
+   "ticker": "AXP",
+   "nombre": "American Express Company",
+   "precio": 306.66,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:01",
+   "banco": true,
+   "aprueban": 1,
+   "suspenden": 8,
+   "sin_dato": 4,
+   "quienes_aprueban": [
+    "Druckenmiller"
+   ],
+   "margen_seguridad_pct": -49.3,
+   "per": 17.4,
+   "roe_pct": 33.6,
+   "rentab_fcf_pct": null,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -120.4 %); banco: sin liquidez corriente"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([29.9, 29.4, 33.0, 32.0]); banco; banco; precio ≤ valor base (margen -49.3 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "banco: ROE ≥ 15 % todos los años ([29.9, 29.4, 33.0, 32.0]); banco; precio no desorbitado: ≤ 1,15 × valor base (margen -49.3 %)"
+    },
+    "Burry": {
+     "ok": null,
+     "motivo": "no aplica a bancos (sin flujo de caja libre ni deuda/EBITDA)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -49.3 % (pide ≥ 30); banco; banco"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 306.66 ≤ valor prudente 191.48; banco"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 1.08 (pide < 1); ventas creciendo (11.0 %/año); banco"
+    },
+    "Fisher": {
+     "ok": null,
+     "motivo": "ventas 11.0 %/año (pide ≥ 10); márgenes: sin dato; margen: sin dato"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 11.0 %/año (pide ≥ 15); márgenes: sin dato"
+    },
+    "Druckenmiller": {
+     "ok": true,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); PEG 1.08 (pide ≤ 1,5)"
+    },
+    "Ackman": {
+     "ok": null,
+     "motivo": "no aplica a bancos (sin flujo de caja libre ni deuda/EBITDA)"
+    },
+    "Taleb": {
+     "ok": null,
+     "motivo": "bancos: la fragilidad está en el apalancamiento, se juzga en el análisis completo"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -49.3 %); sin DCF al revés"
+    }
+   },
+   "avisos": [
+    "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+   ]
+  },
+  {
+   "ticker": "TRV",
+   "nombre": "The Travelers Companies, Inc.",
+   "precio": 385.98,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": true,
+   "aprueban": 1,
+   "suspenden": 9,
+   "sin_dato": 3,
+   "quienes_aprueban": [
+    "Lynch"
+   ],
+   "margen_seguridad_pct": -25.5,
+   "per": 10.1,
+   "roe_pct": 20.5,
+   "rentab_fcf_pct": null,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -7.3 %); banco: sin liquidez corriente"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([13.1, 11.9, 17.8, 19.0]); banco; banco; precio ≤ valor base (margen -25.5 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "banco: ROE ≥ 15 % todos los años ([13.1, 11.9, 17.8, 19.0]); banco; precio no desorbitado: ≤ 1,15 × valor base (margen -25.5 %)"
+    },
+    "Burry": {
+     "ok": null,
+     "motivo": "no aplica a bancos (sin flujo de caja libre ni deuda/EBITDA)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -25.5 % (pide ≥ 30); banco; banco"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 385.98 ≤ valor prudente 264.26; banco"
+    },
+    "Lynch": {
+     "ok": true,
+     "motivo": "PEG 0.4 (pide < 1); ventas creciendo (9.8 %/año); banco"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 9.8 %/año (pide ≥ 10); márgenes: sin dato; margen: sin dato"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 9.8 %/año (pide ≥ 15); márgenes: sin dato"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); PEG 0.4 (pide ≤ 1,5)"
+    },
+    "Ackman": {
+     "ok": null,
+     "motivo": "no aplica a bancos (sin flujo de caja libre ni deuda/EBITDA)"
+    },
+    "Taleb": {
+     "ok": null,
+     "motivo": "bancos: la fragilidad está en el apalancamiento, se juzga en el análisis completo"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -25.5 %); sin DCF al revés"
+    }
+   },
+   "avisos": [
+    "Sin activo corriente: normal en bancos y aseguradoras (su balance no se lee igual)."
+   ]
+  },
+  {
+   "ticker": "CVX",
+   "nombre": "Chevron Corporation",
+   "precio": 209.73,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:02",
+   "banco": false,
+   "aprueban": 1,
+   "suspenden": 12,
+   "sin_dato": 0,
+   "quienes_aprueban": [
+    "Taleb"
+   ],
+   "margen_seguridad_pct": -39.0,
+   "per": 15.4,
+   "roe_pct": 7.3,
+   "rentab_fcf_pct": 8.2,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -23.5 %); liquidez corriente 1.15 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([22.3, 13.3, 11.6, 6.6]); deuda/patrimonio 0.22 (pide < 0,5); caja/beneficio medio 105 % (pide ≈ 100); precio ≤ valor base (margen -39.0 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 5.9 % (pide ≥ 15); margen operativo último 9.0 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -39.0 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 8.2 % (pide ≥ 10) o EV/EBIT 21.5 (pide < 8); deuda neta/EBITDA 0.53 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -39.0 % (pide ≥ 30); deuda neta/EBITDA 0.53 (pide < 2); inversión/ventas 9.4 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 209.73 ≤ valor prudente 150.91; deuda neta/EBITDA 0.53 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG None (pide < 1): sin dato; ventas creciendo (-7.9 %/año); deuda neta/EBITDA 0.53 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas -7.9 %/año (pide ≥ 10); margen operativo 16.9 → 9.0 %; margen operativo 9.0 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas -7.9 %/año (pide ≥ 15); margen operativo 16.9 → 9.0 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 5.3 %/año y las ventas crecen -7.9 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 8.2 % (pide ≥ 5); caja/beneficio medio 105 % (pide ≥ 80); margen operativo 9.0 % (pide ≥ 15); deuda neta/EBITDA 0.53 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": true,
+     "motivo": "deuda neta/EBITDA 0.53 (pide < 1); peor caída en 5 años -27.3 % (pide > -40); volatilidad 28.0 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -39.0 %); crecimiento que descuenta el precio 5.3 % ≤ el que ha tenido -7.9 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "V",
+   "nombre": "Visa Inc.",
+   "precio": 447.41,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 1,
+   "suspenden": 12,
+   "sin_dato": 0,
+   "quienes_aprueban": [
+    "Taleb"
+   ],
+   "margen_seguridad_pct": -62.3,
+   "per": 35.9,
+   "roe_pct": 63.0,
+   "rentab_fcf_pct": 2.6,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -507.6 %); liquidez corriente 0.97 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([43.9, 49.7, 52.4, 64.6]); deuda/patrimonio 0.61 (pide < 0,5); caja/beneficio medio 104 % (pide ≈ 100); precio ≤ valor base (margen -62.3 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 41.9 % (pide ≥ 15); margen operativo último 51.0 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -62.3 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 2.6 % (pide ≥ 10) o EV/EBIT 29.3 (pide < 8); deuda neta/EBITDA 0.26 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -62.3 % (pide ≥ 30); deuda neta/EBITDA 0.26 (pide < 2); inversión/ventas 2.9 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 447.41 ≤ valor prudente 220.2; deuda neta/EBITDA 0.26 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 2.54 (pide < 1); ventas creciendo (11.3 %/año); deuda neta/EBITDA 0.26 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 11.3 %/año (pide ≥ 10); margen operativo 51.6 → 51.0 %; margen operativo 51.0 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 11.3 %/año (pide ≥ 15); margen operativo 51.6 → 51.0 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 20.2 %/año y las ventas crecen 11.3 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 2.6 % (pide ≥ 5); caja/beneficio medio 104 % (pide ≥ 80); margen operativo 51.0 % (pide ≥ 15); deuda neta/EBITDA 0.26 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": true,
+     "motivo": "deuda neta/EBITDA 0.26 (pide < 1); peor caída en 5 años -22.2 % (pide > -40); volatilidad 21.5 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -62.3 %); crecimiento que descuenta el precio 20.2 % ≤ el que ha tenido 11.3 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "DIS",
+   "nombre": "The Walt Disney Company",
+   "precio": 136.27,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:02",
+   "banco": false,
+   "aprueban": 1,
+   "suspenden": 12,
+   "sin_dato": 0,
+   "quienes_aprueban": [
+    "Lynch"
+   ],
+   "margen_seguridad_pct": -78.4,
+   "per": 23.9,
+   "roe_pct": 8.9,
+   "rentab_fcf_pct": 4.5,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -50.0 %); liquidez corriente 0.74 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([2.4, 4.9, 11.3, 8.9]); deuda/patrimonio 0.42 (pide < 0,5); caja/beneficio medio 142 % (pide ≈ 100); precio ≤ valor base (margen -78.4 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 7.7 % (pide ≥ 15); margen operativo último 16.1 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -78.4 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 4.5 % (pide ≥ 10) o EV/EBIT 17.2 (pide < 8); deuda neta/EBITDA 1.75 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -78.4 % (pide ≥ 30); deuda neta/EBITDA 1.75 (pide < 2); inversión/ventas 8.5 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 136.27 ≤ valor prudente 56.31; deuda neta/EBITDA 1.75 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": true,
+     "motivo": "PEG 0.96 (pide < 1); ventas creciendo (4.8 %/año); deuda neta/EBITDA 1.75 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 4.8 %/año (pide ≥ 10); margen operativo 10.1 → 16.1 %; margen operativo 16.1 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 4.8 %/año (pide ≥ 15); margen operativo 10.1 → 16.1 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 13.3 %/año y las ventas crecen 4.8 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 4.5 % (pide ≥ 5); caja/beneficio medio 142 % (pide ≥ 80); margen operativo 16.1 % (pide ≥ 15); deuda neta/EBITDA 1.75 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 1.75 (pide < 1); peor caída en 5 años -49.7 % (pide > -40); volatilidad 25.4 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -78.4 %); crecimiento que descuenta el precio 13.3 % ≤ el que ha tenido 4.8 %"
+    }
+   },
+   "avisos": [
+    "El beneficio por acción ha crecido un 64 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %."
+   ]
+  },
+  {
+   "ticker": "JNJ",
+   "nombre": "Johnson & Johnson",
+   "precio": 257.76,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 1,
+   "suspenden": 12,
+   "sin_dato": 0,
+   "quienes_aprueban": [
+    "Taleb"
+   ],
+   "margen_seguridad_pct": -99.8,
+   "per": 38.6,
+   "roe_pct": 35.0,
+   "rentab_fcf_pct": 3.2,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -261.2 %); liquidez corriente 1.03 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([23.4, 51.1, 19.7, 32.9]); deuda/patrimonio 0.59 (pide < 0,5); caja/beneficio medio 87 % (pide ≈ 100); precio ≤ valor base (margen -99.8 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 21.3 % (pide ≥ 15); margen operativo último 27.2 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -99.8 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 3.2 % (pide ≥ 10) o EV/EBIT 19.3 (pide < 8); deuda neta/EBITDA 0.79 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -99.8 % (pide ≥ 30); deuda neta/EBITDA 0.79 (pide < 2); inversión/ventas 5.5 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 257.76 ≤ valor prudente 100.79; deuda neta/EBITDA 0.79 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 2.21 (pide < 1); ventas creciendo (5.6 %/año); deuda neta/EBITDA 0.79 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 5.6 %/año (pide ≥ 10); margen operativo 26.3 → 27.2 %; margen operativo 27.2 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 5.6 %/año (pide ≥ 15); margen operativo 26.3 → 27.2 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 17.5 %/año y las ventas crecen 5.6 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 3.2 % (pide ≥ 5); caja/beneficio medio 87 % (pide ≥ 80); margen operativo 27.2 % (pide ≥ 15); deuda neta/EBITDA 0.79 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": true,
+     "motivo": "deuda neta/EBITDA 0.79 (pide < 1); peor caída en 5 años -22.1 % (pide > -40); volatilidad 23.7 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -99.8 %); crecimiento que descuenta el precio 17.5 % ≤ el que ha tenido 5.6 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "AAPL",
+   "nombre": "Apple Inc.",
+   "precio": 345.67,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 1,
+   "suspenden": 12,
+   "sin_dato": 0,
+   "quienes_aprueban": [
+    "Taleb"
+   ],
+   "margen_seguridad_pct": -101.9,
+   "per": 38.0,
+   "roe_pct": 142.3,
+   "rentab_fcf_pct": 2.7,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -770.0 %); liquidez corriente 1.02 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([156.1, 164.6, 151.9, 117.9]); deuda/patrimonio 0.71 (pide < 0,5); caja/beneficio medio 102 % (pide ≈ 100); precio ≤ valor base (margen -101.9 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 68.3 % (pide ≥ 15); margen operativo último 33.0 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -101.9 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 2.7 % (pide ≥ 10) o EV/EBIT 31.9 (pide < 8); deuda neta/EBITDA 0.14 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -101.9 % (pide ≥ 30); deuda neta/EBITDA 0.14 (pide < 2); inversión/ventas 1.9 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 345.67 ≤ valor prudente 136.63; deuda neta/EBITDA 0.14 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 2.84 (pide < 1); ventas creciendo (7.7 %/año); deuda neta/EBITDA 0.14 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 7.7 %/año (pide ≥ 10); margen operativo 29.8 → 33.0 %; margen operativo 33.0 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 7.7 %/año (pide ≥ 15); margen operativo 29.8 → 33.0 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 20.6 %/año y las ventas crecen 7.7 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 2.7 % (pide ≥ 5); caja/beneficio medio 102 % (pide ≥ 80); margen operativo 33.0 % (pide ≥ 15); deuda neta/EBITDA 0.14 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": true,
+     "motivo": "deuda neta/EBITDA 0.14 (pide < 1); peor caída en 5 años -27.0 % (pide > -40); volatilidad 24.8 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -101.9 %); crecimiento que descuenta el precio 20.6 % ≤ el que ha tenido 7.7 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "AMZN",
+   "nombre": "Amazon.com, Inc.",
+   "precio": 274.21,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 8,
+   "sin_dato": 5,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": null,
+   "per": 21.8,
+   "roe_pct": 22.3,
+   "rentab_fcf_pct": -1.6,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 3 de 4 años; precio bajo el número de Graham (margen -163.6 %); liquidez corriente 1.05 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([-1.9, 15.1, 20.7, 18.9]); deuda/patrimonio 0.37 (pide < 0,5); caja/beneficio medio 198 % (pide ≈ 100); precio ≤ valor base (margen None %): sin dato"
+    },
+    "Munger": {
+     "ok": null,
+     "motivo": "ROIC 16.8 % (pide ≥ 15); margen operativo último 11.2 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen None %): sin dato"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre -1.6 % (pide ≥ 10) o EV/EBIT 29.8 (pide < 8); deuda neta/EBITDA 0.16 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad None % (pide ≥ 30): sin dato; deuda neta/EBITDA 0.16 (pide < 2); inversión/ventas 18.4 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": null,
+     "motivo": "precio 274.21 ≤ valor prudente None: sin dato; deuda neta/EBITDA 0.16 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": null,
+     "motivo": "PEG None (pide < 1): sin dato; ventas creciendo (11.7 %/año); deuda neta/EBITDA 0.16 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 11.7 %/año (pide ≥ 10); margen operativo 2.4 → 11.2 %; margen operativo 11.2 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 11.7 %/año (pide ≥ 15); margen operativo 2.4 → 11.2 %"
+    },
+    "Druckenmiller": {
+     "ok": null,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); PEG None (pide ≤ 1,5): sin dato"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre -1.6 % (pide ≥ 5); caja/beneficio medio 198 % (pide ≥ 80); margen operativo 11.2 % (pide ≥ 15); deuda neta/EBITDA 0.16 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 0.16 (pide < 1); peor caída en 5 años -49.6 % (pide > -40); volatilidad 36.3 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": null,
+     "motivo": "valor base ≥ precio (margen None %): sin dato; sin DCF al revés"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "WMT",
+   "nombre": "Walmart Inc.",
+   "precio": 124.71,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 9,
+   "sin_dato": 4,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": null,
+   "per": 47.6,
+   "roe_pct": 23.0,
+   "rentab_fcf_pct": 1.3,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -359.3 %); liquidez corriente 0.79 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([15.2, 18.5, 21.4, 22.0]); deuda/patrimonio 0.67 (pide < 0,5); caja/beneficio medio 83 % (pide ≈ 100); precio ≤ valor base (margen None %): sin dato"
+    },
+    "Munger": {
+     "ok": null,
+     "motivo": "ROIC 16.9 % (pide ≥ 15); margen operativo último 4.2 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen None %): sin dato"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 1.3 % (pide ≥ 10) o EV/EBIT 32.5 (pide < 8); deuda neta/EBITDA 1.23 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": null,
+     "motivo": "margen de seguridad None % (pide ≥ 30): sin dato; deuda neta/EBITDA 1.23 (pide < 2); inversión/ventas 3.7 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": null,
+     "motivo": "precio 124.71 ≤ valor prudente None: sin dato; deuda neta/EBITDA 1.23 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 1.99 (pide < 1); ventas creciendo (5.3 %/año); deuda neta/EBITDA 1.23 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 5.3 %/año (pide ≥ 10); margen operativo 3.3 → 4.2 %; margen operativo 4.2 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 5.3 %/año (pide ≥ 15); margen operativo 3.3 → 4.2 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); PEG 1.99 (pide ≤ 1,5)"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 1.3 % (pide ≥ 5); caja/beneficio medio 83 % (pide ≥ 80); margen operativo 4.2 % (pide ≥ 15); deuda neta/EBITDA 1.23 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 1.23 (pide < 1); peor caída en 5 años -24.9 % (pide > -40); volatilidad 27.5 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": null,
+     "motivo": "valor base ≥ precio (margen None %): sin dato; sin DCF al revés"
+    }
+   },
+   "avisos": [
+    "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+   ]
+  },
+  {
+   "ticker": "BA",
+   "nombre": "The Boeing Company",
+   "precio": 162.22,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 11,
+   "sin_dato": 2,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": null,
+   "per": 17.4,
+   "roe_pct": 244.4,
+   "rentab_fcf_pct": 0.0,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 1 de 4 años; precio bajo el número de Graham (margen -325.0 %); liquidez corriente 1.19 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([31.1, 12.9, 303.9, 34.6]); deuda/patrimonio 9.98 (pide < 0,5); caja/beneficio medio -56 % (pide ≈ 100); precio ≤ valor base (margen None %): sin dato"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 7.7 % (pide ≥ 15); margen operativo último -6.1 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen None %): sin dato"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 0.0 % (pide ≥ 10) o EV/EBIT 28.2 (pide < 8); deuda neta/EBITDA 9.29 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad None % (pide ≥ 30): sin dato; deuda neta/EBITDA 9.29 (pide < 2); inversión/ventas 3.3 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 162.22 ≤ valor prudente None: sin dato; deuda neta/EBITDA 9.29 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG None (pide < 1): sin dato; ventas creciendo (10.3 %/año); deuda neta/EBITDA 9.29 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 10.3 %/año (pide ≥ 10); margen operativo -5.3 → -6.1 %; margen operativo -6.1 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 10.3 %/año (pide ≥ 15); margen operativo -5.3 → -6.1 %"
+    },
+    "Druckenmiller": {
+     "ok": null,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); PEG None (pide ≤ 1,5): sin dato"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 0.0 % (pide ≥ 5); caja/beneficio medio -56 % (pide ≥ 80); margen operativo -6.1 % (pide ≥ 15); deuda neta/EBITDA 9.29 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 9.29 (pide < 1); peor caída en 5 años -48.3 % (pide > -40); volatilidad 33.1 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": null,
+     "motivo": "valor base ≥ precio (margen None %): sin dato; sin DCF al revés"
+    }
+   },
+   "avisos": [
+    "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+   ]
+  },
+  {
+   "ticker": "NKE",
+   "nombre": "NIKE, Inc.",
+   "precio": 33.29,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -30.4,
+   "per": 16.0,
+   "roe_pct": 22.1,
+   "rentab_fcf_pct": 4.3,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -53.6 %); liquidez corriente 1.96 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([36.2, 39.5, 24.4, 20.9]); deuda/patrimonio 0.74 (pide < 0,5); caja/beneficio medio 96 % (pide ≈ 100); precio ≤ valor base (margen -30.4 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 13.3 % (pide ≥ 15); margen operativo último 8.2 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -30.4 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 4.3 % (pide ≥ 10) o EV/EBIT 13.5 (pide < 8); deuda neta/EBITDA 0.44 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -30.4 % (pide ≥ 30); deuda neta/EBITDA 0.44 (pide < 2); inversión/ventas 1.5 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 33.29 ≤ valor prudente 25.53; deuda neta/EBITDA 0.44 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG None (pide < 1): sin dato; ventas creciendo (-3.2 %/año); deuda neta/EBITDA 0.44 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas -3.2 %/año (pide ≥ 10); margen operativo 11.5 → 8.2 %; margen operativo 8.2 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas -3.2 %/año (pide ≥ 15); margen operativo 11.5 → 8.2 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 4.5 %/año y las ventas crecen -3.2 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 4.3 % (pide ≥ 5); caja/beneficio medio 96 % (pide ≥ 80); margen operativo 8.2 % (pide ≥ 15); deuda neta/EBITDA 0.44 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 0.44 (pide < 1); peor caída en 5 años -81.0 % (pide > -40); volatilidad 38.3 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -30.4 %); crecimiento que descuenta el precio 4.5 % ≤ el que ha tenido -3.2 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "AMGN",
+   "nombre": "Amgen Inc.",
+   "precio": 476.44,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -35.3,
+   "per": 27.3,
+   "roe_pct": 106.1,
+   "rentab_fcf_pct": 3.7,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -500.2 %); liquidez corriente 1.14 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([179.0, 107.8, 69.6, 89.1]); deuda/patrimonio 6.31 (pide < 0,5); caja/beneficio medio 151 % (pide ≈ 100); precio ≤ valor base (margen -35.3 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 15.9 % (pide ≥ 15); margen operativo último 25.8 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -35.3 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 3.7 % (pide ≥ 10) o EV/EBIT 25.8 (pide < 8); deuda neta/EBITDA 2.5 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -35.3 % (pide ≥ 30); deuda neta/EBITDA 2.5 (pide < 2); inversión/ventas 5.3 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 476.44 ≤ valor prudente 265.94; deuda neta/EBITDA 2.5 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 5.19 (pide < 1); ventas creciendo (12.3 %/año); deuda neta/EBITDA 2.5 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 12.3 %/año (pide ≥ 10); margen operativo 38.6 → 25.8 %; margen operativo 25.8 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 12.3 %/año (pide ≥ 15); margen operativo 38.6 → 25.8 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 17.0 %/año y las ventas crecen 12.3 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 3.7 % (pide ≥ 5); caja/beneficio medio 151 % (pide ≥ 80); margen operativo 25.8 % (pide ≥ 15); deuda neta/EBITDA 2.5 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 2.5 (pide < 1); peor caída en 5 años -24.5 % (pide > -40); volatilidad 30.9 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -35.3 %); crecimiento que descuenta el precio 17.0 % ≤ el que ha tenido 12.3 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "IBM",
+   "nombre": "International Business Machines Corporation",
+   "precio": 284.53,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -70.0,
+   "per": 23.9,
+   "roe_pct": 35.3,
+   "rentab_fcf_pct": 5.3,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -194.3 %); liquidez corriente 0.96 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([7.5, 33.3, 22.1, 32.4]); deuda/patrimonio 1.98 (pide < 0,5); caja/beneficio medio 245 % (pide ≈ 100); precio ≤ valor base (margen -70.0 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 9.7 % (pide ≥ 15); margen operativo último 18.5 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -70.0 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 5.3 % (pide ≥ 10) o EV/EBIT 25.8 (pide < 8); deuda neta/EBITDA 2.71 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -70.0 % (pide ≥ 30); deuda neta/EBITDA 2.71 (pide < 2); inversión/ventas 2.6 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 284.53 ≤ valor prudente 125.62; deuda neta/EBITDA 2.71 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 0.96 (pide < 1); ventas creciendo (3.7 %/año); deuda neta/EBITDA 2.71 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 3.7 %/año (pide ≥ 10); margen operativo 13.5 → 18.5 %; margen operativo 18.5 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 3.7 %/año (pide ≥ 15); margen operativo 13.5 → 18.5 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 11.4 %/año y las ventas crecen 3.7 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 5.3 % (pide ≥ 5); caja/beneficio medio 245 % (pide ≥ 80); margen operativo 18.5 % (pide ≥ 15); deuda neta/EBITDA 2.71 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 2.71 (pide < 1); peor caída en 5 años -31.2 % (pide > -40); volatilidad 53.1 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -70.0 %); crecimiento que descuenta el precio 11.4 % ≤ el que ha tenido 3.7 %"
+    }
+   },
+   "avisos": [
+    "El beneficio por acción ha crecido un 84 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %."
+   ]
+  },
+  {
+   "ticker": "MRK",
+   "nombre": "Merck & Co., Inc.",
+   "precio": 138.86,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:01",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -88.7,
+   "per": 140.1,
+   "roe_pct": 36.9,
+   "rentab_fcf_pct": 4.3,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -537.9 %); liquidez corriente 1.54 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([31.6, 1.0, 37.0, 34.7]); deuda/patrimonio 0.94 (pide < 0,5); caja/beneficio medio 695 % (pide ≈ 100); precio ≤ valor base (margen -88.7 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 19.1 % (pide ≥ 15); margen operativo último 34.0 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -88.7 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 4.3 % (pide ≥ 10) o EV/EBIT 16.9 (pide < 8); deuda neta/EBITDA 2.41 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -88.7 % (pide ≥ 30); deuda neta/EBITDA 2.41 (pide < 2); inversión/ventas 6.3 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 138.86 ≤ valor prudente 59.44; deuda neta/EBITDA 2.41 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 15.85 (pide < 1); ventas creciendo (3.1 %/año); deuda neta/EBITDA 2.41 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 3.1 %/año (pide ≥ 10); margen operativo 30.8 → 34.0 %; margen operativo 34.0 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 3.1 %/año (pide ≥ 15); margen operativo 30.8 → 34.0 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 13.2 %/año y las ventas crecen 3.1 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 4.3 % (pide ≥ 5); caja/beneficio medio 695 % (pide ≥ 80); margen operativo 34.0 % (pide ≥ 15); deuda neta/EBITDA 2.41 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 2.41 (pide < 1); peor caída en 5 años -42.4 % (pide > -40); volatilidad 30.6 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -88.7 %); crecimiento que descuenta el precio 13.2 % ≤ el que ha tenido 3.1 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "PG",
+   "nombre": "The Procter & Gamble Company",
+   "precio": 176.49,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:01",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -107.4,
+   "per": 26.1,
+   "roe_pct": 29.7,
+   "rentab_fcf_pct": 3.7,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -196.4 %); liquidez corriente 0.68 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([30.7, 29.0, 30.2, 29.1]); deuda/patrimonio 0.65 (pide < 0,5); caja/beneficio medio 99 % (pide ≈ 100); precio ≤ valor base (margen -107.4 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 19.3 % (pide ≥ 15); margen operativo último 22.7 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -107.4 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 3.7 % (pide ≥ 10) o EV/EBIT 20.5 (pide < 8); deuda neta/EBITDA 1.02 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -107.4 % (pide ≥ 30); deuda neta/EBITDA 1.02 (pide < 2); inversión/ventas 5.1 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 176.49 ≤ valor prudente 74.84; deuda neta/EBITDA 1.02 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 7.11 (pide < 1); ventas creciendo (2.0 %/año); deuda neta/EBITDA 1.02 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 2.0 %/año (pide ≥ 10); margen operativo 22.1 → 22.7 %; margen operativo 22.7 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 2.0 %/año (pide ≥ 15); margen operativo 22.1 → 22.7 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 14.1 %/año y las ventas crecen 2.0 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 3.7 % (pide ≥ 5); caja/beneficio medio 99 % (pide ≥ 80); margen operativo 22.7 % (pide ≥ 15); deuda neta/EBITDA 1.02 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 1.02 (pide < 1); peor caída en 5 años -24.0 % (pide > -40); volatilidad 16.7 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -107.4 %); crecimiento que descuenta el precio 14.1 % ≤ el que ha tenido 2.0 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "HD",
+   "nombre": "The Home Depot, Inc.",
+   "precio": 332.4,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -114.8,
+   "per": 23.1,
+   "roe_pct": 145.5,
+   "rentab_fcf_pct": 4.6,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -414.7 %); liquidez corriente 1.06 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([1095.1, 1450.5, 223.0, 110.5]); deuda/patrimonio 5.1 (pide < 0,5); caja/beneficio medio 96 % (pide ≈ 100); precio ≤ valor base (margen -114.8 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 23.3 % (pide ≥ 15); margen operativo último 12.7 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -114.8 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 4.6 % (pide ≥ 10) o EV/EBIT 18.8 (pide < 8); deuda neta/EBITDA 2.49 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -114.8 % (pide ≥ 30); deuda neta/EBITDA 2.49 (pide < 2); inversión/ventas 2.2 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 332.4 ≤ valor prudente 136.75; deuda neta/EBITDA 2.49 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG None (pide < 1): sin dato; ventas creciendo (1.5 %/año); deuda neta/EBITDA 2.49 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 1.5 %/año (pide ≥ 10); margen operativo 15.3 → 12.7 %; margen operativo 12.7 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 1.5 %/año (pide ≥ 15); margen operativo 15.3 → 12.7 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 12.2 %/año y las ventas crecen 1.5 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 4.6 % (pide ≥ 5); caja/beneficio medio 96 % (pide ≥ 80); margen operativo 12.7 % (pide ≥ 15); deuda neta/EBITDA 2.49 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 2.49 (pide < 1); peor caída en 5 años -34.8 % (pide > -40); volatilidad 26.7 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -114.8 %); crecimiento que descuenta el precio 12.2 % ≤ el que ha tenido 1.5 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "CAT",
+   "nombre": "Caterpillar Inc.",
+   "precio": 588.78,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -130.0,
+   "per": 23.2,
+   "roe_pct": 43.5,
+   "rentab_fcf_pct": 3.5,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -263.7 %); liquidez corriente 1.44 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([42.3, 53.0, 55.4, 41.7]); deuda/patrimonio 2.03 (pide < 0,5); caja/beneficio medio 84 % (pide ≈ 100); precio ≤ valor base (margen -130.0 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 14.2 % (pide ≥ 15); margen operativo último 16.5 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -130.0 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 3.5 % (pide ≥ 10) o EV/EBIT 25.5 (pide < 8); deuda neta/EBITDA 1.91 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -130.0 % (pide ≥ 30); deuda neta/EBITDA 1.91 (pide < 2); inversión/ventas 6.3 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 588.78 ≤ valor prudente 189.96; deuda neta/EBITDA 1.91 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 1.69 (pide < 1); ventas creciendo (4.4 %/año); deuda neta/EBITDA 1.91 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 4.4 %/año (pide ≥ 10); margen operativo 14.9 → 16.5 %; margen operativo 16.5 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 4.4 %/año (pide ≥ 15); margen operativo 14.9 → 16.5 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 17.2 %/año y las ventas crecen 4.4 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 3.5 % (pide ≥ 5); caja/beneficio medio 84 % (pide ≥ 80); margen operativo 16.5 % (pide ≥ 15); deuda neta/EBITDA 1.91 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 1.91 (pide < 1); peor caída en 5 años -48.8 % (pide > -40); volatilidad 41.8 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -130.0 %); crecimiento que descuenta el precio 17.2 % ≤ el que ha tenido 4.4 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "CSCO",
+   "nombre": "Cisco Systems, Inc.",
+   "precio": 133.23,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -174.0,
+   "per": 35.1,
+   "roe_pct": 27.3,
+   "rentab_fcf_pct": 2.6,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -304.1 %); liquidez corriente 0.93 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([28.4, 22.7, 21.7, 26.4]); deuda/patrimonio 0.59 (pide < 0,5); caja/beneficio medio 119 % (pide ≈ 100); precio ≤ valor base (margen -174.0 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 18.1 % (pide ≥ 15); margen operativo último 25.4 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -174.0 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 2.6 % (pide ≥ 10) o EV/EBIT 30.9 (pide < 8); deuda neta/EBITDA 0.64 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -174.0 % (pide ≥ 30); deuda neta/EBITDA 0.64 (pide < 2); inversión/ventas 2.2 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 133.23 ≤ valor prudente 39.14; deuda neta/EBITDA 0.64 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 12.9 (pide < 1); ventas creciendo (3.6 %/año); deuda neta/EBITDA 0.64 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 3.6 %/año (pide ≥ 10); margen operativo 27.3 → 25.4 %; margen operativo 25.4 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 3.6 %/año (pide ≥ 15); margen operativo 27.3 → 25.4 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 21.3 %/año y las ventas crecen 3.6 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 2.6 % (pide ≥ 5); caja/beneficio medio 119 % (pide ≥ 80); margen operativo 25.4 % (pide ≥ 15); deuda neta/EBITDA 0.64 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 0.64 (pide < 1); peor caída en 5 años -36.9 % (pide > -40); volatilidad 40.2 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -174.0 %); crecimiento que descuenta el precio 21.3 % ≤ el que ha tenido 3.6 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "KO",
+   "nombre": "The Coca-Cola Company",
+   "precio": 94.07,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -194.2,
+   "per": 27.7,
+   "roe_pct": 46.0,
+   "rentab_fcf_pct": 3.5,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -293.3 %); liquidez corriente 1.46 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([39.6, 41.3, 42.8, 40.7]); deuda/patrimonio 1.41 (pide < 0,5); caja/beneficio medio 69 % (pide ≈ 100); precio ≤ valor base (margen -194.2 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 18.7 % (pide ≥ 15); margen operativo último 31.1 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -194.2 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 3.5 % (pide ≥ 10) o EV/EBIT 24.6 (pide < 8); deuda neta/EBITDA 1.47 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -194.2 % (pide ≥ 30); deuda neta/EBITDA 1.47 (pide < 2); inversión/ventas 4.4 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 94.07 ≤ valor prudente 24.68; deuda neta/EBITDA 1.47 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 2.43 (pide < 1); ventas creciendo (3.7 %/año); deuda neta/EBITDA 1.47 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 3.7 %/año (pide ≥ 10); margen operativo 28.0 → 31.1 %; margen operativo 31.1 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 3.7 %/año (pide ≥ 15); margen operativo 28.0 → 31.1 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 21.2 %/año y las ventas crecen 3.7 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 3.5 % (pide ≥ 5); caja/beneficio medio 69 % (pide ≥ 80); margen operativo 31.1 % (pide ≥ 15); deuda neta/EBITDA 1.47 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 1.47 (pide < 1); peor caída en 5 años -19.5 % (pide > -40); volatilidad 18.3 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -194.2 %); crecimiento que descuenta el precio 21.2 % ≤ el que ha tenido 3.7 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "MCD",
+   "nombre": "McDonald's Corporation",
+   "precio": 287.03,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -194.7,
+   "per": 22.7,
+   "roe_pct": -306.6,
+   "rentab_fcf_pct": 3.7,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen None %): sin dato; liquidez corriente 0.95 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([-102.9, -180.0, -216.6, -478.4]); deuda/patrimonio -30.62 (pide < 0,5); caja/beneficio medio 85 % (pide ≈ 100); precio ≤ valor base (margen -194.7 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 25.7 % (pide ≥ 15); margen operativo último 47.2 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -194.7 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 3.7 % (pide ≥ 10) o EV/EBIT 20.7 (pide < 8); deuda neta/EBITDA 3.52 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -194.7 % (pide ≥ 30); deuda neta/EBITDA 3.52 (pide < 2); inversión/ventas 12.8 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 287.03 ≤ valor prudente 62.46; deuda neta/EBITDA 3.52 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 1.81 (pide < 1); ventas creciendo (4.7 %/año); deuda neta/EBITDA 3.52 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 4.7 %/año (pide ≥ 10); margen operativo 45.3 → 47.2 %; margen operativo 47.2 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 4.7 %/año (pide ≥ 15); margen operativo 45.3 → 47.2 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 18.2 %/año y las ventas crecen 4.7 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 3.7 % (pide ≥ 5); caja/beneficio medio 85 % (pide ≥ 80); margen operativo 47.2 % (pide ≥ 15); deuda neta/EBITDA 3.52 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 3.52 (pide < 1); peor caída en 5 años -32.0 % (pide > -40); volatilidad 18.6 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -194.7 %); crecimiento que descuenta el precio 18.2 % ≤ el que ha tenido 4.7 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "SHW",
+   "nombre": "The Sherwin-Williams Company",
+   "precio": 346.83,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -208.8,
+   "per": 32.1,
+   "roe_pct": 59.4,
+   "rentab_fcf_pct": 3.6,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -416.3 %); liquidez corriente 0.87 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([65.1, 64.3, 66.2, 55.9]); deuda/patrimonio 2.81 (pide < 0,5); caja/beneficio medio 89 % (pide ≈ 100); precio ≤ valor base (margen -208.8 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 18.9 % (pide ≥ 15); margen operativo último 16.1 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -208.8 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 3.6 % (pide ≥ 10) o EV/EBIT 25.9 (pide < 8); deuda neta/EBITDA 2.65 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -208.8 % (pide ≥ 30); deuda neta/EBITDA 2.65 (pide < 2); inversión/ventas 3.4 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 346.83 ≤ valor prudente 94.0; deuda neta/EBITDA 2.65 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 3.23 (pide < 1); ventas creciendo (2.1 %/año); deuda neta/EBITDA 2.65 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 2.1 %/año (pide ≥ 10); margen operativo 13.5 → 16.1 %; margen operativo 16.1 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 2.1 %/año (pide ≥ 15); margen operativo 13.5 → 16.1 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 18.3 %/año y las ventas crecen 2.1 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 3.6 % (pide ≥ 5); caja/beneficio medio 89 % (pide ≥ 80); margen operativo 16.1 % (pide ≥ 15); deuda neta/EBITDA 2.65 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 2.65 (pide < 1); peor caída en 5 años -42.7 % (pide > -40); volatilidad 27.7 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -208.8 %); crecimiento que descuenta el precio 18.3 % ≤ el que ha tenido 2.1 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "HON",
+   "nombre": "Honeywell International Inc.",
+   "precio": 234.48,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -254.6,
+   "per": 10.6,
+   "roe_pct": 29.1,
+   "rentab_fcf_pct": 1.3,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 4 de 4 años; precio bajo el número de Graham (margen -58.6 %); liquidez corriente 1.3 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([29.7, 35.7, 30.6, 34.0]); deuda/patrimonio 2.56 (pide < 0,5); caja/beneficio medio 95 % (pide ≈ 100); precio ≤ valor base (margen -254.6 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 11.5 % (pide ≥ 15); margen operativo último 17.5 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -254.6 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 1.3 % (pide ≥ 10) o EV/EBIT 14.2 (pide < 8); deuda neta/EBITDA 2.42 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -254.6 % (pide ≥ 30); deuda neta/EBITDA 2.42 (pide < 2); inversión/ventas 2.6 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 234.48 ≤ valor prudente 52.69; deuda neta/EBITDA 2.42 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG 460.19 (pide < 1); ventas creciendo (1.8 %/año); deuda neta/EBITDA 2.42 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas 1.8 %/año (pide ≥ 10); margen operativo 18.1 → 17.5 %; margen operativo 17.5 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas 1.8 %/año (pide ≥ 15); margen operativo 18.1 → 17.5 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 16.3 %/año y las ventas crecen 1.8 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 1.3 % (pide ≥ 5); caja/beneficio medio 95 % (pide ≥ 80); margen operativo 17.5 % (pide ≥ 15); deuda neta/EBITDA 2.42 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 2.42 (pide < 1); peor caída en 5 años -23.3 % (pide > -40); volatilidad 28.4 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -254.6 %); crecimiento que descuenta el precio 16.3 % ≤ el que ha tenido 1.8 %"
+    }
+   },
+   "avisos": []
+  },
+  {
+   "ticker": "MMM",
+   "nombre": "3M Company",
+   "precio": 186.99,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026 18:00",
+   "banco": false,
+   "aprueban": 0,
+   "suspenden": 13,
+   "sin_dato": 0,
+   "quienes_aprueban": [],
+   "margen_seguridad_pct": -279.1,
+   "per": 28.0,
+   "roe_pct": 76.1,
+   "rentab_fcf_pct": 2.7,
+   "aviso_moneda": false,
+   "filtros": {
+    "Graham": {
+     "ok": false,
+     "motivo": "beneficio 3 de 4 años; precio bajo el número de Graham (margen -412.7 %); liquidez corriente 1.71 (pide ≥ 2)"
+    },
+    "Buffett": {
+     "ok": false,
+     "motivo": "ROE ≥ 15 % todos los años ([39.2, -145.5, 108.6, 69.1]); deuda/patrimonio 2.68 (pide < 0,5); caja/beneficio medio 13 % (pide ≈ 100); precio ≤ valor base (margen -279.1 %)"
+    },
+    "Munger": {
+     "ok": false,
+     "motivo": "ROIC 22.7 % (pide ≥ 15); margen operativo último 19.2 % frente a la media anterior; precio no desorbitado: ≤ 1,15 × valor base (margen -279.1 %)"
+    },
+    "Burry": {
+     "ok": false,
+     "motivo": "flujo libre 2.7 % (pide ≥ 10) o EV/EBIT 20.5 (pide < 8); deuda neta/EBITDA 1.0 (pide < 2)"
+    },
+    "Pabrai": {
+     "ok": false,
+     "motivo": "margen de seguridad -279.1 % (pide ≥ 30); deuda neta/EBITDA 1.0 (pide < 2); inversión/ventas 3.6 % (pide ≤ 10)"
+    },
+    "Paramés": {
+     "ok": false,
+     "motivo": "precio 186.99 ≤ valor prudente 49.32; deuda neta/EBITDA 1.0 (pide < 2)"
+    },
+    "Lynch": {
+     "ok": false,
+     "motivo": "PEG None (pide < 1): sin dato; ventas creciendo (-1.6 %/año); deuda neta/EBITDA 1.0 (pide < 2)"
+    },
+    "Fisher": {
+     "ok": false,
+     "motivo": "ventas -1.6 %/año (pide ≥ 10); margen operativo 7.3 → 19.2 %; margen operativo 19.2 % (pide ≥ 15)"
+    },
+    "Wood": {
+     "ok": false,
+     "motivo": "ventas -1.6 %/año (pide ≥ 15); margen operativo 7.3 → 19.2 %"
+    },
+    "Druckenmiller": {
+     "ok": false,
+     "motivo": "ventas del último trimestre frente al primero de la serie (5 trimestres); el precio descuenta 21.4 %/año y las ventas crecen -1.6 %/año"
+    },
+    "Ackman": {
+     "ok": false,
+     "motivo": "flujo libre 2.7 % (pide ≥ 5); caja/beneficio medio 13 % (pide ≥ 80); margen operativo 19.2 % (pide ≥ 15); deuda neta/EBITDA 1.0 (pide < 2.5)"
+    },
+    "Taleb": {
+     "ok": false,
+     "motivo": "deuda neta/EBITDA 1.0 (pide < 1); peor caída en 5 años -51.9 % (pide > -40); volatilidad 26.6 % (pide < 30)"
+    },
+    "Damodaran": {
+     "ok": false,
+     "motivo": "valor base ≥ precio (margen -279.1 %); crecimiento que descuenta el precio 21.4 % ≤ el que ha tenido -1.6 %"
+    }
+   },
+   "avisos": []
+  }
+ ],
+ "errores": []
+}
