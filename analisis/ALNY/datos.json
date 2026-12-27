@@ -1,0 +1,472 @@
+{
+ "fecha": "27-12-2026",
+ "titulo": "Alnylam ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "ALNY",
+   "nombre": "Alnylam Pharmaceuticals, Inc.",
+   "bolsa": "Nasdaq",
+   "sector": "Biotecnología",
+   "que_hace": "Desarrolla y vende medicamentos que «apagan» el gen que causa una enfermedad. El principal es AMVUTTRA, una inyección trimestral para una enfermedad que daña el corazón y los nervios (amiloidosis ATTR). También vende otros tres para enfermedades raras.",
+   "precio": 172.0,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "MEDIA",
+   "frase": "Crece mucho y tiene caja, pero un solo medicamento da el 87,5 % de las ventas y 172 $ dejan poco margen de error.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 9,
+    "en_contra": 3,
+    "nota": 40
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 90,
+     "frase": "A la manera de Graham: 172 $ frente a un número de Graham de 51,27 $ es pagar esperanza, no beneficios demostrados.",
+     "razones": [
+      "PER (precio entre beneficio anual por acción) normalizado de 38,4, frente a un máximo de 15. El precio es 6,4 veces el valor contable, frente a un máximo de 1,5 (ficha, 27-12-2026).",
+      "Perdió dinero en 2022, 2023 y 2024; 2025 fue el primer año completo con beneficio y no paga dividendo (ficha, «Historia»).",
+      "Pasa la liquidez (lo cobrable a corto entre lo que debe a corto): 2,48, frente a un mínimo de 2. Pero 2.006,7 de los 3.603,9 M $ de patrimonio son impuestos diferidos, un ahorro fiscal futuro (balance a 30-9-2026)."
+     ],
+     "cambiaria": "Un precio de 51 $ o menos, su número de Graham, acompañado de varios años seguidos de beneficio. Con la historia actual, el precio solo no bastaría para cumplir todos sus criterios.",
+     "precio_que_pagaria": 51,
+     "ticker": "ALNY"
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Gran negocio a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "A la manera de Buffett: hay foso, pero un producto da el 87,5 % de las ventas; se exige más descuento, hasta 147 $.",
+     "razones": [
+      "Hay foso (ventaja que frena a la competencia): patentes en EE. UU. hasta 2035-2036, unas ventas de AMVUTTRA que suben un 65 % y el fracaso del rival eplontersen en su estudio cardíaco (10-K, nota del 3T y llamada; este último, fuente secundaria). Compite con las pastillas de Pfizer y BridgeBio.",
+      "La rentabilidad estable que pide el método no está probada: hubo pérdidas hasta 2024 y el ROE (beneficio sobre patrimonio) normalizado, cerca del 28 %, es poco fiable. La caja neta es de 2.563 M $, pero queda en unos 830 al restar las regalías vendidas (ficha).",
+      "Valor base de 210 $ y prudente de 130 $ (modelo de la ficha) frente a 172 $: el descuento del 18 % sobre el base es corto. Con ventas cayendo tras el décimo año, el base baja a 143 $."
+     ],
+     "cambiaria": "Un precio de 147 $ o menos (30 % de descuento sobre el valor base de 210 $). También que la fase 3 de nucresiran, el sucesor sin regalía a Sanofi, salga bien y el margen mejore.",
+     "precio_que_pagaria": 147,
+     "ticker": "ALNY"
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Munger: con el 87,5 % en un fármaco y patentes que caducan, esto va al montón de demasiado difícil.",
+     "razones": [
+      "Primera forma de hundirse: AMVUTTRA es el 87,5 % de las ventas de producto del 3T. Las pastillas rivales, el recorte de reembolso 340B (hospitales con descuento) desde el 1-1-2027 y una demanda que ya decepcionó pueden frenarlo (ficha; 340B, fuente secundaria).",
+      "Segunda y tercera: las patentes caducan sin un sucesor probado (nucresiran no llegaría antes de 2030) y el margen se erosiona, con una regalía a Sanofi de hasta el 30 % y un coste de ventas de producto que pasó del 23,2 % al 28,0 % entre el 3T 2025 y el 3T 2026.",
+      "Calidad aún sin historial: el resultado operativo pasó de −785,1 M $ en 2022 a 977,6 en doce meses, pero las acciones subieron un 8 %. El precio no es absurdo: descuenta crecer un 9 % anual con un 30 % de margen (ficha)."
+     ],
+     "cambiaria": "Datos buenos de fase 3 de nucresiran y dos o tres años más de beneficio creciente con el margen estable. Un precio cercano al valor prudente, 130 $, compensaría parte de la duda.",
+     "precio_que_pagaria": null,
+     "ticker": "ALNY"
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata en lo que el mercado rechaza",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Hay miedo, con un 59,7 % de caída desde máximos, pero la caja aún no está barata: rinde un 2,1 %.",
+     "razones": [
+      "El flujo libre (caja que sobra tras invertir) de 12 meses es 806,3 M $, un 3,5 % de la capitalización. Restando unos 330 M $ de paga en acciones queda en un 2,1 %, lejos del 10 % que pide el método (ficha, a 30-9-2026).",
+      "El valor de empresa (acciones más deuda menos caja) es 22,7 veces el resultado operativo, frente a menos de 8 en una ganga. La cifra cuenta las regalías vendidas como deuda (ficha).",
+      "A favor: caja neta de 2.563 M $, unos 830 M $ restando las regalías vendidas, y primera recompra, de 1.000 M $. La acción ha caído un 57,1 % en un año (ficha; nota de Alnylam del 4-11-2026)."
+     ],
+     "cambiaria": "Pasaría a favor con un flujo libre, ya restada la paga en acciones, cercano al 8-10 % de la capitalización. Con los 806,3 M $ menos 330 M $ actuales, eso exigiría que la caja se multiplicara por cuatro o que el precio se hundiera en una proporción similar.",
+     "precio_que_pagaria": null,
+     "ticker": "ALNY"
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "El peor caso primero",
+     "voto": "EN CONTRA",
+     "confianza": 65,
+     "frase": "La empresa sobreviviría, pero un fármaco supone el 87,5 % de las ventas y 172 $ no ofrecen el descuento exigido.",
+     "razones": [
+      "Sobrevivir no parece el problema: 3.587,3 M $ en caja e inversiones frente a 1.024,1 M $ de convertibles (deuda canjeable por acciones), y 611,9 M $ de flujo libre en nueve meses (ficha, a 30-9-2026).",
+      "El descuento no basta. El precio está un 18 % por debajo del valor base de 210 $, cuando el método pide pagar entre el 50 % y el 70 % del valor. El valor prudente es 130 $ y, si las ventas caen al caducar las patentes, 94 $ (modelo propio de la ficha).",
+      "No es un negocio sencillo: AMVUTTRA es el 87,5 % de las ventas de producto del 3T, la investigación se llevó el 35,5 % de los ingresos de 2025 y la regalía a Sanofi llega al 30 % (ficha; 10-K de 2025)."
+     ],
+     "cambiaria": "Se reconsideraría a 105 $ o menos, la mitad del valor base de 210 $, siempre que las ventas de ATTR (amiloidosis por transtiretina, la enfermedad que trata AMVUTTRA) sigan creciendo en 2027.",
+     "precio_que_pagaria": 105,
+     "ticker": "ALNY"
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente y largo plazo",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "El castigo interesa, pero 172 $ superan el valor prudente de 130 $ y en diez años caducan patentes clave.",
+     "razones": [
+      "El precio de 172 $ está un 32 % por encima del valor prudente de 130 $, calculado con un crecimiento del 7 % y un margen operativo del 24 % (modelo propio de la ficha). Es cálculo propio a partir de esas dos cifras.",
+      "Está castigada, con un 59,7 % de caída desde el máximo de 52 semanas, y el negocio sigue creciendo: ventas de producto de 1.291,9 M $ en el 3T, un 52 % más (nota oficial del 29-10-2026).",
+      "A diez años hay dudas: las patentes en EE. UU. llegan a 2035-2036, sin contar extensiones. El sucesor, nucresiran, está en fase 3 (última etapa de ensayos) y no se espera hasta hacia 2030 (10-K de 2025 y ficha)."
+     ],
+     "cambiaria": "Pasaría a favor a 130 $ o menos, el valor prudente, o si nucresiran diera datos de fase 3 que aseguren el relevo de AMVUTTRA sin la regalía a Sanofi.",
+     "precio_que_pagaria": 130,
+     "ticker": "ALNY"
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Crecimiento a precio razonable (PEG)",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Crecedora rápida que pierde fuelle: un PEG de 1,7 no es ninguna ganga, y la tienda debe volver a llenarse.",
+     "razones": [
+      "Categoría: crecimiento rápido, por ahora. Las ventas de producto subieron un 76 % en los nueve primeros meses de 2026 (nota oficial, 29-10-2026). El primer año completo con beneficio fue 2025 (ficha).",
+      "PEG (PER dividido entre el crecimiento): PER normalizado, sin el apunte fiscal, de 38,4. El PEG es 1,7 con un 22 % en 2027 (fuente secundaria) y 3,0 con el 13 % del caso base (ficha).",
+      "La historia se enfría. Las ventas para amiloidosis (ATTR) pasaron de unos 910 M $ a 1.030 y 1.150 M $ por trimestre. La parte baja de la previsión implica un 4T de unos 1.110 M $ en ATTR, algo menos que en el 3T (ficha)."
+     ],
+     "cambiaria": "A favor: que la demanda de AMVUTTRA vuelva a acelerarse y la previsión de 2027 (hacia febrero) sostenga un crecimiento del 25 % o más, con PEG cercano a 1,5 o menor. En contra: trimestres planos o un crecimiento de 2027 cercano al 13 %.",
+     "precio_que_pagaria": null,
+     "ticker": "ALNY"
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad a muy largo plazo (15 puntos)",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Ciencia sobresaliente e I+D del 35,5 % de los ingresos, pero cumple con claridad 9 de 15 puntos; faltan ventas y cultura.",
+     "razones": [
+      "Cumple 9 de 15, según valoración propia: mercado, productos nuevos, eficacia de la I+D, margen operativo (19,5 % a 12 meses), patentes, visión larga, sin necesidad de emitir acciones para financiarse, franqueza ante los problemas e integridad sin sanciones conocidas.",
+      "Dudosos, 4: fuerza comercial (la dirección no está satisfecha con la demanda y hay nueva responsable), mantenimiento del margen (el coste de ventas pasó del 23,2 % al 28,0 % de las ventas de producto) y relaciones con empleados y directivos. Sin dato, 2: profundidad directiva y control de costes.",
+      "Opiniones mezcladas: Glassdoor 3,4 sobre 5 con 310 reseñas, con quejas de cultura y carga de trabajo (fecha de la captura no clara). Great Place To Work da un 93 % de empleados satisfechos (julio de 2025). De clientes no se halló una encuesta comparativa sobre AMVUTTRA."
+     ],
+     "cambiaria": "Llegar a 10 puntos o más: demanda recuperada con la nueva dirección comercial, margen bruto estabilizado y buenos datos de fase 3 de nucresiran, el sucesor sin regalía a Sanofi.",
+     "precio_que_pagaria": null,
+     "ticker": "ALNY"
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A FAVOR",
+     "confianza": 66,
+     "frase": "Apagar genes con dos o cuatro inyecciones al año es una plataforma, y cerca del 80 % de pacientes sigue sin tratar.",
+     "razones": [
+      "Cambia un sector: ARN de interferencia (silencia el gen causante), con cuatro medicamentos a la venta. Ingresos de 2025: 3.713,9 M $, un 65 % más; nueve meses de 2026: +50 % (ficha y nota oficial).",
+      "Mercado con recorrido: más de 500.000 personas con ATTR en el mundo y alrededor del 80 % sin diagnosticar (comunicado de la empresa, agosto de 2026, visto en resultado de búsqueda). La empresa promete crecer más del 25 % anual hasta 2030.",
+      "La escala mejora las cuentas: el resultado operativo pasó de −785,1 M $ en 2022 a 977,6 en doce meses, con 1.319,8 M $ de I+D en 2025. Detrás vienen nucresiran, zilebesiran (hipertensión), obesidad y sangrados."
+     ],
+     "cambiaria": "Pasaría a la espera o en contra si el crecimiento anual bajara del 15 %, si fallara la fase 3 de nucresiran o zilebesiran, o si las pastillas rivales y las restricciones de aseguradoras frenaran a AMVUTTRA.",
+     "precio_que_pagaria": null,
+     "ticker": "ALNY"
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "A la manera de Druckenmiller: con el cuarto trimestre apuntando a ≈1.110 M $ en ATTR, frente a 1.150, falta ver el giro.",
+     "razones": [
+      "Se frena: las ventas para ATTR (amiloidosis por transtiretina) fueron ≈910, 1.030 y 1.150 M $ en el 1T, 2T y 3T. La parte baja de la previsión (4.200) implica ≈1.110 M $ en el 4T (cálculo de la ficha; nota oficial del 29-10-2026).",
+      "El precio ya recoge buena parte del frenazo: a 172 $ descuenta crecer un 9 % anual con margen operativo del 30 % (modelo de la ficha), frente a ≈22 % de ingresos previsto para 2027 (fuente secundaria). El PER normalizado (precio entre beneficio recurrente) sigue en 38,4.",
+      "Entorno en contra: la Reserva Federal subió tipos el 9-12-2026 hasta el 4,00-4,25 % (comunicado oficial, visto en resumen de buscador). La previsión de 2027 no llega hasta febrero, así que aún no hay catalizador que mida el cambio."
+     ],
+     "cambiaria": "A favor: que en febrero de 2027 la demanda de AMVUTTRA vuelva a acelerarse y la previsión de 2027 iguale o supere el ≈22 % de crecimiento esperado. En contra: un 4T por debajo de ≈1.110 M $ en ATTR o una previsión claramente inferior.",
+     "precio_que_pagaria": null,
+     "ticker": "ALNY"
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "A la manera de Ackman: genera caja y recompra 1.000 M $, pero con un fármaco que pesa el 87,5 % aún no es predecible.",
+     "razones": [
+      "Flujo libre (caja tras invertir) de 806 M $ en doce meses y caja neta de 2.563 M $, unos 830 si se restan las regalías vendidas. Descontada la paga en acciones, rinde solo un 2,1 % sobre la capitalización (ficha, 30-9-2026).",
+      "Predecible y dominante, todavía no: recortó la previsión tras el 2T, tiene un 24 % de las recetas de ATTR-CM (amiloidosis que daña el corazón) y afronta restricciones de UnitedHealth y el recorte 340B a hospitales (ficha, en parte fuentes secundarias).",
+      "Hay palanca: primera recompra, de 1.000 M $ (≈4,3 % de la capitalización), unos 500 antes de acabar 2026, y relevo en la dirección comercial (nota de Alnylam, 4-11-2026). No se ha encontrado ningún inversor activista en una búsqueda."
+     ],
+     "cambiaria": "Pasaría a favor si las cifras de 2026 y la previsión de 2027 (febrero) muestran que la demanda de AMVUTTRA vuelve a crecer con regularidad y que el 340B pesa poco. Pasaría en contra con un nuevo recorte de previsión.",
+     "precio_que_pagaria": null,
+     "ticker": "ALNY"
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Evitar la fragilidad",
+     "voto": "EN CONTRA",
+     "confianza": 65,
+     "frase": "A la manera de Taleb: la caja aguanta, el negocio no tanto. Un solo fármaco da el 87,5 % de las ventas de producto.",
+     "razones": [
+      "Concentración: AMVUTTRA es el 87,5 % de las ventas de producto del 3T 2026. Le pesan el recorte 340B (pagos de Medicare a hospitales con descuento) desde 2027, la restricción de UnitedHealth y un intento de genérico de Cipla (ficha; en parte fuentes secundarias).",
+      "Historial de golpes: volatilidad (vaivén anual del precio) del 57,2 % y peor caída en 5 años del −70,1 %. Tras el 2T y el 3T cayó un 28 % y un 25,1 % (ficha; las dos últimas, fuente secundaria).",
+      "Balance resistente pero no limpio: caja neta (caja menos deuda) de 2.563 M $, que queda en ≈830 M $ al restar las regalías vendidas a Blackstone. Es robusto el balance; frágil, la fuente de ingresos. No se ve nada antifrágil (ficha, 30-9-2026)."
+     ],
+     "cambiaria": "Que las ventas dejen de depender de un solo producto: nucresiran (sucesor de AMVUTTRA, sin regalía a Sanofi) con fase 3 positiva u otro fármaco de peso, y que 340B resulte tener poco impacto en las cifras de 2027.",
+     "precio_que_pagaria": null,
+     "ticker": "ALNY"
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Damodaran: 172 $ exige un 9 % anual, creíble; el valor base de 210 $ depende de que haya sucesor de AMVUTTRA.",
+     "razones": [
+      "La historia: una pionera en fármacos que silencian genes ya gana dinero con AMVUTTRA (87,5 % de las ventas de producto). Falta saber si nucresiran, el sucesor, alarga ese negocio y mejora el margen (ficha, 3T 2026).",
+      "Por flujos descontados (dinero futuro traído a hoy) sale 130 / 210 / 352 $. El precio pide un 9 % anual con margen del 30 %, frente a un 65 % de crecimiento en 2025. Si las ventas caen tras el año diez, el valor base baja a 143 $ (modelo de la ficha).",
+      "PER (precio entre beneficio anual) normalizado de 38,4 y valor de empresa sobre EBITDA (beneficio antes de amortizar) de ≈21,5. Vertex: 33,8 y 25,5; Regeneron: 23,2 y 15,8 (StockAnalysis, 24-12-2026; las bases de cálculo pueden diferir)."
+     ],
+     "cambiaria": "Pasaría a favor con la acción en 143 $ o menos, el valor base si las ventas caen tras el año diez, o con datos de fase 3 de nucresiran que respalden la continuidad del negocio.",
+     "precio_que_pagaria": 143,
+     "ticker": "ALNY"
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER normalizado",
+     "valor": "38,4",
+     "explicacion": "años de beneficio, sin el apunte fiscal",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Precio entre valor contable",
+     "valor": "6,4 veces",
+     "explicacion": "lo que se paga por su patrimonio",
+     "pide": "menos de 1,5",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Liquidez corriente",
+     "valor": "2,48",
+     "explicacion": "activo entre pasivo a corto plazo",
+     "pide": "2 o más",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "2,1 %",
+     "explicacion": "ya restada la paga en acciones",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Valor de empresa entre EBIT",
+     "valor": "22,7 veces",
+     "explicacion": "precio total entre resultado operativo",
+     "pide": "menos de 8",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Convertibles entre patrimonio",
+     "valor": "0,28",
+     "explicacion": "0,77 con las regalías vendidas",
+     "pide": "menos de 0,5",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "Caja neta",
+     "valor": "2.563 M $",
+     "explicacion": "830 M $ con las regalías vendidas",
+     "pide": "más caja que deuda",
+     "quien": "Taleb",
+     "cumple": true
+    },
+    {
+     "que": "Peso de AMVUTTRA",
+     "valor": "87,5 %",
+     "explicacion": "de las ventas de producto del 3T",
+     "pide": "no depender de un producto",
+     "quien": "Taleb",
+     "cumple": false
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "1,7",
+     "explicacion": "con un 22 % previsto para 2027",
+     "pide": "1 o menos",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento de ingresos",
+     "valor": "50 % (9M)",
+     "explicacion": "17 % en el 3T; producto, 52 %",
+     "pide": "más del 15 %",
+     "quien": "Wood",
+     "cumple": true
+    },
+    {
+     "que": "Puntos de Fisher",
+     "valor": "9 de 15",
+     "explicacion": "calidad del negocio y la dirección",
+     "pide": "10 o más",
+     "quien": "Fisher",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento que descuenta",
+     "valor": "9 % al año",
+     "explicacion": "lo que el precio da por hecho",
+     "pide": "menos de lo que se espera",
+     "quien": "Damodaran",
+     "cumple": true
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "210 $",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": true
+    }
+   ],
+   "valor": {
+    "prudente": 130,
+    "base": 210,
+    "optimista": 352,
+    "margen_pct": 18.2,
+    "supuestos": "Se parte de 5.350 M $ de ingresos en 2026 y un margen operativo contable del 20 %, que ya resta la paga en acciones. Crece un 7 / 13 / 20 % cinco años y el margen llega al 24 / 30 / 36 %. Descuento del 10 %, final del 2 %, impuestos del 22 %. Se suman 2.563 M $ de caja neta y unos 1.500 de ahorro fiscal futuro; se restan 1.735 de regalías vendidas. 138 M de acciones. El precio descuenta crecer un 9 % anual con margen del 30 %. Si las ventas cayeran un 5 % anual tras el décimo año: 94 / 143 / 229 $.",
+    "crecimiento_que_descuenta_pct": null
+   },
+   "gestor": {
+    "razonado": "Uno a favor, nueve a la espera y tres en contra. Nadie discute la ciencia ni el salto de los números: en doce meses gana 978 M $ con su actividad, cuando en 2022 perdía 785. Lo que frena al consejo es que casi todo depende de AMVUTTRA, cuya demanda crece menos de lo que esperaba la propia empresa. El precio está un 18 % por debajo del valor base, pero ese valor supone que habrá un sucesor; sin él baja a 143 $. Por eso Buffett, Damodaran y Paramés entrarían entre 130 y 147 $. Convicción media: en febrero llegan la previsión de 2027 y las primeras pistas del recorte de Medicare, y cualquiera de las dos puede mover el veredicto en ambos sentidos.",
+    "a_favor": [
+     "Las ventas de producto crecen un 52 % en el 3T.",
+     "Caja neta de 2.563 M $ y primera recompra, de 1.000 M $.",
+     "El genérico de su rival Vyndamax no llega hasta junio de 2031 (prensa)."
+    ],
+    "en_contra": [
+     "AMVUTTRA es el 87,5 % de las ventas de producto.",
+     "Con su previsión baja, el 4T vendería algo menos en ATTR que el 3T.",
+     "Sanofi cobra hasta el 30 % de las ventas de AMVUTTRA."
+    ],
+    "riesgos": [
+     "Desde el 1-1-2027 Medicare paga menos a los hospitales con descuento (340B); la empresa no ha dicho cuánto le afecta.",
+     "UnitedHealth limita AMVUTTRA como primera opción en parte de sus seguros (prensa).",
+     "Que nucresiran, el sucesor previsto hacia 2030, falle en la fase 3.",
+     "La fiscalía de Massachusetts investiga cómo informa de sus precios.",
+     "Cipla quiere sacar un genérico de AMVUTTRA; Alnylam la demandó en septiembre."
+    ],
+    "que_cambiaria": [
+     "A mejor: una previsión de 2027 que crezca un 22 % o más.",
+     "A mejor: buenos datos de fase 3 de nucresiran.",
+     "A mejor: un precio de unos 145 $ o menos, sin malas noticias nuevas.",
+     "A peor: otro recorte de previsión o un golpe claro del 340B."
+    ],
+    "precio_orientativo": "Buffett entraría a 147 $, Damodaran a 143 $, Paramés a 130 $, Pabrai a 105 $ y Graham a 51 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "1-1-2027",
+      "que": "Entra en vigor el recorte de Medicare a los hospitales 340B"
+     },
+     {
+      "fecha": "Enero de 2027",
+      "que": "Cifras preliminares de 2026 (prensa)"
+     },
+     {
+      "fecha": "Hacia el 18-2-2027",
+      "que": "Resultados del 4T y previsión de 2027 (fecha sin confirmar)"
+     },
+     {
+      "fecha": "15-9-2027",
+      "que": "Vencen 363 M $ de convertibles"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -57.1,
+    "rentabilidad_3a_anual_pct": -3.5,
+    "rentabilidad_5a_anual_pct": 0.3,
+    "volatilidad_anual_pct": 57.2,
+    "peor_caida_5a_pct": -70.1,
+    "max_52": 427.05,
+    "min_52": 143.4
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Nota oficial 3T 2026 (Alnylam)",
+   "enlace": "https://investors.alnylam.com/press-release?id=db6ecd67-f517-425f-ab01-177f9e4aab44"
+  },
+  {
+   "nombre": "10-Q a 30-9-2026 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000076/alny-20260930.htm"
+  },
+  {
+   "nombre": "10-K de 2025 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/1178670/000162828026007497/alny-20251231.htm"
+  },
+  {
+   "nombre": "Llamada con analistas (Motley Fool)",
+   "enlace": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alnylam-alny-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "nombre": "Recompra de 1.000 M $ (Alnylam)",
+   "enlace": "https://investors.alnylam.com/press-release/2026/alnylam-announces-1-billion-share-repurchase-program-and-change-in-commercial-leadership"
+  },
+  {
+   "nombre": "Recorte 340B de Medicare (Crowell)",
+   "enlace": "https://www.crowell.com/en/insights/client-alerts/cms-final-opps-rule-will-reduce-reimbursement-for-340b-drugs"
+  },
+  {
+   "nombre": "Genérico de Vyndamax hasta 2031 (Fierce Pharma)",
+   "enlace": "https://www.fiercepharma.com/pharma/pfizer-fends-generic-competition-blockbuster-vyndamax-3-settlements"
+  },
+  {
+   "nombre": "Regalía de AMVUTTRA (Royalty Pharma)",
+   "enlace": "https://www.royaltypharma.com/wp-content/uploads/2025/11/Amvuttra-Presentation-vFinal.pdf"
+  },
+  {
+   "nombre": "Caída tras el 2T (Yahoo Finance)",
+   "enlace": "https://finance.yahoo.com/healthcare/articles/alny-stock-tanks-28-q2-152500660.html"
+  },
+  {
+   "nombre": "Recorte de JPMorgan (Investing.com)",
+   "enlace": "https://www.investing.com/news/analyst-ratings/jpmorgan-cuts-alnylam-stock-price-target-on-amvuttra-forecast-93CH-5035758"
+  },
+  {
+   "nombre": "Rebaja de Truist (GuruFocus)",
+   "enlace": "https://www.gurufocus.com/news/9161721/truist-downgrades-alnylam-pharmaceuticals-alny-to-hold-cuts-price-target-to-225"
+  },
+  {
+   "nombre": "Objetivos a 2030 (Alnylam)",
+   "enlace": "https://investors.alnylam.com/press-release?id=bed48a74-b01e-454e-bb79-756538936bb1"
+  },
+  {
+   "nombre": "Yahoo Finance",
+   "enlace": "https://finance.yahoo.com/quote/ALNY/"
+  },
+  {
+   "nombre": "Múltiplos de Vertex (StockAnalysis)",
+   "enlace": "https://stockanalysis.com/stocks/vrtx/statistics/"
+  },
+  {
+   "nombre": "Múltiplos de Regeneron (StockAnalysis)",
+   "enlace": "https://stockanalysis.com/stocks/regn/statistics/"
+  },
+  {
+   "nombre": "Caída tras el 3T (Zacks)",
+   "enlace": "https://zacks.com/stock/news/3019865/alny-stock-down-25-despite-q3-earnings-beat-on-demand-growth-concerns"
+  },
+  {
+   "nombre": "Decisión de tipos del 9-12-2026 (Reserva Federal)",
+   "enlace": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+  },
+  {
+   "nombre": "Pacientes con ATTR (Alnylam)",
+   "enlace": "https://investors.alnylam.com/press-release?id=30001"
+  },
+  {
+   "nombre": "Opiniones de empleados (Glassdoor)",
+   "enlace": "https://www.glassdoor.co.uk/Reviews/Alnylam-Reviews-E24897.htm"
+  },
+  {
+   "nombre": "Great Place To Work: Alnylam",
+   "enlace": "https://www.greatplacetowork.com/certified-company/1324817"
+  }
+ ]
+}
