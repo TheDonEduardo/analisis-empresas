@@ -1,0 +1,448 @@
+{
+ "fecha": "27-12-2026",
+ "titulo": "PayPal ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "PYPL",
+   "nombre": "PayPal Holdings, Inc.",
+   "bolsa": "Nasdaq",
+   "sector": "Pagos digitales",
+   "que_hace": "Cobra por mover pagos en internet. Tiene el botón de PayPal en las tiendas (lo más rentable), Venmo para pagos entre personas en EE. UU. y Braintree, que procesa pagos de otras marcas. También concede créditos y pago aplazado.",
+   "precio": 57.17,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026",
+   "veredicto": "EL CONSEJO SE DIVIDE",
+   "conviccion": "BAJA",
+   "frase": "Barata, con una caja que rinde un 11,2 % al año, pero falta saber si su botón de pago aguanta.",
+   "marcador": {
+    "a_favor": 3,
+    "a_la_espera": 8,
+    "en_contra": 2,
+    "nota": 55
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "A la manera de Graham: beneficio barato, a 10,9 veces, pero 57,17 $ supera el tope de unos 52 $.",
+     "razones": [
+      "El PER (precio entre beneficio anual) es 10,9 con 12 meses a 30-9-2026, bajo el máximo de 15. El precio/valor contable, 2,44, supera 1,5 (ficha).",
+      "El número de Graham (precio máximo según beneficio y patrimonio) es unos 52 $. El cierre del 24-12-2026, 57,17 $, queda por encima (ficha).",
+      "La liquidez corriente (activo entre deudas a corto) es 1,26, lejos de 2. El dividendo empezó a finales de 2025. Hay beneficio en los 4 años con dato (ficha y métricas)."
+     ],
+     "cambiaria": "A 52 $ o menos, sin deterioro del beneficio, el voto pasaría a favor, aunque la liquidez y el historial de dividendo seguirían sin cumplir.",
+     "precio_que_pagaria": 52,
+     "ticker": "PYPL"
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio maravilloso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Buffett: mucha caja, 6.299 millones, pero el foso del botón de pago no está claro.",
+     "razones": [
+      "El ROE (beneficio sobre patrimonio) es 23,8 % (ficha). La serie anual del script da 11,9, 20,2, 20,3 y 25,8 %: rentable, pero con solo cuatro años de historia.",
+      "El botón de pago, el negocio más rentable, crece solo un 1-2 % desde hace cuatro trimestres ante Apple Pay, Google Pay y Shop Pay (ficha, fuente secundaria; AP, 26-5-2026). Cuota de mercado actual: sin dato.",
+      "El flujo de caja libre (caja tras invertir) de 12 meses es 6.299 millones, con caja neta de 1.593. Recompra unos 6.050 al año y en 9 meses pagó 47,78 $ de media (ficha)."
+     ],
+     "cambiaria": "Pasaría a favor con varios trimestres de botón de pago claramente por encima del 1-2 % actual. Sin esa prueba, solo con un precio de 50 $, que la ficha iguala al valor si la caja cae un 5 % anual.",
+     "precio_que_pagaria": 50,
+     "ticker": "PYPL"
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Darle la vuelta al problema",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A la manera de Munger: barata a 10,9 veces beneficios, pero al montón de «demasiado difícil» mientras el botón apenas crezca.",
+     "razones": [
+      "Tres cosas que podrían hundirla: que Apple Pay y otros vacíen el botón (+1-2 %); que Venmo y Braintree, de menor margen, no compensen; y que tipos bajos o reguladores recorten unos 1.100 millones de intereses (ficha).",
+      "El ROIC (rentabilidad del capital invertido) ronda el 21 % (ficha). Pero el beneficio neto de 9 meses cae un 13 % y las acciones diluidas del 3T bajan un 11 % (nota oficial, 27-10-2026).",
+      "Enrique Lores, antes en HP, dirige desde 2026 y es el tercer consejero delegado en unos cuatro años (ficha, fuente secundaria). Sus incentivos y compras de acciones: sin dato."
+     ],
+     "cambiaria": "Que el botón de pago se acelere de forma sostenida, que el margen de transacciones (15.694 millones en 12 meses) siga creciendo y que la dirección se estabilice.",
+     "precio_que_pagaria": null,
+     "ticker": "PYPL"
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Caja barata donde el mercado no quiere mirar",
+     "voto": "A FAVOR",
+     "confianza": 68,
+     "frase": "Flujo libre del 11,2 % ya restada la paga en acciones, caja neta y recompras masivas: la cuenta sale, aunque el miedo ya no es extremo.",
+     "razones": [
+      "El flujo de caja libre (caja que sobra tras invertir) es el 13,3 % de la capitalización, y el 11,2 % restando la paga en acciones (ficha, 12 meses a 30-9-2026).",
+      "EV/EBIT (precio con deuda frente a beneficio operativo) ≈7,9, bajo el umbral de 8; caja neta ≈1.593 M $ y recompras ≈6.050 M $ al año, el 12,7 % de la capitalización (ficha).",
+      "La peor caída en 5 años fue del −78,6 % y la rentabilidad del −21,2 % anual. La directora financiera, Jamie Miller, compró 6.129 acciones a 41,53 $ el 15-6-2026 (Form 4 recogido por StockTitan y Quiver), aunque en los seis meses anteriores al 17-6-2026 hubo 19 ventas frente a esa única compra (Quiver)."
+     ],
+     "cambiaria": "Pasaría a la espera si la acción subiera de unos 70 $, con lo que la caja restada la paga en acciones rendiría ya cerca del 9 %, o si el flujo libre de 12 meses cayera claramente por debajo de 5.000 M $.",
+     "precio_que_pagaria": null,
+     "ticker": "PYPL"
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "La empresa sobrevive al peor caso, pero a 57,17 $ el descuento no es enorme: a 50 $ el riesgo quedaría mucho mejor cubierto.",
+     "razones": [
+      "El peor caso es aguantable: caja neta ≈1.593 M $ (parte sujeta a reguladores), deuda bruta de 2,0 veces el EBITDA (beneficio antes de amortizaciones) y vencimientos de 1.083 M $ en 2027 (ficha).",
+      "El precio es el 66 % del valor base de 87 $ y solo está un 23 % por debajo del prudente de 74 $. Si la caja cayera un 3-5 % anual sin crecimiento final, el valor sería de 56-50 $ (ficha).",
+      "Necesita poca inversión (600 M $ sobre 25.619 M $ de ingresos en 9 meses), pero el botón de pago crece solo un 1-2 % y no consta que los directivos tengan mucho dinero propio dentro (ficha, fuente secundaria para el botón)."
+     ],
+     "cambiaria": "Entraría a 50 $ o menos, el valor del caso en que la caja cae un 5 % anual, o si el botón de pago volviera a crecer con claridad durante varios trimestres.",
+     "precio_que_pagaria": 50,
+     "ticker": "PYPL"
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor prudente y paciencia frente a las modas",
+     "voto": "A FAVOR",
+     "confianza": 57,
+     "frase": "Negocio que genera caja, castigado y sin moda que lo infle: 57,17 $ frente a un valor prudente de 74 $ compensa esperar.",
+     "razones": [
+      "El precio está un 23 % por debajo del valor prudente por flujos descontados, 74 $ con crecimiento cero y un 10 % exigido; sin los intereses de los saldos de clientes, 63 $ (ficha).",
+      "No está de moda: rentabilidad del −21,2 % anual en 5 años y 33 de unos 45 analistas aconsejan mantener (ficha, fuente secundaria). Hay caja neta y el ROIC (rentabilidad del capital invertido) es ≈21 %.",
+      "La duda a 10 años es real: en el 3T 2026 los ingresos crecieron un 2 % y el beneficio neto bajó un 14 % (nota oficial, 27-10-2026). El volumen de pagos aún creció un 6 % y Venmo avanza a doble dígito (ficha)."
+     ],
+     "cambiaria": "Pasaría a la espera por encima de 59 $ (un 20 % bajo el valor prudente de 74 $), o en contra si el margen de transacciones (ingresos menos costes directos) empezara a caer año tras año.",
+     "precio_que_pagaria": 59,
+     "ticker": "PYPL"
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Crecimiento a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "Un PER (precio entre beneficio) de 10,2 parece barato, pero con beneficios creciendo un 5 % ya no tanto.",
+     "razones": [
+      "Categoría: crecimiento lento con intento de recuperación. Ingresos +4,3 % en 2025 y +2 % en el 3T 2026; BPA (beneficio por acción) ajustado de 2026 ≈5,60 $ frente a 5,31 $ (ficha, nota oficial).",
+      "PEG (PER entre crecimiento) ≈2,0, o ≈1,7 sumando el dividendo del 1 %. El 0,41 del script no sirve porque usa años de BPA raros (ficha).",
+      "El balance aguanta, con caja neta (caja menos deuda) ≈1.593 M$. Pero el BPA sube por las recompras: en el 3T el beneficio ajustado total bajó un 3 % (ficha)."
+     ],
+     "cambiaria": "Pasaría a favor si el BPA creciera al 10 % o más (PEG cercano a 1) con el botón de pago creciendo claramente por encima del 1-2 % actual. Pasaría en contra si el beneficio por acción dejara de crecer.",
+     "precio_que_pagaria": null,
+     "ticker": "PYPL"
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad y crecimiento a muy largo plazo",
+     "voto": "EN CONTRA",
+     "confianza": 55,
+     "frase": "Solo 6 de 15 puntos se cumplen con claridad: la marca es grande, pero la dirección y las ventas aún deben demostrarlo.",
+     "razones": [
+      "Se cumplen 6 (productos nuevos, buen margen, plan para mejorarlo, ventajas propias, visión larga y sin diluir), fallan 6 (recorrido de ventas, eficacia del desarrollo, fuerza comercial, clima laboral, equipo directivo y su relevo) y 3 quedan sin dato (control de costes, franqueza, integridad).",
+      "Gasto en tecnología y desarrollo de 3.103 M$ en 2025, un 9,4 % de los ingresos (nota oficial 4T 2025, SEC). Aun así, el botón de pago crece solo un 1-2 % desde hace cuatro trimestres (llamada, fuente secundaria).",
+      "Tercer consejero delegado en unos cuatro años y más de 2.000 despidos (ficha, fuente secundaria). En Glassdoor la nota es 3,6 sobre 5 y se repite el miedo a los recortes (consulta del 27-12-2026). Opiniones de clientes: sin dato."
+     ],
+     "cambiaria": "Pasaría a la espera o a favor con al menos 10 de 15 puntos: la dirección de Lores estable durante varios trimestres, el botón de pago acelerando, ingresos creciendo por encima del sector (≈5 % anual según BCG) y mejor clima laboral.",
+     "precio_que_pagaria": null,
+     "ticker": "PYPL"
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "EN CONTRA",
+     "confianza": 65,
+     "frase": "Con ingresos creciendo un 2 % en el 3T, PayPal parece hoy más la plataforma desafiada que la que cambia el sector.",
+     "razones": [
+      "Ingresos +4,3 % en 2025 y +2 % en el 3T 2026, muy lejos del 15 % que pide el método (ficha). El mercado mundial de pagos crecería ≈5 % anual hasta 2030 en ingresos (BCG, 2026).",
+      "Hay focos de crecimiento: pagar con Venmo +43 %, pago aplazado +25 % y Braintree (procesa pagos ajenos) +10 %. El botón, el negocio más rentable, solo +1-2 % (llamada, fuente secundaria).",
+      "Los pagos hechos por agentes de inteligencia artificial son una apuesta temprana: la propia empresa no espera efecto relevante en 2026 (transcripción 3T, según resumen de búsqueda). El margen de transacciones (ingresos menos costes directos) subió solo un 2 % en el 3T."
+     ],
+     "cambiaria": "Ingresos creciendo por encima del 15 % anual y pruebas, con cifras de volumen, de que PayPal se convierte en la forma de pago por defecto en las compras hechas por agentes de inteligencia artificial.",
+     "precio_que_pagaria": null,
+     "ticker": "PYPL"
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "Precio barato sin aceleración: los ingresos del tercer trimestre crecen un 2 %. Falta el giro que justifique apostar fuerte.",
+     "razones": [
+      "Se frena: ingresos +2 % en el 3T frente a cerca del +5,9 % en el primer semestre (calculado con la nota oficial del 27-10-2026). El beneficio contable cae un 14 % y el ajustado total un 3 %; el +8 % del beneficio ajustado por acción sale de tener menos acciones.",
+      "El precio ya espera poco: 57,17 $ descuenta que la caja caiga cerca de un 4,8 % anual, con un PER (precio entre beneficio anual) de 10,9 (ficha). La previsión de 2026 sube a unos 5,60 $ por acción, pero para 2027 apunta a solo un 5 % más (llamada, fuente secundaria).",
+      "Entorno mixto: la Reserva Federal subió tipos el 9-12-2026 a 4,00-4,25 % (federalreserve.gov), algo que en principio ayuda a los intereses sobre saldos, pero puede enfriar consumo y crédito. El objetivo medio de los analistas, 55-61 $, está junto al precio (ficha, fuente secundaria)."
+     ],
+     "cambiaria": "Pasaría a favor si los resultados del 2-2-2027 (fecha de fuente secundaria) mostraran el botón de pago claramente por encima del 1-2 %, el margen de transacciones (ingresos menos costes de cada pago) acelerando y una previsión para 2027 mejor que el 5 % anticipado. Pasaría en contra con el botón en negativo o la previsión recortada.",
+     "precio_que_pagaria": null,
+     "ticker": "PYPL"
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "A LA ESPERA",
+     "confianza": 57,
+     "frase": "Hay caja y palanca: recompras del 12,7 % de la capitalización al año. Falta demostrar que el botón de pago sigue dominando.",
+     "razones": [
+      "Genera caja: flujo libre (caja tras invertir) de 6.299 M $ en 12 meses, un 11,2 % de la capitalización tras restar la paga en acciones. La inversión en 9 meses fue de solo 600 M $ (ficha, nota del 3T).",
+      "Palanca visible: acciones de 1.136 a 830,7 millones desde 2022 (−27 %) y 9.400 M $ de recompra autorizados. Además, hay nuevo consejero delegado, reorganización en tres unidades y más de 2.000 despidos (ficha y prensa).",
+      "Predecible y dominante, con dudas: el botón crece un 1-2 % desde hace cuatro trimestres ante Apple Pay, Google Pay y Shop Pay (fuente secundaria). El beneficio neto del 3T cayó un 14 % (nota oficial, 27-10-2026)."
+     ],
+     "cambiaria": "Pasaría a favor si el botón de pago volviera a crecer un 4 % o más durante dos trimestres y el margen de transacciones acelerase. Pasaría en contra si el botón decreciera o las recompras se sostuvieran con deuda.",
+     "precio_que_pagaria": null,
+     "ticker": "PYPL"
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Antifragilidad: que el golpe no te mate",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "No parece que la deuda la mate, pero una caída del 78,6 % en cinco años avisa: aguanta golpes, no gana con ellos.",
+     "razones": [
+      "Balance resistente: 15.065 M $ de caja e inversiones frente a 13.472 M de deuda, y 4.109 M de flujo libre (caja tras invertir) en 9 meses, aunque parte de la caja está regulada (10-Q y nota del 3T 2026, según la ficha).",
+      "Fragilidad en el negocio: el botón de pago, el más rentable, crece solo un 1-2 % desde hace cuatro trimestres (llamada del 3T, fuente secundaria) y compite con Apple Pay, Google Pay y Shop Pay. Además, EE. UU. pesa el 58 % de los ingresos y hay 9.305 M en préstamos (ficha).",
+      "Historia de golpes: volatilidad (oscilación del precio) del 47,9 % anual y peor caída del 78,6 % entre el 27-12-2021 y el 9-2-2026 (ficha). El veredicto es robusta en caja, frágil en posición competitiva y no antifrágil."
+     ],
+     "cambiaria": "Pasaría a favor con el botón de pago creciendo de forma sostenida, sin más deuda ni más peso del crédito. Pasaría en contra si el botón se contrae, se disparan las pérdidas por fraude y crédito (1.161 M en 9 meses) o la deuda supera claramente la caja.",
+     "precio_que_pagaria": null,
+     "ticker": "PYPL"
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A FAVOR",
+     "confianza": 66,
+     "frase": "A 57,17 $, el precio supone que la caja libre cae un 4,8 % anual; la historia exigida parece demasiado pesimista.",
+     "razones": [
+      "Historia: una red de pagos madura, con el botón de PayPal casi estancado (+1-2 %, fuente secundaria), pero que genera mucha caja. Venmo y Braintree crecen, y las recompras reparten el negocio entre menos acciones.",
+      "DCF (cajas futuras traídas a hoy), exigiendo un 10 %: 74, 87 y 102 $ con crecimiento del 0, 3 y 6 %. El margen de transacciones (ingresos menos costes directos) pasó de 13.773 en 2022 a 15.694 M $ en 12 meses (ficha).",
+      "PER (precio entre beneficio) 10,2 y EV/EBITDA (empresa entre beneficio operativo bruto) 6,8. PER futuro y EV/EBITDA a 24-12-2026: Fiserv 6,6 y 7,3; Global Payments 5,9 y 8,5; Adyen 20,5 y 10,9 (StockAnalysis; bases de PER no idénticas)."
+     ],
+     "cambiaria": "Pasaría a la espera si la acción superase 74 $ (valor sin crecimiento), o si la caja libre apuntase a caer un 3 % anual o más: entonces el valor ronda 56 $ o menos (ficha).",
+     "precio_que_pagaria": 74,
+     "ticker": "PYPL"
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "11,2 %",
+     "explicacion": "ya restada la paga en acciones",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": true
+    },
+    {
+     "que": "Valor de empresa entre EBIT",
+     "valor": "7,9 veces",
+     "explicacion": "precio total entre resultado operativo",
+     "pide": "menos de 8",
+     "quien": "Burry",
+     "cumple": true
+    },
+    {
+     "que": "Recompras al año",
+     "valor": "12,7 %",
+     "explicacion": "de lo que vale en bolsa",
+     "pide": "que reduzcan acciones",
+     "quien": "Ackman",
+     "cumple": true
+    },
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "10,9",
+     "explicacion": "con el beneficio contable de 12 meses",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Precio máximo de Graham",
+     "valor": "52 $",
+     "explicacion": "según beneficio y patrimonio",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Liquidez corriente",
+     "valor": "1,26",
+     "explicacion": "activo entre pasivo a corto plazo",
+     "pide": "2 o más",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "ROE (rentabilidad del patrimonio)",
+     "valor": "23,8 %",
+     "explicacion": "lo que gana con el dinero del accionista",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": true
+    },
+    {
+     "que": "Deuda entre patrimonio",
+     "valor": "0,69 veces",
+     "explicacion": "aunque tiene más caja que deuda",
+     "pide": "menos de 0,5",
+     "quien": "Buffett",
+     "cumple": false
+    },
+    {
+     "que": "Caja neta",
+     "valor": "1.593 M $",
+     "explicacion": "parte la exigen los reguladores",
+     "pide": "más caja que deuda",
+     "quien": "Taleb",
+     "cumple": true
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "2,0",
+     "explicacion": "con el beneficio creciendo un 5 %",
+     "pide": "1 o menos",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento de ingresos",
+     "valor": "2 % (3T)",
+     "explicacion": "4,6 % en nueve meses",
+     "pide": "más del 15 %",
+     "quien": "Wood",
+     "cumple": false
+    },
+    {
+     "que": "Puntos de Fisher",
+     "valor": "6 de 15",
+     "explicacion": "calidad del negocio y la dirección",
+     "pide": "10 o más",
+     "quien": "Fisher",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "87 $",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": true
+    }
+   ],
+   "valor": {
+    "prudente": 74,
+    "base": 87,
+    "optimista": 102,
+    "margen_pct": 34.3,
+    "supuestos": "Se parte de 5.322 M $: el flujo libre de doce meses (6.299 M $) menos la paga en acciones (977 M $). Crece un 0 / 3 / 6 % cinco años y acaba en el 2 %. Descuento del 10 %. Caja neta de 1.593 M $ y 840 M de acciones, con una dilución estimada. El precio de hoy descuenta que la caja caiga un 4,8 % al año durante cinco años. Si la caja cayera un 3 % anual y luego no creciera, 56 $; con un 5 %, 50 $. Sin los intereses de los saldos de clientes: 63 / 73 / 86 $.",
+    "crecimiento_que_descuenta_pct": null
+   },
+   "gestor": {
+    "razonado": "Tres a favor, ocho a la espera y dos en contra. Los números dicen barata: 10,9 veces beneficios y una caja que rinde un 11,2 %. Burry, Paramés y Damodaran compran eso, porque basta con que el negocio no se encoja. Los que esperan miran el botón de pago, lo más rentable, que crece solo un 1-2 % mientras avanzan rivales como Apple Pay. El beneficio por acción sube, pero gracias a que hay menos acciones: el beneficio ajustado total del 3T bajó un 3 %. Además, en nueve meses gastó en recompras y dividendos 4.923 M $ y generó 4.109. Convicción baja: el precio protege si el botón aguanta, y eso todavía no se sabe.",
+    "a_favor": [
+     "La caja libre rinde un 11,2 %, ya restada la paga en acciones.",
+     "Las acciones han bajado un 27 % desde 2022 gracias a las recompras.",
+     "Venmo crece a doble dígito y pagar con Venmo, un 43 % (llamada)."
+    ],
+    "en_contra": [
+     "El botón de pago crece solo un 1-2 % desde hace cuatro trimestres (llamada).",
+     "El beneficio neto contable del 3T cayó un 14 %.",
+     "La deuda subió 1.889 M $ en nueve meses, hasta 13.472."
+    ],
+    "riesgos": [
+     "Que el botón pase a caer: con la caja bajando un 5 % anual, valdría unos 50 $.",
+     "Unos 1.100 M $ al año vienen de intereses por el dinero de los clientes: dependen de los tipos.",
+     "Reguladores en EE. UU., Alemania y Reino Unido, y una demanda colectiva por lo dicho sobre el botón. Sin importes.",
+     "Tercer consejero delegado en unos cuatro años (prensa).",
+     "La oferta de Stripe y Advent a 60,50 $ se dio por abandonada en agosto (prensa): no sirve de suelo."
+    ],
+    "que_cambiaria": [
+     "A mejor: el botón creciendo un 4 % o más durante dos trimestres.",
+     "A mejor: que suba el beneficio total, no solo el de cada acción.",
+     "A mejor: un precio de unos 50 $ sin que empeore el negocio.",
+     "A peor: que el botón caiga o que las recompras sigan apoyándose en deuda."
+    ],
+    "precio_orientativo": "Damodaran entra hasta 74 $ y Paramés hasta 59 $. Graham entraría a 52 $; Buffett y Pabrai, a 50 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "2-2-2027",
+      "que": "Resultados del 4T y previsión de 2027 (fecha según la prensa)"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -4.7,
+    "rentabilidad_3a_anual_pct": -2.4,
+    "rentabilidad_5a_anual_pct": -21.2,
+    "volatilidad_anual_pct": 47.9,
+    "peor_caida_5a_pct": -78.6,
+    "max_52": 62.73,
+    "min_52": 38.46
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Nota oficial 3T 2026 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001633917/000163391726000086/pypl3q-26earningsrelease.htm"
+  },
+  {
+   "nombre": "10-Q a 30-9-2026 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0001633917/000163391726000088/pypl-20260930.htm"
+  },
+  {
+   "nombre": "Nota oficial 4T 2025 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000021/pypl4q-25earningsrelease.htm"
+  },
+  {
+   "nombre": "Llamada con analistas (Gloom)",
+   "enlace": "https://gloom.sh/stocks/pypl/transcripts/q3-2026"
+  },
+  {
+   "nombre": "Oferta de Stripe y Advent (CNBC)",
+   "enlace": "https://www.cnbc.com/2026/07/15/stripe-advent-offer-to-buy-paypal-for-more-than-53-billion-reuters.html"
+  },
+  {
+   "nombre": "Fin de la oferta (Silicon Republic)",
+   "enlace": "https://www.siliconrepublic.com/business/stripe-advents-paypal-acquisition-plans-reportedly-falls-through"
+  },
+  {
+   "nombre": "Rebaja de Barclays (Investing.com)",
+   "enlace": "https://www.investing.com/news/stock-market-news/barclays-lowers-paypal-stock-to-underweight-on-slowing-fundamentals-4983912"
+  },
+  {
+   "nombre": "Objetivos de analistas (MarketBeat)",
+   "enlace": "https://www.marketbeat.com/instant-alerts/analyst-paypal-nasdaq-pypl-given-new-5900-price-target-at-td-cowen-2026-12-23/"
+  },
+  {
+   "nombre": "Yahoo Finance",
+   "enlace": "https://finance.yahoo.com/quote/PYPL/"
+  },
+  {
+   "nombre": "El botón de pago, bajo presión (AP)",
+   "enlace": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/05/26/paypals-online-checkout-empire-is-under-siege-as-rivals-squeeze-its-core-business"
+  },
+  {
+   "nombre": "Compras y ventas de directivos (Quiver)",
+   "enlace": "https://www.quiverquant.com/news/Insider+Purchase%3A+Chief+Fin+%26+Op+Officer+of+%24PYPL+Buys+6%2C129+Shares"
+  },
+  {
+   "nombre": "Decisión de tipos del 9-12-2026 (Reserva Federal)",
+   "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "nombre": "Mercado mundial de pagos (BCG)",
+   "enlace": "https://www.bcg.com/publications/2026/global-payments-market-outlook-2030"
+  },
+  {
+   "nombre": "Opiniones de empleados (Glassdoor)",
+   "enlace": "https://www.glassdoor.ca/Reviews/PayPal-Reviews-E9848.htm"
+  },
+  {
+   "nombre": "Múltiplos de Fiserv (StockAnalysis)",
+   "enlace": "https://stockanalysis.com/stocks/fisv/statistics/"
+  },
+  {
+   "nombre": "Múltiplos de Global Payments (StockAnalysis)",
+   "enlace": "https://stockanalysis.com/stocks/gpn/statistics/"
+  },
+  {
+   "nombre": "Múltiplos de Adyen (StockAnalysis)",
+   "enlace": "https://stockanalysis.com/quote/ams/ADYEN/statistics/"
+  }
+ ]
+}
