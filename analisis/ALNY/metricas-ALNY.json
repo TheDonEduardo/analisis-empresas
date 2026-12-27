@@ -1,0 +1,119 @@
+{
+ "ticker": "ALNY",
+ "nombre": "Alnylam Pharmaceuticals, Inc.",
+ "precio": 172.0,
+ "moneda": "USD",
+ "fecha_precio": "24-12-2026 18:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 10.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Precio: último cierre, 24-12-2026. Acciones: 138,0 M diluidas del 3T (133,9 en circulación). Beneficio normalizado 617,4 M $ = resultado operativo de doce meses 977,6 − intereses 301,1 + ingresos por intereses ≈115, menos un 22 % de impuestos; excluye el apunte fiscal de 1.871,5 M $ del 3T 2026. Flujo libre 806,3 menos paga en acciones ≈330 M $. EBITDA con amortización de 2025 (≈55). Caja neta 2.563,2 = caja e inversiones 3.587,3 − convertibles 1.024,1 nominal; no resta los 1.734,8 M $ de regalías vendidas. El valor sale del modelo propio de la ficha, no del DCF del script."
+ ],
+ "capitalizacion": 23736000000.0,
+ "per": 38.4,
+ "bpa": 4.474,
+ "p_vc": 6.59,
+ "vc_por_accion": 26.12,
+ "roe_pct": 73.3,
+ "roe_historico_pct": [
+  714.9,
+  199.5,
+  -414.6,
+  39.8
+ ],
+ "roic_pct": 52.8,
+ "anos": [],
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 6.8,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": -2563200000,
+ "deuda_sobre_patrimonio": 0.35,
+ "deuda_neta_ebitda": -2.48,
+ "liquidez_corriente": 2.76,
+ "ncav_por_accion": -0.92,
+ "rentab_fcf_pct": 2.0,
+ "ev_ebit": 21.7,
+ "ev_ebitda": 20.5,
+ "fcf_sobre_beneficio_pct": [
+  54.2,
+  -9.5,
+  15.3,
+  148.3
+ ],
+ "numero_graham": 51.27,
+ "margen_graham_pct": -235.5,
+ "anos_con_beneficio": "1 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 9.0,
+   "base": 13.0,
+   "optimista": 17.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 10.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 25.5,
+ "valor_por_accion": {
+  "prudente": 83.02,
+  "base": 98.47,
+  "optimista": 117.35
+ },
+ "margen_seguridad_pct": -74.7,
+ "precio_con_margen_30": 68.93,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -57.1,
+  "rentabilidad_3a_pct": -10.1,
+  "rentabilidad_3a_anual_pct": -3.5,
+  "rentabilidad_5a_pct": 1.4,
+  "rentabilidad_5a_anual_pct": 0.3,
+  "volatilidad_anual_pct": 57.2,
+  "peor_caida_5a_pct": -70.1,
+  "peor_caida_5a_desde_hasta": "13-10-2025 → 16-11-2026"
+ },
+ "rango_52_semanas": [
+  143.4,
+  427.05
+ ],
+ "desde_maximo_52s_pct": -59.7,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 292683000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 186419000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 205991000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 164494000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2167335000.0
+  }
+ ]
+}
