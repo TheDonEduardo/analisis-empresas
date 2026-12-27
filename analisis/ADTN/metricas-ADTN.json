@@ -1,0 +1,104 @@
+{
+ "ticker": "ADTN",
+ "nombre": "ADTRAN Holdings, Inc.",
+ "precio": 7.26,
+ "moneda": "USD",
+ "fecha_precio": "24-12-2026 18:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 11.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización"
+ },
+ "avisos": [
+  "Ajustes comprobados: Precio: último cierre, 24-12-2026. Acciones: 81,5 M en portada del 10-Q (31-10-2026). Doce meses a 30-9-2026 de Yahoo: pérdida 21,1 M $, flujo libre −11,4 M $, resultado operativo ≈ 0. EBITDA ≈ 100,9 M $ = resultado operativo 0 + amortización 100,9 (2025: 92,5 − 68,3 + 76,7). Deuda neta 530,95 M $ = crédito 83 + convertibles 201,25 nominal − caja 71,7 + 318,4 que podría tener que pagar a los minoritarios de Adtran Networks (10-Q). Sin ellos, 212,55. El DCF del script no sirve porque el flujo libre es negativo: el valor sale del modelo propio de la ficha."
+ ],
+ "capitalizacion": 591690000.0,
+ "per": null,
+ "bpa": -0.259,
+ "p_vc": 4.95,
+ "vc_por_accion": 1.47,
+ "roe_pct": -30.5,
+ "roe_historico_pct": [
+  -0.2,
+  -44.4,
+  -359.9,
+  -28.5
+ ],
+ "roic_pct": -2.4,
+ "anos": [],
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 2.6,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": 530950000,
+ "deuda_sobre_patrimonio": 2.05,
+ "deuda_neta_ebitda": 5.26,
+ "liquidez_corriente": 1.76,
+ "ncav_por_accion": -0.61,
+ "rentab_fcf_pct": -1.9,
+ "ev_ebitda": 11.1,
+ "fcf_sobre_beneficio_pct": [
+  3009.3,
+  33.0,
+  -8.4,
+  -145.5
+ ],
+ "anos_con_beneficio": "0 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 1.0,
+   "base": 5.0,
+   "optimista": 9.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 11.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -17.0,
+  "rentabilidad_3a_pct": -1.1,
+  "rentabilidad_3a_anual_pct": -0.4,
+  "rentabilidad_5a_pct": -68.2,
+  "rentabilidad_5a_anual_pct": -20.5,
+  "volatilidad_anual_pct": 84.6,
+  "peor_caida_5a_pct": -84.1,
+  "peor_caida_5a_desde_hasta": "15-08-2022 → 16-11-2026"
+ },
+ "rango_52_semanas": [
+  3.92,
+  19.98
+ ],
+ "desde_maximo_52s_pct": -63.7,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": -9743000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": -1521000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": -1020000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": -10905000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": -8199000.0
+  }
+ ]
+}
