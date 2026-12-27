@@ -1,0 +1,452 @@
+{
+ "fecha": "27-12-2026",
+ "titulo": "Adtran ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "ADTN",
+   "nombre": "ADTRAN Holdings, Inc.",
+   "bolsa": "Nasdaq",
+   "sector": "Equipos de redes de fibra",
+   "que_hace": "Fabrica equipos para redes de fibra: transmisión óptica (la antigua ADVA alemana), acceso de fibra para operadores y aparatos para hogares y empresas. Vende sobre todo a operadores de telecomunicaciones y empieza a vender a grandes centros de datos.",
+   "precio": 7.26,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026",
+   "veredicto": "NO PASA EL FILTRO",
+   "conviccion": "ALTA",
+   "frase": "Antes que el accionista cobran hasta 531 M $, el 90 % de lo que vale en bolsa, y la empresa todavía pierde dinero.",
+   "marcador": {
+    "a_favor": 0,
+    "a_la_espera": 2,
+    "en_contra": 11,
+    "nota": 5
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "EN CONTRA",
+     "confianza": 92,
+     "frase": "Cuatro años de pérdidas y 4,95 veces su valor contable: el precio paga esperanza, no beneficios demostrados.",
+     "razones": [
+      "No hay PER (precio entre beneficio): perdió dinero en 4 de 4 años y suprimió el dividendo en 2023. Sin beneficios no existe número de Graham (ficha).",
+      "P/VC (precio entre valor contable) de 4,95, frente a un máximo de 1,5. El patrimonio tangible es negativo y el patrimonio cayó de 974,0 M $ en 2022 a 119,6 M $ (ficha, 30-9-2026).",
+      "Liquidez (activo corriente entre pasivo corriente) de 1,89, por debajo de 2. El activo corriente menos todo el pasivo da −0,61 $ por acción (ficha y métricas)."
+     ],
+     "cambiaria": "Lo reconsideraría a 2,20 $ o menos (1,5 veces el valor contable de 1,47 $ por acción), y solo con beneficios sostenidos y el balance saneado. El precio por sí solo no bastaría.",
+     "precio_que_pagaria": 2.2,
+     "ticker": "ADTN"
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio con foso a precio razonable",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "No se ve foso cuando se vende por 1.140 millones al año y aun así se pierde dinero; a 7,26 $ no hay entrada.",
+     "razones": [
+      "La rentabilidad sobre el patrimonio (beneficio entre dinero de accionistas) fue negativa los cuatro años: −0,2 %, −44,4 %, −359,9 % y −28,5 % (métricas). El margen operativo ajustado de 9 meses es solo del 5,3 % (ficha).",
+      "Deuda de 2,3 veces el patrimonio y flujo de caja libre (caja tras invertir) de −11,4 M $ en 12 meses. Además, puede tener que pagar 318,4 M $ a los minoritarios de la filial alemana (ficha).",
+      "La referencia, el caso base del modelo de la ficha, vale 1,67 $ por acción y el optimista 5,70 $, ambos bajo los 7,26 $. Pesan también la compra de ADVA, seguida de grandes pérdidas, y las cuentas de 2023 y 2024 rehechas."
+     ],
+     "cambiaria": "Un precio de 1,67 $ (valor base) pondría el precio a la altura del valor. Para votar a favor harían falta además margen operativo ajustado cercano al 10 %, caja libre positiva durante varios años y el asunto alemán acotado.",
+     "precio_que_pagaria": 1.67,
+     "ticker": "ADTN"
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Invertir el problema",
+     "voto": "EN CONTRA",
+     "confianza": 82,
+     "frase": "Primero, qué la mata: deudas y minoritarios que suman 531 millones frente a 592 en bolsa. Un problema evitable.",
+     "razones": [
+      "Puede hundirla, primero, que muchos minoritarios alemanes vendan a la vez (318,4 M $) o que el tribunal suba el precio, con 212,6 M $ de deuda neta por delante (ficha).",
+      "Segundo, los márgenes finos: la previsión del 4T es de 1-5 % de margen operativo ajustado. Tercero, la falta de componentes, con «decenas de millones» sin enviar, y competidores como Huawei, Nokia y Calix, que creció un 21 % en el 2T frente al 6,1 % de Adtran (ficha; TelecomLead).",
+      "La rentabilidad sobre el capital invertido es del −2,4 % y ha habido debilidades materiales en el control interno (métricas y ficha). El consejero delegado lleva desde 2005 y tendría cerca del 1,2 % de las acciones (Simply Wall St, fuente secundaria)."
+     ],
+     "cambiaria": "Deuda y minoritarios muy reducidos, controles internos sin debilidades y varios años de rentabilidad alta sobre el capital. Sin eso, ningún precio cercano al actual le haría cambiar.",
+     "precio_que_pagaria": null,
+     "ticker": "ADTN"
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Valor donde nadie quiere mirar",
+     "voto": "EN CONTRA",
+     "confianza": 70,
+     "frase": "El mercado la castiga, pero quemó 39,4 millones de caja en un trimestre. Caída sin caja barata no es ganga.",
+     "razones": [
+      "Flujo libre (caja tras invertir) de −11,4 M $ en 12 meses a 30-9-2026, rentabilidad −1,9 %; en el 3T fue −39,4 M $ (ficha; nota oficial del 2-11-2026).",
+      "Valor de empresa (bolsa más deudas y minoritarios) sobre resultado operativo ajustado: unas 17,7 veces, muy por encima de 8; contable ≈ 0. Deuda neta/EBITDA (beneficio antes de amortizar) de 5,3 con minoritarios y 2,1 sin ellos (ficha).",
+      "A favor: cae un 63,7 % desde el máximo de 52 semanas y el CEO compró 150.000 acciones a 4,01 $ (6-11-2026) y 40.000 a 4,30 $ (9-11-2026) (Form 4, SEC). Pero ya ha rebotado un 85 % desde el mínimo y no hay recompras: las acciones suben un 2,6 % (metricas)."
+     ],
+     "cambiaria": "Flujo libre de 12 meses claramente positivo, de al menos 60 M $ (cerca del 10 % de la capitalización actual, 592 M $), con la deuda neta bajando desde 212,6 M $ sin contar minoritarios.",
+     "precio_que_pagaria": null,
+     "ticker": "ADTN"
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "EN CONTRA",
+     "confianza": 75,
+     "frase": "Primero el peor caso: en el escenario prudente la deuda se lleva todo y la acción vale 0 $. Hoy cuesta 7,26 $.",
+     "razones": [
+      "Antes que el accionista cobran 531,0 M $ (deuda neta 212,6 más 318,4 posibles a minoritarios alemanes), el 90 % de la capitalización de 592 M $; un tribunal podría subir ese precio (ficha; 10-Q a 30-9-2026).",
+      "Sin descuento: valor por flujos descontados (caja futura traída a hoy) de 0 $ prudente, 1,67 $ base y 5,70 $ optimista, frente a 7,26 $ (modelo propio de la ficha, 11 % exigido).",
+      "Hoy cumple las condiciones del crédito, tiene 261,7 M $ disponibles y el CEO compró acciones en noviembre; pero el negocio no es sencillo y arrastra cuatro años de pérdidas (ficha; Form 4, SEC)."
+     ],
+     "cambiaria": "Un precio de 0,85 $ o menos (la mitad del valor base de 1,67 $), o que suban los flujos demostrados y se resuelva el riesgo de los minoritarios hasta que 7,26 $ quede muy por debajo del valor.",
+     "precio_que_pagaria": 0.85,
+     "ticker": "ADTN"
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor a largo plazo sin deuda que apriete",
+     "voto": "EN CONTRA",
+     "confianza": 70,
+     "frase": "La fibra seguirá haciendo falta en diez años; que el accionista gane con 531 millones por delante es mucho menos seguro.",
+     "razones": [
+      "Deuda que aprieta: 531,0 M $ entre deuda neta y minoritarios, patrimonio de 119,6 M $ (974,0 en 2022) y patrimonio tangible negativo (ficha; 10-Q).",
+      "Valor prudente de 0 $ por acción frente a 7,26 $; justificar el precio exige cumplir el objetivo del 10 % de margen operativo ajustado y crecer cerca del 9 % anual cinco años (ficha).",
+      "Castigada en el año (−17,0 %) y en cinco (−20,5 % anual), pero el negocio no está sano del todo: pérdida de 21,5 M $ en 9 meses y guía de margen ajustado del 1-5 % para el 4T 2026 (nota oficial del 2-11-2026)."
+     ],
+     "cambiaria": "Dos años de beneficio y flujo libre positivos, deuda y minoritarios claramente menores y un valor prudente por encima de la cotización. Con un valor prudente de 0 $ hoy no hay precio de entrada.",
+     "precio_que_pagaria": null,
+     "ticker": "ADTN"
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Crecimiento a precio razonable (aquí, una recuperación)",
+     "voto": "A LA ESPERA",
+     "confianza": 50,
+     "frase": "Es una recuperación, no un cohete: la óptica tira un 11 %, pero sigue perdiendo dinero y la deuda pesa.",
+     "razones": [
+      "Categoría: recuperación en un sector cíclico. Ingresos de 9 meses +7,1 % y pérdida reducida de 42,1 a 21,5 M $ (nota oficial 3T 2026).",
+      "Sin PEG (PER, precio entre beneficio, dividido por crecimiento), porque pierde dinero. Con el beneficio por acción ajustado previsto para 2027, el PER va de 12 a 30 veces según el analista (ficha, fuente secundaria).",
+      "Deuda neta de 212,6 M $, o 531,0 M $ si se suman los minoritarios alemanes, frente a 592 M $ en bolsa. El flujo libre (caja tras invertir) fue de −34,0 M $ en 9 meses (ficha, 30-9-2026)."
+     ],
+     "cambiaria": "A favor: beneficio contable positivo y flujo libre positivo en 2027, con margen operativo ajustado camino del 10 % y menos deuda. En contra: otro año de caja negativa o muchos minoritarios vendiendo a la vez.",
+     "precio_que_pagaria": null,
+     "ticker": "ADTN"
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad a muy largo plazo (15 puntos)",
+     "voto": "EN CONTRA",
+     "confianza": 55,
+     "frase": "Cumple 5 puntos claros de 15: hay producto y recorrido, pero faltan márgenes y controles contables fiables.",
+     "razones": [
+      "Cumple con claridad 5: mercado con recorrido, productos nuevos, plan para mejorar márgenes, ventaja posible en Europa sin Huawei (ley aún sin aprobar) y visión de largo plazo. Gasto en desarrollo de 204,3 M $ en 2025, el 18,8 % de los ingresos (empresa-ADTN.json; cálculo propio).",
+      "Falla 4: rendimiento de ese desarrollo, margen rentable (resultado operativo contable de −4,5 M $ en 9 meses), controles contables (debilidades materiales y cuentas de 2023-2024 rehechas) y dilución (acciones de 77,9 a 81,5 M) (ficha).",
+      "Los otros 6 quedan sin dato suficiente. En Glassdoor, un 71 % recomendaría la empresa y un 62 % aprueba al consejero delegado, con quejas de sueldo y dirección (fuente secundaria, consultada el 27-12-2026)."
+     ],
+     "cambiaria": "Que corrija las debilidades de control, encadene un año de beneficio contable con márgenes al alza y pueda acreditarse que cumple 10 de los 15 puntos, incluidas opiniones de clientes.",
+     "precio_que_pagaria": null,
+     "ticker": "ADTN"
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "A LA ESPERA",
+     "confianza": 40,
+     "frase": "Los centros de datos para inteligencia artificial abren una puerta, pero rondan solo el 10 % de los ingresos.",
+     "razones": [
+      "Ingresos +7,1 % en 9 meses y +0,6 % en el 3T 2026, lejos del 15 % que pide el método. La previsión del 4T es de −3 % interanual en el punto medio (ficha, nota oficial y cálculo).",
+      "Los ingresos de grandes centros de datos crecieron un 97 % interanual en el 2T 2026 y la óptica un 22 % (llamada de resultados, vista en resumen de búsqueda). Pesan alrededor del 10 % y las cifras de la llamada no cuadran entre sí (ficha).",
+      "El equipo de acceso de banda ancha crecería solo un 0,5 % anual en 2026-2030, con máximo en 2028 (Dell'Oro, 29-7-2026). Adtran no cambia por sí sola el sector."
+     ],
+     "cambiaria": "A favor: ingresos creciendo más del 15 % anual, centros de datos por encima del 20 % del total y margen al alza, con los componentes resueltos. En contra: que la óptica se frene.",
+     "precio_que_pagaria": null,
+     "ticker": "ADTN"
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "La dirección del cambio",
+     "voto": "EN CONTRA",
+     "confianza": 68,
+     "frase": "Las ventas pasan de crecer un 15 % a caer un 3 % previsto, y los tipos suben. Ahora la dirección va en contra.",
+     "razones": [
+      "Frenazo interanual de ingresos: ≈+15,5 % en el 1T (calculado con la ficha), +6,1 % en el 2T, +0,6 % en el 3T y ≈−3 % previsto para el 4T. Fuente: ficha y nota del 2T 2026.",
+      "Para el 4T prevé un margen operativo ajustado del 1-5 %, frente al 6,4 % de un año antes (cifra de fuente secundaria). El 3T ingresó 281,2 M $, por debajo de los 285,1 esperados. Fuente: ficha y resultado de búsqueda (Earnings Whispers).",
+      "La Reserva Federal subió los tipos al 4,00-4,25 % el 9-12-2026. A la vez, justificar 7,26 $ exige crecer cerca de un 9 % anual y cumplir el objetivo de margen. Fuente: Federal Reserve y modelo de la ficha."
+     ],
+     "cambiaria": "Que vuelva a acelerar: ingresos creciendo otra vez en los resultados del 4T 2026 y en la guía del 1T 2027 (febrero), margen ajustado por encima del 5 % sin ayuda de aranceles y componentes disponibles. La óptica (+11 %) y los centros de datos son lo que podría girarlo.",
+     "precio_que_pagaria": null,
+     "ticker": "ADTN"
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y que genere caja",
+     "voto": "EN CONTRA",
+     "confianza": 82,
+     "frase": "No es predecible ni genera caja hoy: el flujo libre de doce meses es −11,4 M $ y falta una palanca clara.",
+     "razones": [
+      "No es predecible: el flujo libre (caja tras invertir) fue −61,3, −88,8, 38,4 y 60,5 M $ entre 2022 y 2025, y −39,4 M $ en el 3T 2026. Ha declarado debilidades de control interno y rehízo cuentas de 2023 y 2024 (ficha).",
+      "No muestra dominio ni balance sin riesgo: margen operativo ajustado del 5,0 % en el 3T, con unos 2 puntos de devoluciones de aranceles. Deuda neta de 5,3 veces el EBITDA contando minoritarios. La falta de componentes frena envíos por «decenas de millones» (ficha, llamada, fuente secundaria). La subida de precios, aplicada al 70 % de los clientes, está por demostrar en el margen.",
+      "Palanca débil: en la búsqueda no aparece plan de recompra, revisión estratégica, inversor activista ni cambio de consejero delegado en 2026. Hay venta parcial de la sede de Huntsville (11,9 M $ en libros), pequeña frente a 531 M $ de obligaciones. El acuerdo alemán limita la libertad de usar la caja (ficha)."
+     ],
+     "cambiaria": "Dos ejercicios de flujo libre positivo y creciente, margen operativo ajustado cercano al 10 % y el asunto de los minoritarios acotado (sentencia o financiación asegurada). O un plan concreto de venta de activos o cambio de gestión que reduzca la deuda.",
+     "precio_que_pagaria": null,
+     "ticker": "ADTN"
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Evitar la fragilidad",
+     "voto": "EN CONTRA",
+     "confianza": 85,
+     "frase": "Frágil: deuda y posible pago a minoritarios suman 531 millones frente a 592 en bolsa. Un golpe basta para hacer mucho daño.",
+     "razones": [
+      "Deuda neta de 212,6 M $ más 318,4 M $ que podría pagar a minoritarios de su filial alemana. Juntas son 5,3 veces el EBITDA (beneficio antes de amortizar e intereses). Fuente: ficha, a 30-9-2026.",
+      "Colchón fino: margen operativo ajustado del 5,0 % en el 3T, unos 2 puntos menos sin devoluciones de aranceles, y flujo libre (caja tras invertir) de −39,4 M $. Fuente: ficha y nota oficial del 2-11-2026.",
+      "Historial de golpes: volatilidad (vaivén anual del precio) del 84,6 % y peor caída del 84,1 % en 5 años. Además, faltan componentes y ha declarado debilidades de control interno. Fuente: métricas y ficha."
+     ],
+     "cambiaria": "Que la suma de deuda neta y posible pago a minoritarios baje claramente desde 531 M $, con flujo libre positivo durante un año y sin ampliar capital. El posible beneficio de una Europa sin Huawei no basta: la ley no está aprobada.",
+     "precio_que_pagaria": null,
+     "ticker": "ADTN"
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "EN CONTRA",
+     "confianza": 66,
+     "frase": "La historia puede mejorar, pero 7,26 $ ya cobra el objetivo cumplido: el caso base da 1,67 $ por acción.",
+     "razones": [
+      "Historia: un proveedor de equipos de fibra que puede ganar con centros de datos, ayudas a la fibra en EE. UU. y una Europa sin Huawei (ley sin aprobar). Arrastra cuatro años de pérdidas, y la deuda más la posible compra de los minoritarios alemanes suman 531 M $, el 90 % de su valor en bolsa (ficha, 30-9-2026).",
+      "Valor por flujos descontados (la caja futura traída a hoy), al 11 %: prudente 0 $, base 1,67 $, optimista 5,70 $. Justificar 7,26 $ exige llegar al 10 % de margen operativo ajustado y crecer cerca del 9 % anual cinco años. Hoy ese margen, restada la paga en acciones, es ≈4,4 %. Los ingresos crecieron 17,5 % en 2025 y 7,1 % en 9 meses, pero el 4T se prevé en −3 % (ficha).",
+      "Por múltiplos parece barata. EV/EBITDA (valor total entre beneficio antes de amortizaciones): 11,1, frente a 14,4 de Nokia, 28,2 de Calix y 33,2 de Ciena. Valor total entre ventas: 0,98, frente a 1,91, 1,92 y 6,01 (stockanalysis, 24-12-2026). El descuento tiene motivos: pérdidas, margen fino y deuda, y el EBITDA de ADTN es generoso."
+     ],
+     "cambiaria": "Entraría a 2,25 $ o menos. Es la ponderación de 25 % prudente, 50 % base y 25 % optimista. También revisaría al alza con varios trimestres de margen operativo ajustado del 8 % o más, sin devoluciones de aranceles, y flujo libre positivo.",
+     "precio_que_pagaria": 2.25,
+     "ticker": "ADTN"
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "Beneficio de 12 meses",
+     "valor": "−21,1 M $",
+     "explicacion": "lo que gana o pierde",
+     "pide": "beneficio todos los años",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Precio entre valor contable",
+     "valor": "4,95 veces",
+     "explicacion": "lo que se paga por su patrimonio",
+     "pide": "menos de 1,5",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Liquidez corriente",
+     "valor": "1,89",
+     "explicacion": "activo entre pasivo a corto plazo",
+     "pide": "2 o más",
+     "quien": "Graham",
+     "cumple": false
+    },
+    {
+     "que": "Rentabilidad del flujo libre",
+     "valor": "−1,9 %",
+     "explicacion": "caja libre por cada 100 $ invertidos",
+     "pide": "más del 10 %",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Deuda entre patrimonio",
+     "valor": "2,3 veces",
+     "explicacion": "cuánto debe por lo que tiene",
+     "pide": "menos de 0,5",
+     "quien": "Buffett",
+     "cumple": false
+    },
+    {
+     "que": "Deuda neta entre EBITDA",
+     "valor": "2,1 veces",
+     "explicacion": "sin contar a los minoritarios",
+     "pide": "menos de 1,5",
+     "quien": "Taleb",
+     "cumple": false
+    },
+    {
+     "que": "La misma, con los minoritarios",
+     "valor": "5,3 veces",
+     "explicacion": "si todos vendieran su parte",
+     "pide": "menos de 1,5",
+     "quien": "Taleb",
+     "cumple": false
+    },
+    {
+     "que": "ROIC (rentabilidad del capital)",
+     "valor": "−2,4 %",
+     "explicacion": "lo que gana con todo el capital",
+     "pide": "más del 15 %",
+     "quien": "Munger",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento de ingresos",
+     "valor": "7,1 % (9M)",
+     "explicacion": "0,6 % en el último trimestre",
+     "pide": "más del 15 %",
+     "quien": "Wood",
+     "cumple": false
+    },
+    {
+     "que": "Puntos de Fisher",
+     "valor": "5 de 15",
+     "explicacion": "calidad del negocio y la dirección",
+     "pide": "10 o más",
+     "quien": "Fisher",
+     "cumple": false
+    },
+    {
+     "que": "Valor base (Damodaran)",
+     "valor": "1,67 $",
+     "explicacion": "lo que vale con supuestos a la vista",
+     "pide": "por encima del precio",
+     "quien": "Damodaran",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 0,
+    "base": 1.67,
+    "optimista": 5.7,
+    "margen_pct": null,
+    "supuestos": "El flujo libre es negativo, así que se parte de 1.140 M $ de ingresos y de un margen operativo ajustado, menos la paga en acciones, del 4,4 %. Crece un 3 / 5 / 7 % cinco años y el margen llega al 5,5 / 7,0 / 9,1 % en cuatro. Descuento del 11 %, final del 2 %. Se restan 212,6 M $ de deuda neta y 318,4 M $ de minoritarios. En el caso prudente la deuda se lo lleva todo. Para justificar 7,26 $ hay que cumplir el objetivo de margen y crecer cerca de un 9 % anual. Con impuestos del 20 % y sin inversión extra: 0,68 / 3,51 / 7,81 $.",
+    "crecimiento_que_descuenta_pct": null
+   },
+   "gestor": {
+    "razonado": "Ninguno a favor, dos a la espera y once en contra. Lo decisivo es el orden de cobro: la deuda neta (213 M $) y lo que podría tener que pagar a los minoritarios de su filial alemana (318 M $) van por delante del accionista, en una empresa que vale 592 M $ y lleva cuatro años de pérdidas. Lynch y Wood esperan porque la mejora existe: la pérdida se ha reducido a la mitad y la óptica crece un 11 %. Pero la acción ha subido un 85 % desde su mínimo de noviembre sin noticias propias, y ese precio ya cuenta con que cumpla su objetivo de margen. La convicción es alta en que hoy no pasa el filtro, no en la cifra exacta de valor: con tanta deuda, un punto de margen la cambia mucho, y los analistas ven más valor (11,21 $ de media, según la prensa).",
+    "a_favor": [
+     "La pérdida de nueve meses baja de 42,1 a 21,5 M $.",
+     "La óptica crece un 11 % y ya es el 41 % de los ingresos.",
+     "El consejero delegado compró 190.000 acciones en noviembre, a unos 4 $."
+    ],
+    "en_contra": [
+     "Deuda y minoritarios: hasta 531 M $, el 90 % de su valor en bolsa.",
+     "Flujo libre de −39,4 M $ en el último trimestre.",
+     "Prevé para el 4T un margen ajustado del 1-5 % e ingresos un 3 % menores."
+    ],
+    "riesgos": [
+     "Que un tribunal alemán suba lo que cobran los minoritarios; no se espera decisión firme antes de 2028.",
+     "Que muchos minoritarios vendan a la vez: 318 M $, frente a 262 M $ disponibles en el crédito.",
+     "Falta de componentes, que la empresa ve como su mayor freno en 2027.",
+     "Debilidades de control interno y cuentas de 2023 y 2024 rehechas.",
+     "Riesgo a favor: si llega pronto al 10 % de margen, o Europa obliga a retirar equipos de Huawei, el consejo se habrá equivocado."
+    ],
+    "que_cambiaria": [
+     "Un año entero de flujo libre positivo.",
+     "Margen operativo ajustado del 8 % o más sin devoluciones de aranceles.",
+     "El asunto alemán acotado: sentencia o financiación asegurada.",
+     "Que se apruebe la ley europea sobre proveedores de alto riesgo y lleguen pedidos."
+    ],
+    "precio_orientativo": "Damodaran entraría a 2,25 $ y Pabrai a 0,85 $. Graham (2,20 $) y Buffett (1,67 $) piden además beneficios sostenidos y un balance mejor. El resto no da precio. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "31-12-2026",
+      "que": "Empiezan a medirse los límites de deuda del nuevo crédito"
+     },
+     {
+      "fecha": "Febrero de 2027",
+      "que": "Resultados del 4T y previsión de 2027 (sin fecha confirmada)"
+     },
+     {
+      "fecha": "Febrero de 2027",
+      "que": "Voto previsto en comisión de la ley europea de ciberseguridad (prensa)"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -17.0,
+    "rentabilidad_3a_anual_pct": -0.4,
+    "rentabilidad_5a_anual_pct": -20.5,
+    "volatilidad_anual_pct": 84.6,
+    "peor_caida_5a_pct": -84.1,
+    "max_52": 19.98,
+    "min_52": 3.92
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Nota oficial 3T 2026 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0000926282/000119312526444397/adtn-ex99_1.htm"
+  },
+  {
+   "nombre": "10-Q a 30-9-2026 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/926282/000119312526449723/adtn-20260930.htm"
+  },
+  {
+   "nombre": "10-Q, acuerdo alemán y juicio (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/926282/000119312526449723/R28.htm"
+  },
+  {
+   "nombre": "Llamada con analistas (Investing.com)",
+   "enlace": "https://www.investing.com/news/transcripts/earnings-call-transcript-adtran-beats-q3-2026-eps-forecast-revenue-misses-93CH-4995432"
+  },
+  {
+   "nombre": "Resultados de 2025 (Nasdaq)",
+   "enlace": "https://www.nasdaq.com/press-release/adtran-holdings-inc-reports-fourth-quarter-and-full-year-2025-financial-results-2026"
+  },
+  {
+   "nombre": "Previsiones de Northland (MarketBeat)",
+   "enlace": "https://www.marketbeat.com/instant-alerts/estimates-northland-securities-has-negative-view-of-adtran-q4-earnings-2026-11-11/"
+  },
+  {
+   "nombre": "Rebaja de Rosenblatt (Investing.com)",
+   "enlace": "https://ng.investing.com/news/stock-market-news/rosenblatt-downgrades-adtran-stock-rating-on-telco-exposure-93CH-2779341"
+  },
+  {
+   "nombre": "Subida sin noticias (GuruFocus)",
+   "enlace": "https://www.gurufocus.com/news/9261969/adtran-adtn-stock-jumps-102-today-in-broad-tech-rally"
+  },
+  {
+   "nombre": "Huawei y la ley europea (Continental Brief)",
+   "enlace": "https://continentalbrief.org/huawei-5g-ban-europe-by-country"
+  },
+  {
+   "nombre": "Yahoo Finance",
+   "enlace": "https://finance.yahoo.com/quote/ADTN/"
+  },
+  {
+   "nombre": "Compra de acciones del consejero delegado (Investing.com)",
+   "enlace": "https://www.investing.com/news/insider-trading-news/adtran-holdings-ceo-thomas-stanton-buys-600900-in-stock-93CH-5013833"
+  },
+  {
+   "nombre": "Segunda compra del consejero delegado, Form 4 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0000926282/000119312526458287/ownership.xml"
+  },
+  {
+   "nombre": "Resultados del 2T 2026 (Business Wire)",
+   "enlace": "https://www.businesswire.com/news/home/20260803535684/en/"
+  },
+  {
+   "nombre": "Decisión de tipos del 9-12-2026 (Reserva Federal)",
+   "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "nombre": "Previsión del mercado de banda ancha (Dell'Oro)",
+   "enlace": "https://www.delloro.com/newsroom/cable-and-fiber-isps-in-a-new-three-year-spending-cycle-peaking-in-2028/"
+  },
+  {
+   "nombre": "Competidores (TelecomLead)",
+   "enlace": "https://telecomlead.com/broadband/broadband-equipment-market-share-2026-huawei-nokia-zte-calix-and-adtran-compete-in-4-5-billion-market-128366"
+  },
+  {
+   "nombre": "Múltiplos de Nokia (stockanalysis)",
+   "enlace": "https://stockanalysis.com/stocks/nok/statistics/"
+  },
+  {
+   "nombre": "Múltiplos de Calix (stockanalysis)",
+   "enlace": "https://stockanalysis.com/stocks/calx/statistics/"
+  },
+  {
+   "nombre": "Múltiplos de Ciena (stockanalysis)",
+   "enlace": "https://stockanalysis.com/stocks/cien/statistics/"
+  },
+  {
+   "nombre": "Opiniones de empleados (Glassdoor)",
+   "enlace": "https://www.glassdoor.co.uk/Reviews/ADTRAN-Reviews-E3056.htm"
+  }
+ ]
+}
