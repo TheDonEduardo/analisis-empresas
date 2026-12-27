@@ -1,0 +1,126 @@
+{
+ "ticker": "PYPL",
+ "nombre": "PayPal Holdings, Inc.",
+ "precio": 57.17,
+ "moneda": "USD",
+ "fecha_precio": "24-12-2026 18:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 10.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Precio: último cierre, 24-12-2026. Acciones: 830,7 M en portada del 10-Q (21-10-2026) más ≈10 M de dilución estimada. Doce meses a 30-9-2026: beneficio contable 4.727; resultado operativo contable 5.828 (4.317 + 1.511). Flujo libre 6.299 menos paga en acciones 977 = 5.322. EBITDA con amortización de 2025 (963). Caja neta 1.593 = caja e inversiones 15.065 − deuda 13.472 (parte de la caja está sujeta a reguladores)."
+ ],
+ "capitalizacion": 48022800000.0,
+ "per": 10.2,
+ "bpa": 5.627,
+ "p_vc": 2.46,
+ "vc_por_accion": 23.19,
+ "roe_pct": 25.7,
+ "roe_historico_pct": [
+  11.9,
+  20.2,
+  20.3,
+  25.8
+ ],
+ "roic_pct": 16.0,
+ "anos": [],
+ "crec_beneficio_anual_pct": 29.3,
+ "cambio_acciones_pct": -19.0,
+ "crec_bpa_anual_pct": 38.8,
+ "peg": 0.41,
+ "deuda_neta": -1593000000,
+ "deuda_sobre_patrimonio": 0.51,
+ "deuda_neta_ebitda": -0.23,
+ "liquidez_corriente": 1.29,
+ "ncav_por_accion": -0.19,
+ "rentab_fcf_pct": 11.1,
+ "ev_ebit": 8.0,
+ "ev_ebitda": 6.8,
+ "fcf_sobre_beneficio_pct": [
+  211.1,
+  99.4,
+  163.2,
+  106.3
+ ],
+ "rentab_dividendo_pct": 1.0,
+ "pay_out_pct": 2.5,
+ "recompras_pct": 12.6,
+ "numero_graham": 54.19,
+ "margen_graham_pct": -5.5,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 3.0,
+   "optimista": 7.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 10.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": -4.9,
+ "valor_por_accion": {
+  "prudente": 74.27,
+  "base": 87.23,
+  "optimista": 108.05
+ },
+ "margen_seguridad_pct": 34.5,
+ "precio_con_margen_30": 61.06,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -4.7,
+  "rentabilidad_3a_pct": -6.9,
+  "rentabilidad_3a_anual_pct": -2.4,
+  "rentabilidad_5a_pct": -69.7,
+  "rentabilidad_5a_anual_pct": -21.2,
+  "volatilidad_anual_pct": 47.9,
+  "peor_caida_5a_pct": -78.6,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 09-02-2026"
+ },
+ "rango_52_semanas": [
+  38.46,
+  62.73
+ ],
+ "desde_maximo_52s_pct": -8.9,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1248000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1437000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1113000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1104000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1073000000.0
+  }
+ ]
+}
