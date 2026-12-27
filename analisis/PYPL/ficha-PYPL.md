@@ -17,7 +17,7 @@ Stripe y Advent ofrecieron **60,50 $ por acción** (≈53.000) a mediados de jul
 |---|---|---|---|---|
 | Volumen de pagos | 487.138 (+6 %) | 458.088 | — | — |
 | Ingresos | 8.584 (+2 %) | 8.417 | 25.619 (+4,6 %) | 24.496 |
-| Margen de transacciones | 3.950 (+2 %) | 3.871 | 11.660 (+1,3 %) | 11.431 |
+| Margen de transacciones | 3.950 (+2 %) | 3.871 | 11.660 (+2,0 %) | 11.431 |
 | El mismo, sin intereses de saldos | 3.661 (+3 %) | 3.550 | — | — |
 | Resultado operativo contable | 1.402 (16,3 %, −8 %) | 1.520 | 4.317 (−5 %) | 4.554 |
 | Resultado operativo ajustado | 1.613 (18,8 %, +3 %) | 1.568 | — | — |
