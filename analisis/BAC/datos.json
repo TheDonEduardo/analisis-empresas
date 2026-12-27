@@ -1,0 +1,461 @@
+{
+ "fecha": "27-12-2026",
+ "titulo": "Bank of America ante los 13 inversores",
+ "empresas": [
+  {
+   "ticker": "BAC",
+   "nombre": "Bank of America Corporation",
+   "bolsa": "NYSE",
+   "sector": "Banca",
+   "que_hace": "Es uno de los mayores bancos de EE. UU. Guarda 2,04 billones de dólares en depósitos y presta 1,25 billones. También gestiona patrimonios (Merrill), atiende a empresas y opera en los mercados.",
+   "precio": 47.45,
+   "moneda": "USD",
+   "fecha_precio": "24-12-2026",
+   "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
+   "conviccion": "MEDIA",
+   "frase": "Gana dinero y tiene pocos impagos, pero a 47,45 $ solo ofrece un 5 % de descuento. Varios métodos esperan a 42 $.",
+   "marcador": {
+    "a_favor": 1,
+    "a_la_espera": 8,
+    "en_contra": 4,
+    "nota": 37
+   },
+   "votos": [
+    {
+     "inversor": "Benjamin Graham",
+     "estilo": "Margen de seguridad",
+     "voto": "A FAVOR",
+     "confianza": 55,
+     "frase": "A 47,45 $ se pagan 11,3 veces beneficios: precio moderado frente a resultados demostrados, aunque el margen sobre lo tangible es estrecho.",
+     "razones": [
+      "PER (precio entre beneficio anual) de 11,3 y P/VC (precio entre patrimonio contable) de 1,21. Multiplicados dan 13,6, bajo el tope de 22,5 (ficha, 27-12-2026).",
+      "Número de Graham (precio máximo orientativo) de unos 61 $. Calculado solo con patrimonio tangible (29,14 $) da unos 52,5 $, un 10 % sobre el precio.",
+      "Beneficio en todos los años disponibles (2022-2025 y 12 meses a 30-9-2026) y dividendo anual de 1,28 $ (2,7 %). El historial de 10 años que pide el método queda sin dato."
+     ],
+     "cambiaria": "Por encima de 52,5 $ pasaría a la espera. También si el beneficio cayera con fuerza o el capital CET1 (colchón principal contra pérdidas; hoy 10,9 %) se acercara más al mínimo del 10,5 %.",
+     "precio_que_pagaria": 52.5,
+     "ticker": "BAC"
+    },
+    {
+     "inversor": "Warren Buffett",
+     "estilo": "Negocio con foso a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "Tiene muchos depósitos, pero rinde un 11,2 % sobre patrimonio y ha fallado en controles: a 47,45 $ falta margen.",
+     "razones": [
+      "Foso: primer banco de EE. UU. en depósitos de particulares según su informe anual 2025, con 2,04 billones en depósitos totales (ficha). Patrimonios creció un 22 % en beneficio en el 3T.",
+      "Rentabilidad corriente: ROE (beneficio sobre patrimonio) de 11,2 %, bajo el 15 % que pide el método. La ROTCE (rentabilidad sobre patrimonio tangible) es 15,0 % a 12 meses y 12,6 % en el 3T.",
+      "Precio: 47,45 $ está solo un 5 % bajo el valor base de 50 $ (ROTCE del 15 %). El caso prudente, con 13 %, da 42 $. Además, admitió infringir deliberadamente la ley antiblanqueo (multa de 1.200 M $)."
+     ],
+     "cambiaria": "Un precio de 42 $ o menos (valor prudente). O una ROTCE sostenida cercana al 17 % (valor de 58 $) con los controles corregidos y sin nuevas sanciones.",
+     "precio_que_pagaria": 42,
+     "ticker": "BAC"
+    },
+    {
+     "inversor": "Charlie Munger",
+     "estilo": "Dar la vuelta al problema",
+     "voto": "EN CONTRA",
+     "confianza": 55,
+     "frase": "Primero, qué puede hundirlo: controles deficientes, 103.914 millones de pérdida latente en bonos y menos colchón de capital. Demasiado para un banco corriente.",
+     "razones": [
+      "Puede hundirlo, primero, el fallo de controles: más de 5.000 M $ en operaciones sospechosas sin avisar a tiempo, y la OCC (supervisor bancario) considera insuficiente la corrección (ficha, 13-10-2026).",
+      "Segundo, los tipos: 103.914 M $ de pérdida no reconocida en bonos, el 51 % del patrimonio tangible antes de impuestos (10-Q a 30-9-2026).",
+      "Tercero, el crédito con poco colchón: 268.160 M $ a gestoras, fondos y financieras (21 % de los préstamos). El exceso de capital baja de unos 16.000 a 7.000 M $ al subir el mínimo el 1-1-2027."
+     ],
+     "cambiaria": "Que el supervisor diera por corregidos los controles, el capital CET1 recuperara holgura (hoy 10,9 % frente a un mínimo próximo del 10,5 %) y la ROTCE se mantuviera varios años en el 16 % o más.",
+     "precio_que_pagaria": null,
+     "ticker": "BAC"
+    },
+    {
+     "inversor": "Michael Burry",
+     "estilo": "Valor donde el mercado no mira",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "A 1,63 veces su valor contable tangible (patrimonio sin intangibles) hay castigo, pero no precio de saldo ni pánico.",
+     "razones": [
+      "PER (precio entre beneficio anual) de 11,3, o 10,8 sin la multa, y 1,63 veces el valor tangible de 29,14 $: razonable, no de ganga (ficha, a 24-12-2026).",
+      "Cae un 27 % desde el máximo de 52 semanas y un 15,5 % en un año. Aun así, el precio objetivo medio de 26 analistas es 61,2 $ (fuente secundaria): hay dudas, no abandono (ficha).",
+      "Las acciones han bajado un 14 % desde 2022 por recompras, pero el CET1 (capital de máxima calidad) es del 10,9 % y su mínimo sube al 10,5 % el 1-1-2027 (ficha, 10-Q). No se han encontrado compras de directivos en bolsa (agregadores y revisión parcial de Form 4)."
+     ],
+     "cambiaria": "Pasaría a favor con un precio cercano a 38 $ (unas 1,3 veces el valor tangible) sin deterioro del crédito, o con compras de directivos en bolsa y el CET1 estable.",
+     "precio_que_pagaria": 38,
+     "ticker": "BAC"
+    },
+    {
+     "inversor": "Mohnish Pabrai",
+     "estilo": "Cara gano, cruz pierdo poco",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "El banco parece capaz de aguantar el peor caso, pero a 47,45 $ frente a un valor base de 50 $ apenas hay descuento.",
+     "razones": [
+      "Supervivencia: morosidad del 0,44 %, fallidos netos del 0,44 % y liquidez media de 914.000 M $ (ficha, 3T 2026).",
+      "El peor caso no es trivial: 103.914 M $ de pérdida no reconocida en bonos (51 % del patrimonio tangible antes de impuestos) y 268.160 M $ prestados a fondos y financieras, el 21 % de los préstamos (ficha).",
+      "Descuento de solo un 5 % sobre el valor base de 50 $, calculado con un ROTCE (rentabilidad sobre patrimonio tangible) del 15 % y un 10 % exigido. El método pide comprar como mucho al 70 % del valor (ficha e inversores.md)."
+     ],
+     "cambiaria": "Pasaría a favor a 35 $ o menos, el 70 % del valor base de 50 $, siempre que el capital y el crédito sigan sanos.",
+     "precio_que_pagaria": 35,
+     "ticker": "BAC"
+    },
+    {
+     "inversor": "Francisco García Paramés",
+     "estilo": "Valor a largo plazo",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Un banco que previsiblemente seguirá ahí en diez años, castigado, pero cotizando a 47,45 $ frente a un valor prudente de 42 $.",
+     "razones": [
+      "El valor prudente, con un ROTCE sostenido del 13 %, es de 42 $: el precio está un 13 % por encima. El precio actual descuenta un 14,4 % para siempre (ficha).",
+      "Negocio amplio y en pie a largo plazo: 2,04 billones $ en depósitos y patrimonios con beneficio un 22 % mayor en el 3T 2026. No es una moda: la acción rinde un 1,3 % anual a 5 años sin dividendos (ficha).",
+      "El 3T fue flojo incluso sin la multa de 1.200 M $: gastos +7 % e ingresos +3 %. Además, la OCC considera insuficientes las correcciones contra el blanqueo (ficha, FinCEN y Tesoro)."
+     ],
+     "cambiaria": "Pasaría a favor a 42 $ o menos, el valor prudente. También ayudaría ver un ROTCE sostenido del 16 % o más, sin nuevas sanciones.",
+     "precio_que_pagaria": 42,
+     "ticker": "BAC"
+    },
+    {
+     "inversor": "Peter Lynch",
+     "estilo": "Crecimiento a precio razonable",
+     "voto": "A LA ESPERA",
+     "confianza": 62,
+     "frase": "Una robusta con toques de cíclica: PER 11,3 y beneficio por acción creciendo un 9 %. Precio razonable, pero no una ganga.",
+     "razones": [
+      "Categoría robusta, sensible al ciclo: el beneficio por acción ajustado crece cerca del 9 % anual desde 2022 y la dirección promete un 12 % o más (ficha; la promesa es de fuente secundaria).",
+      "PEG (PER entre crecimiento) ≈1,2 con el 9 % y ≈0,9 con el 12 % prometido. Queda por debajo de 1 solo si se cumple el objetivo. Las recompras ayudan: hay un 14 % menos de acciones que en 2022 (ficha).",
+      "La historia se frenó en el 3T 2026: ingresos +3 % y gastos +7 % sin la multa; con ella, beneficio −17 % (suplemento oficial, 14-10-2026)."
+     ],
+     "cambiaria": "A favor: que en 2027 los ingresos crezcan 2-3 puntos más que los gastos y el beneficio por acción avance un 12 % o más sin que las recompras se frenen. En contra: otro año con gastos creciendo más que ingresos.",
+     "precio_que_pagaria": null,
+     "ticker": "BAC"
+    },
+    {
+     "inversor": "Philip Fisher",
+     "estilo": "Calidad a muy largo plazo (15 puntos)",
+     "voto": "EN CONTRA",
+     "confianza": 68,
+     "frase": "Cumple con claridad solo 6 de 15 puntos, y falla en honradez y controles: 1.200 millones de multa por infracciones deliberadas.",
+     "razones": [
+      "Recuento orientativo: cumple 6 (mercado con recorrido, productos nuevos, desarrollo tecnológico, ventaja por depósitos de 2,04 billones, visión a largo plazo y sin dilución). Falla 4 (ventas en mercados y banca de inversión, márgenes, controles e integridad). Los otros 5 quedan parciales o sin dato.",
+      "Controles e integridad: admite haber infringido deliberadamente la ley contra el blanqueo, y la OCC (supervisor bancario) ve insuficientes las correcciones (FinCEN y ficha, 13-10-2026).",
+      "A favor: gasto tecnológico de unos 13.000-14.000 millones al año, unos 4.000 en proyectos nuevos, y asistente Erica con más de 58 millones de interacciones al mes (prensa y banco). La eficiencia (gastos sobre ingresos) empeora en el 3T: 62 % sin multa frente a 59,7 % (suplemento oficial)."
+     ],
+     "cambiaria": "Pasaría a la espera si los consultores independientes y los supervisores dieran por corregidos los controles contra el blanqueo y la eficiencia bajara del 60 % de forma sostenida.",
+     "precio_que_pagaria": null,
+     "ticker": "BAC"
+    },
+    {
+     "inversor": "Cathie Wood",
+     "estilo": "Innovación disruptiva",
+     "voto": "EN CONTRA",
+     "confianza": 80,
+     "frase": "Usa inteligencia artificial para defender un banco tradicional, no para transformar el sector: los ingresos del 3T crecieron un 3 %.",
+     "razones": [
+      "Lejos del umbral del 15 % de crecimiento: ingresos +3 % en el 3T y +8 % en nueve meses de 2026 (suplemento oficial).",
+      "La tecnología es real (Erica, más de 3.000 millones de interacciones desde 2018; IA para empleados y asesores), pero sirve sobre todo para atender mejor y ahorrar costes (banco y prensa del sector).",
+      "El crecimiento previsto depende de tipos y balance: margen por intereses +8 % o más en 2027, contando con tres subidas de tipos (llamada oficial). No es un mercado que se multiplique."
+     ],
+     "cambiaria": "Que apareciera un negocio digital o de IA con ingresos propios creciendo más de un 25 % al año y con peso suficiente para mejorar los márgenes del grupo.",
+     "precio_que_pagaria": null,
+     "ticker": "BAC"
+    },
+    {
+     "inversor": "Stanley Druckenmiller",
+     "estilo": "Dirección del cambio",
+     "voto": "A LA ESPERA",
+     "confianza": 60,
+     "frase": "El margen por intereses crece un 8 %, pero gastos y comisiones van mal. Sin giro claro y con 47,45 dólares, no toca apostar fuerte.",
+     "razones": [
+      "El 3T frenó incluso sin la multa: ingresos +3 % y gastos +7 %. El ROTCE (rentabilidad sobre patrimonio tangible) bajó del 17,0 % en el 2T al 14,9 %, el trading cayó un 5 % y la banca de inversión un 11 % (ficha, resultados oficiales del 14-10-2026).",
+      "El viento de tipos ayuda, con dos caras: la empresa prevé un margen por intereses de +8 % o más en 2027, y 100 puntos básicos (1 punto) más de tipos suman 1.400 millones al año, pero agrandan la pérdida en bonos. La Fed subió en diciembre a 4,00-4,25 % y apunta a más subidas en 2027 (ficha; Schwab).",
+      "La asimetría es moderada: frente a 47,45 $, el valor por rentabilidad va de 42 $ (−11 %) a 58 $ (+22 %). Los analistas esperan 5,15 $ de beneficio por acción en 2027 (+15 %), pero la conferencia del 9-12 apuntó a banca de inversión ≈−10 % en el 4T (ficha; fuentes secundarias)."
+     ],
+     "cambiaria": "Pasaría a favor si los resultados del 4T (≈15-1-2027) y la guía de 2027 muestran ingresos creciendo 2-3 puntos más que los gastos y el ROTCE de vuelta hacia el 16-18 %. Pasaría en contra si los gastos siguen creciendo más que los ingresos o se frenan las recompras por capital.",
+     "precio_que_pagaria": null,
+     "ticker": "BAC"
+    },
+    {
+     "inversor": "Bill Ackman",
+     "estilo": "Sencilla, predecible y con palanca",
+     "voto": "A LA ESPERA",
+     "confianza": 55,
+     "frase": "Franquicia dominante con 2,04 billones en depósitos y palancas visibles, pero un ROTCE del 12,6 % en el trimestre pide ejecución, no promesas.",
+     "razones": [
+      "Dominante, pero ni sencillo ni del todo predecible: es el segundo banco de EE. UU. por activos (dato de prensa), muy regulado. Tiene 103.914 M $ de pérdida latente en bonos, y en octubre de 2026 recibió una multa de 1.200 M $ por blanqueo (FinCEN y OCC).",
+      "Palanca de costes: la eficiencia (gastos entre ingresos) fue del 62 % sin la multa en el 3T, y los gastos subieron un 7 % frente a un 3 % de los ingresos (ficha). El objetivo de ROTCE del 16-18 % (noviembre de 2025, fuente secundaria) queda por encima del ≈15,6 % de doce meses sin multa.",
+      "Palanca de recompras limitada: unos 6.000 M $ por trimestre (≈7,3 % al año), pero el CET1 (capital de máxima calidad) es del 10,9 % y el mínimo sube al 10,5 % el 1-1-2027; el colchón queda en ≈7.000 M $ (10-Q)."
+     ],
+     "cambiaria": "Pasaría a A FAVOR con dos trimestres en que los ingresos crezcan más que los gastos y el ROTCE llegue al 16 %, sin nuevas sanciones y con capital para mantener las recompras. Pasaría a EN CONTRA si los gastos siguen creciendo más que los ingresos sin cambios en la gestión.",
+     "precio_que_pagaria": null,
+     "ticker": "BAC"
+    },
+    {
+     "inversor": "Nassim Taleb",
+     "estilo": "Antifragilidad",
+     "voto": "EN CONTRA",
+     "confianza": 70,
+     "frase": "Frágil: solo un 6 % de capital tangible sobre activos y 103.914 millones de pérdida en bonos sin reconocer. El desorden no le conviene.",
+     "razones": [
+      "Poco margen ante un golpe: el capital tangible (sin fondo de comercio ni intangibles) es el 6,0 % de los activos. La pérdida latente en bonos equivale al 51 % del patrimonio tangible antes de impuestos y creció de 82.095 a 103.914 millones en el 3T (ficha, 10-Q a 30-9-2026).",
+      "El colchón se estrecha: el CET1 (capital de máxima calidad) es del 10,9 % y el mínimo sube al 10,5 % el 1-1-2027. El exceso pasa de unos 16.000 a unos 7.000 millones, tras devolver al accionista 25.513 millones en nueve meses, más de lo ganado (ficha, 10-Q).",
+      "Hay golpes ocultos y ya vistos: multa de 1.200 millones por incumplir deliberadamente la ley contra el blanqueo, 21 % de los préstamos a gestoras, fondos y financieras, y peor caída del −48,8 % en 5 años. A favor: morosos del 0,44 % y liquidez media de 914.000 millones (ficha, FinCEN)."
+     ],
+     "cambiaria": "Pasaría a la espera con la pérdida latente claramente reducida, un CET1 bastante por encima del nuevo 10,5 % y el problema de blanqueo corregido a juicio de la OCC (supervisor bancario). Una bajada del precio, por sí sola, no elimina la fragilidad.",
+     "precio_que_pagaria": null,
+     "ticker": "BAC"
+    },
+    {
+     "inversor": "Aswath Damodaran",
+     "estilo": "La historia y los números",
+     "voto": "A LA ESPERA",
+     "confianza": 65,
+     "frase": "A 47,45 $ el mercado descuenta un 14,4 % de rentabilidad sobre patrimonio tangible; el banco logra un 15 %. El margen es escaso.",
+     "razones": [
+      "Historia: gran banco de depósitos, maduro, que crece despacio y reparte capital; la multa y los costes manchan la ejecución. Valor por acción: 42 $ prudente, 50 $ base, 58 $ optimista (ficha; ROTCE, rentabilidad sobre patrimonio tangible, de 13/15/17 %; coste 10 %; crecimiento 3 %).",
+      "Con un ROTCE del 15 %, el precio de 47,45 $ solo exige crecer ≈2 % anual a perpetuidad (cálculo sobre valor contable tangible de 29,14 $). Es creíble: el BPA (beneficio por acción) ajustado creció ≈9 % anual desde 2022. Pero exigiendo un 11 %, el valor base baja a 44 $.",
+      "Precio / valor contable tangible y PER (precio entre beneficio anual): BAC 1,63 y 11,3 (ROTCE 12 m ≈15 %); JPMorgan 2,77 y 13,1 (20 % en 3T); Wells Fargo 1,80 y 11,3 (16,3 %); Citigroup 1,10 y 11,0 (11,5 %). Cierres del 24-12-2026; no hay ganga clara frente a su rentabilidad."
+     ],
+     "cambiaria": "Pasaría a A FAVOR a 42 $ (valor del caso prudente, 16 % bajo el base), o con un ROTCE sostenido cercano al 17 %, que daría un valor de 58 $. Un ROTCE estancado en el 13 % confirmaría que a 47,45 $ está cara.",
+     "precio_que_pagaria": 42,
+     "ticker": "BAC"
+    }
+   ],
+   "metricas_clave": [
+    {
+     "que": "PER (años de beneficio)",
+     "valor": "11,3",
+     "explicacion": "10,8 sin contar la multa",
+     "pide": "menos de 15",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "PER por valor contable",
+     "valor": "13,6",
+     "explicacion": "11,3 veces por 1,21 veces",
+     "pide": "menos de 22,5",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "Precio máximo de Graham",
+     "valor": "61 $",
+     "explicacion": "según beneficio y patrimonio",
+     "pide": "por encima del precio",
+     "quien": "Graham",
+     "cumple": true
+    },
+    {
+     "que": "ROE (rentabilidad del patrimonio)",
+     "valor": "11,2 %",
+     "explicacion": "en doce meses",
+     "pide": "más del 15 %",
+     "quien": "Buffett",
+     "cumple": false
+    },
+    {
+     "que": "ROTCE (patrimonio tangible)",
+     "valor": "15,0 %",
+     "explicacion": "sin fondo de comercio; 12 meses",
+     "pide": "16-18 %, su objetivo",
+     "quien": "Ackman",
+     "cumple": false
+    },
+    {
+     "que": "Precio entre valor tangible",
+     "valor": "1,63 veces",
+     "explicacion": "valor tangible: 29,14 $ por acción",
+     "pide": "cerca de 1,3",
+     "quien": "Burry",
+     "cumple": false
+    },
+    {
+     "que": "Descuento sobre el valor base",
+     "valor": "5 %",
+     "explicacion": "47,45 $ frente a 50 $",
+     "pide": "30 % o más",
+     "quien": "Pabrai",
+     "cumple": false
+    },
+    {
+     "que": "PEG (PER entre crecimiento)",
+     "valor": "1,2",
+     "explicacion": "con el beneficio creciendo un 9 %",
+     "pide": "1 o menos",
+     "quien": "Lynch",
+     "cumple": false
+    },
+    {
+     "que": "Crecimiento de ingresos",
+     "valor": "3 % (3T)",
+     "explicacion": "8 % en nueve meses",
+     "pide": "más del 15 %",
+     "quien": "Wood",
+     "cumple": false
+    },
+    {
+     "que": "Puntos de Fisher",
+     "valor": "6 de 15",
+     "explicacion": "falla en controles e integridad",
+     "pide": "10 o más",
+     "quien": "Fisher",
+     "cumple": false
+    },
+    {
+     "que": "Capital CET1",
+     "valor": "10,9 %",
+     "explicacion": "colchón principal contra pérdidas",
+     "pide": "holgura sobre el 10,5 %",
+     "quien": "Taleb",
+     "cumple": false
+    },
+    {
+     "que": "Préstamos fallidos",
+     "valor": "0,44 %",
+     "explicacion": "netos, en un año",
+     "pide": "que sigan bajos",
+     "quien": "Pabrai",
+     "cumple": true
+    },
+    {
+     "que": "Pérdida latente en bonos",
+     "valor": "103.914 M $",
+     "explicacion": "el 51 % del patrimonio tangible",
+     "pide": "que baje con claridad",
+     "quien": "Taleb",
+     "cumple": false
+    }
+   ],
+   "valor": {
+    "prudente": 42,
+    "base": 50,
+    "optimista": 58,
+    "margen_pct": 5,
+    "supuestos": "Al ser un banco, se valora por su rentabilidad: valor contable tangible (29,14 $) por la rentabilidad sobre ese patrimonio (ROTCE) menos el 3 % de crecimiento, entre el 10 % exigido menos el 3 %. ROTCE del 13 / 15 / 17 %. El precio de hoy descuenta un 14,4 % para siempre. Exigiendo un 9 %: 49 / 58 / 68 $. Exigiendo un 11 %: 36 / 44 / 51 $.",
+    "crecimiento_que_descuenta_pct": null,
+    "metodo": "rentabilidad del patrimonio"
+   },
+   "gestor": {
+    "razonado": "Uno a favor, ocho a la espera y cuatro en contra. Graham compra: 11,3 veces beneficios y 1,21 veces el valor contable son precios moderados. Los demás dudan por dos motivos. El primero es el precio: rinde cerca de un 15 % sobre su patrimonio tangible y el mercado ya descuenta un 14,4 %. Por eso Buffett, Paramés y Damodaran esperan a 42 $. El segundo es la ejecución. Pagó 1.200 M $ por fallos contra el blanqueo que admite deliberados, y sin esa multa los gastos del 3T crecieron un 7 % y los ingresos, un 3 %. Taleb y Munger añaden 103.914 M $ de pérdidas latentes en bonos y un colchón de capital que se estrecha en enero. El crédito, en cambio, está sano.",
+    "a_favor": [
+     "El margen por intereses crece un 8 %, y espera otro 8 % o más en 2027.",
+     "Pocos impagos: fallidos netos del 0,44 % de los préstamos.",
+     "Un 14 % menos de acciones que en 2022, y un 2,7 % de dividendo."
+    ],
+    "en_contra": [
+     "Multa de 1.200 M $ por infringir a sabiendas la ley contra el blanqueo.",
+     "Sin la multa, los gastos del 3T subieron un 7 % y los ingresos, un 3 %.",
+     "Solo un 5 % de descuento sobre el valor base."
+    ],
+    "riesgos": [
+     "El mínimo de capital sube del 10,0 al 10,5 % el 1-1-2027 y tiene un 10,9 %: podría frenar las recompras.",
+     "Bonos con 103.914 M $ de pérdida sin reconocer, más si suben los tipos. No resta beneficio si los guarda hasta el final.",
+     "El 21 % de los préstamos va a gestoras, fondos y financieras.",
+     "Más sanciones si no corrige sus controles.",
+     "Pierde cuota en mercados y banca de inversión, según Morgan Stanley."
+    ],
+    "que_cambiaria": [
+     "A mejor: un precio de unos 42 $ con el crédito y el capital sanos.",
+     "A mejor: un ROTCE del 16 % o más, con los ingresos creciendo más que los gastos.",
+     "A mejor: que el supervisor dé por corregidos los controles.",
+     "A peor: que el capital frene las recompras o suban los impagos."
+    ],
+    "precio_orientativo": "Graham entra hasta 52,50 $. Buffett, Paramés y Damodaran esperan a 42 $; Burry, a unos 38 $, y Pabrai, a 35 $. No es un consejo.",
+    "hitos": [
+     {
+      "fecha": "1-1-2027",
+      "que": "Sube al 10,5 % el mínimo de capital CET1"
+     },
+     {
+      "fecha": "15-1-2027",
+      "que": "Resultados del 4T y previsión de 2027 (fecha según la prensa)"
+     }
+    ]
+   },
+   "cotizacion": {
+    "rentabilidad_1a_pct": -15.5,
+    "rentabilidad_3a_anual_pct": 12.1,
+    "rentabilidad_5a_anual_pct": 1.3,
+    "volatilidad_anual_pct": 26.3,
+    "peor_caida_5a_pct": -48.8,
+    "max_52": 65.23,
+    "min_52": 43.55
+   }
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Suplemento oficial 3T 2026 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0000070858/000007085826000481/bac-09302026ex993.htm"
+  },
+  {
+   "nombre": "10-Q a 30-9-2026 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0000070858/000007085826000548/bac-20260930.htm"
+  },
+  {
+   "nombre": "Presentación oficial 3T 2026",
+   "enlace": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000070858-26-000481/attachments/The%20Presentation%20Materials_3Q26_ADA.pdf"
+  },
+  {
+   "nombre": "Transcripción oficial de la llamada",
+   "enlace": "https://d1io3yog0oux5.cloudfront.net/_707f74608c1aee441fab116ed0ec98db/bankofamerica/db/775/10610/webcast_transcript/2026-10-14+BAC+3Q+Earnings+Call_ADA.pdf"
+  },
+  {
+   "nombre": "Sanción (FinCEN)",
+   "enlace": "https://www.fincen.gov/news/news-releases/fincen-assesses-12-billion-penalty-against-bank-america"
+  },
+  {
+   "nombre": "Sanción (Tesoro de EE. UU.)",
+   "enlace": "https://home.treasury.gov/news/press-releases/sb0657"
+  },
+  {
+   "nombre": "Reacción a los resultados (CNBC)",
+   "enlace": "https://www.cnbc.com/2026/10/14/bank-of-america-bac-q3-2026-earnings.html"
+  },
+  {
+   "nombre": "Dudas sobre Moynihan (Investing.com, citando al WSJ)",
+   "enlace": "https://www.investing.com/news/company-news/bank-of-america-investors-question-moynihans-future-as-ceo--wsj-5068569"
+  },
+  {
+   "nombre": "Conferencia del 9-12-2026 (StockAnalysis)",
+   "enlace": "https://stockanalysis.com/news/bank-of-america-q4-2026-investment-banking-fees-outlook/"
+  },
+  {
+   "nombre": "Previsiones de analistas (StockAnalysis)",
+   "enlace": "https://stockanalysis.com/stocks/bac/forecast/"
+  },
+  {
+   "nombre": "Rebaja de Morgan Stanley (GuruFocus)",
+   "enlace": "https://www.gurufocus.com/news/9240129/bac-downgraded-by-morgan-stanley-price-target-lowered-to-58"
+  },
+  {
+   "nombre": "Berkshire en el 3T 2026 (AI Stock Wire)",
+   "enlace": "https://aistockwire.com/blog/berkshire-hathaway-q3-2026-13f-delta-alphabet-bank-of-america"
+  },
+  {
+   "nombre": "Objetivos a medio plazo (Nasdaq)",
+   "enlace": "https://www.nasdaq.com/articles/how-does-bank-america-plan-achieve-rotce-target-16-18"
+  },
+  {
+   "nombre": "Yahoo Finance",
+   "enlace": "https://finance.yahoo.com/quote/BAC/"
+  },
+  {
+   "nombre": "JPMorgan, resultados del 3T 2026 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0000019617/000162828026065582/a3q26erfexhibit991narrative.htm"
+  },
+  {
+   "nombre": "Wells Fargo, resultados del 3T 2026 (SEC)",
+   "enlace": "https://www.sec.gov/Archives/edgar/data/0000072971/000007297126000318/wfc3qer10-13x26ex991xrelea.htm"
+  },
+  {
+   "nombre": "Citigroup, resultados del 3T 2026",
+   "enlace": "https://www.citigroup.com/rcs/citigpa/storage/public/Earnings/Q32026/2026prqtr3rslt.pdf"
+  },
+  {
+   "nombre": "Tipos en diciembre (Schwab)",
+   "enlace": "https://www.schwab.com/learn/story/fomc-meeting"
+  },
+  {
+   "nombre": "Uso de la IA (CIO Dive)",
+   "enlace": "https://www.ciodive.com/news/bank-of-america-tech-chief-ai-strategy/817493/"
+  }
+ ]
+}

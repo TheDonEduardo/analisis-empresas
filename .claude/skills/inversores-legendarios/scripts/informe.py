@@ -269,7 +269,7 @@ def pagina_numeros(d, emp, p, t):
     return f"""<section class="pag">{cabecera(d, emp, p, t)}
 <h2>Los números frente a lo que pide cada uno</h2>
 <table><tr><th>Qué</th><th class='n'>Tiene</th><th>Lo que pide</th><th>Quién lo pide</th><th class='n'>¿Cumple?</th></tr>{filas}</table>
-<h3>Cuánto podría valer (flujos de caja descontados)</h3>
+<h3>Cuánto podría valer ({e(val.get("metodo") or "flujos de caja descontados")})</h3>
 {grafico_valor(emp)}
 <p>{txt_margen}{txt_desc}</p>
 <div class="aviso"><b>Supuestos:</b> {e(val.get("supuestos") or "—")} Un cambio pequeño en los supuestos cambia mucho el valor: es una referencia, no una cifra exacta.</div>

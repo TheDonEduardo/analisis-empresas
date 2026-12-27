@@ -32,7 +32,8 @@ Está en `referencias/agentes.md` (reglas comunes).
       "metricas_clave": [{"que": "PER", "valor": "29,0", "explicacion": "veces el beneficio que pagas", "pide": "15 como mucho", "quien": "Graham", "cumple": false}],
       "valor": {"prudente": 36.95, "base": 45.81, "optimista": 56.75, "margen_pct": -30.2,
                 "supuestos": "Flujo libre medio de 7.100 M €, crece un 7 % 5 años y luego un 2 %; rentabilidad pedida del 9 %.",
-                "crecimiento_que_descuenta_pct": 11.9},
+                "crecimiento_que_descuenta_pct": 11.9,
+                "metodo": "flujos de caja descontados"},
       "gestor": {
         "razonado": "3-4 frases: por qué ese veredicto, juntando a los 13",
         "a_favor": ["Lo mejor, con cifra"], "en_contra": ["Lo peor, con cifra"],
