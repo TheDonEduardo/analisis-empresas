@@ -1,0 +1,117 @@
+{
+ "ticker": "MELI",
+ "nombre": "MercadoLibre, Inc.",
+ "precio": 1461.785,
+ "moneda": "USD",
+ "fecha_precio": "30-12-2026 19:29",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 11.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Precio en sesión del 30-12-2026. Doce meses a 30-9-2026: beneficio neto 1.890 (1.331 + 559), resultado operativo 2.859 (1.970 + 889). Flujo libre AJUSTADO de la empresa: 1.206 (443 + 763); el flujo libre de Yahoo, 12.254, incluye fondos de clientes. Deuda neta 4.359 = préstamos 13.190 menos caja e inversiones no restringidas 8.831, sin arrendamientos.",
+  "El beneficio por acción ha crecido un 60 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %.",
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 74108456203.0,
+ "per": 39.2,
+ "bpa": 37.28,
+ "p_vc": 9.04,
+ "vc_por_accion": 161.74,
+ "roe_pct": 36.0,
+ "roe_historico_pct": [
+  26.4,
+  32.1,
+  43.9,
+  29.6
+ ],
+ "roic_pct": 12.7,
+ "anos": [],
+ "crec_beneficio_anual_pct": 60.6,
+ "cambio_acciones_pct": 0.9,
+ "crec_bpa_anual_pct": 60.1,
+ "peg": 1.57,
+ "deuda_neta": 4359000000,
+ "deuda_sobre_patrimonio": 1.39,
+ "deuda_neta_ebitda": 1.11,
+ "liquidez_corriente": 1.17,
+ "ncav_por_accion": -46.27,
+ "rentab_fcf_pct": 1.6,
+ "ev_ebit": 27.4,
+ "ev_ebitda": 19.9,
+ "fcf_sobre_beneficio_pct": [
+  515.6,
+  469.2,
+  369.3,
+  539.5
+ ],
+ "recompras_pct": 0.0,
+ "numero_graham": 368.34,
+ "margen_graham_pct": -296.9,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 22.0,
+   "base": 26.0,
+   "optimista": 25.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 11.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -25.9,
+  "rentabilidad_3a_pct": -7.0,
+  "rentabilidad_3a_anual_pct": -2.4,
+  "rentabilidad_5a_pct": 8.4,
+  "rentabilidad_5a_anual_pct": 1.6,
+  "volatilidad_anual_pct": 38.2,
+  "peor_caida_5a_pct": -52.9,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 13-06-2022"
+ },
+ "rango_52_semanas": [
+  1333.54,
+  2342.0
+ ],
+ "desde_maximo_52s_pct": -37.6,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 421000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 559000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 417000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 466000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 448000000.0
+  }
+ ]
+}
